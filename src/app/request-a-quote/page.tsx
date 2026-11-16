@@ -136,7 +136,12 @@ export default function RequestAQuotePage({
                 <Phone className="w-5 h-5 text-brand-blue shrink-0" />
                 <div className="text-xs">
                   <span className="font-semibold text-ink block">Need urgent advice?</span>
-                  <span className="text-slate-600">Call our direct sales desk: 1800-266-1800</span>
+                  <span className="text-slate-600">
+                    Call or WhatsApp our direct sales desk:{" "}
+                    <a href="tel:9250592505" className="font-bold text-brand-blue hover:underline">
+                      +91 92505 92505
+                    </a>
+                  </span>
                 </div>
               </div>
             </div>

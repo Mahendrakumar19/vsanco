@@ -50,9 +50,9 @@ export const PartnerTrustStrip: React.FC = () => {
               <Headset className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-bold text-sm text-ink">Noida Advisory Desk</h4>
+              <h4 className="font-bold text-sm text-ink">Noida Sector 62 Advisory Desk</h4>
               <p className="text-xs text-muted mt-0.5 leading-relaxed">
-                Local consultative guidance at Sector 32 paired with centralized 24x7 enterprise support.
+                Local consultative guidance at Sector 62 (Green Boulevard) paired with direct support at +91 92505 92505.
               </p>
             </div>
           </div>

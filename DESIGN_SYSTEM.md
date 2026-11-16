@@ -106,4 +106,4 @@ Rules:
 - Avoid fake dashboards that imply product capabilities.
 - Provide alt text for meaningful images; decorative images use empty alt.
 - Use AVIF/WebP and responsive image sizing.
-- Never download/copy Brixbyte or TTBS images without rights.
+- Never download/copy third-party or TTBS images without rights.

@@ -47,11 +47,11 @@ export const ClosingCTA: React.FC<ClosingCTAProps> = ({
           </Button>
 
           <a
-            href="tel:18002661800"
+            href="tel:9250592505"
             className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-button text-sm font-semibold border border-white/20 hover:bg-white/10 transition-colors w-full sm:w-auto"
           >
             <Phone className="w-4 h-4 text-brand-cyan" />
-            <span>Call 1800-266-1800</span>
+            <span>Call +91 92505 92505</span>
           </a>
         </div>
 

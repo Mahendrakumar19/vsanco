@@ -96,25 +96,25 @@ export const SiteHeader: React.FC = () => {
           </div>
           <div className="flex items-center gap-4 text-slate-300">
             <a
-              href="https://wa.me/919871000000?text=Hello%20Vsanco%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Tata%20Tele%20Business%20Services."
+              href="https://wa.me/919250592505?text=Hello%20Vsanco%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Tata%20Tele%20Business%20Services."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 text-emerald-300 hover:text-white transition-colors"
             >
               <span className="w-2 h-2 rounded-full bg-emerald-400" />
-              <span>WhatsApp: +91-98710-00000</span>
+              <span>WhatsApp: +91 92505 92505</span>
             </a>
             <span className="hidden sm:inline text-slate-500">•</span>
             <a
-              href="tel:18002661800"
+              href="tel:9250592505"
               className="hidden sm:flex items-center gap-1.5 hover:text-white transition-colors"
             >
               <Phone className="w-3 h-3 text-brand-cyan" />
-              <span>Toll-Free: 1800-266-1800</span>
+              <span>Call: +91 92505 92505</span>
             </a>
             <span className="hidden md:inline text-slate-500">•</span>
             <span className="hidden md:inline text-slate-300">
-              Noida Sector 32 Feasibility Desk
+              Noida Sector 62 Feasibility Desk
             </span>
           </div>
         </div>
@@ -128,22 +128,12 @@ export const SiteHeader: React.FC = () => {
             : "border-b border-border py-3.5"
         }`}
       >
-        <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          {/* Logo & Tata Tele Business Lockup */}
-          <div className="flex items-center gap-4 sm:gap-6">
+        <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+          {/* Left: Vsanco Brand Logo */}
+          <div className="flex items-center shrink-0">
             <Link href="/" aria-label="Vsanco Technologies Home">
               <VsancoLogo variant="dark" />
             </Link>
-
-            {/* Original Tata Tele Business Services Logo Badge */}
-            <div className="hidden sm:flex items-center gap-3 pl-4 border-l border-slate-200">
-              <div className="flex flex-col">
-                <span className="text-[9px] font-bold uppercase tracking-wider text-slate-400">
-                  Authorised Partner
-                </span>
-                <TataTeleLogo variant="color" size="sm" />
-              </div>
-            </div>
           </div>
 
           {/* Desktop Navigation Links */}
@@ -282,36 +272,48 @@ export const SiteHeader: React.FC = () => {
             </Link>
           </nav>
 
-          {/* Right Action Button */}
-          <div className="hidden lg:flex items-center gap-3">
-            <Button href="/request-a-quote" size="sm" variant="primary">
-              Request a Quote
-            </Button>
-          </div>
+          {/* Right Action Section & TATA Tele Logo at Far Right */}
+          <div className="flex items-center gap-3 sm:gap-4 shrink-0">
+            <div className="hidden lg:flex items-center">
+              <Button href="/request-a-quote" size="sm" variant="primary">
+                Request a Quote
+              </Button>
+            </div>
 
-          {/* Mobile Menu Toggle Button */}
-          <div className="flex items-center gap-2 lg:hidden">
-            <Button
-              href="/request-a-quote"
-              size="sm"
-              variant="primary"
-              className="px-3 py-1.5 text-xs"
-            >
-              Quote
-            </Button>
-            <button
-              type="button"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-ink hover:bg-surface-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue"
-              aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
-              aria-expanded={mobileMenuOpen}
-            >
-              {mobileMenuOpen ? (
-                <X className="w-6 h-6" />
-              ) : (
-                <Menu className="w-6 h-6" />
-              )}
-            </button>
+            {/* Official TATA Tele Business Services Logo - Ekdum Right Side */}
+            <div className="hidden sm:flex items-center pl-3 sm:pl-4 border-l border-slate-200 shrink-0">
+              <div className="flex flex-col items-end">
+                <span className="text-[9px] font-bold uppercase tracking-wider text-slate-400 leading-tight mb-0.5">
+                  Authorised Partner
+                </span>
+                <TataTeleLogo variant="color" size="sm" />
+              </div>
+            </div>
+
+            {/* Mobile Actions */}
+            <div className="flex items-center gap-2 lg:hidden">
+              <Button
+                href="/request-a-quote"
+                size="sm"
+                variant="primary"
+                className="px-3 py-1.5 text-xs"
+              >
+                Quote
+              </Button>
+              <button
+                type="button"
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                className="p-2 rounded-lg text-ink hover:bg-surface-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue"
+                aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+                aria-expanded={mobileMenuOpen}
+              >
+                {mobileMenuOpen ? (
+                  <X className="w-6 h-6" />
+                ) : (
+                  <Menu className="w-6 h-6" />
+                )}
+              </button>
+            </div>
           </div>
         </div>
 

@@ -109,13 +109,13 @@ export default function HomePage() {
 
   return (
     <>
-      {/* 1. Brixbyte-Style Dynamic Hero Banner Slider */}
+      {/* 1. Dynamic Hero Banner Slider */}
       <HeroSlider />
 
       {/* 2. Partner Trust Strip with Official Tata Tele Logo */}
       <PartnerTrustStrip />
 
-      {/* 2b. Brixbyte-Style Solutions Portfolio Carousel Slider */}
+      {/* 2b. Solutions Portfolio Carousel Slider */}
       <SolutionsCarousel />
 
       {/* 2c. Instant Feasibility Checker */}
@@ -266,7 +266,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Technical Benchmark & Comparison Matrix (Inspired by Brixbyte & TTBS) */}
+      {/* 6. Technical Benchmark & Comparison Matrix */}
       <ComparisonMatrix />
 
       {/* 6. Interactive Solution Finder Wizard */}

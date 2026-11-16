@@ -15,7 +15,7 @@ export const FAQ_DATA: FAQGroup[] = [
       {
         question: "What is Vsanco Technologies' relationship with Tata Tele Business Services (TTBS)?",
         answer:
-          "Vsanco Technologies is an authorised partner of Tata Tele Business Services. Operating from Noida Sector 32, we assist enterprise clients across India in understanding requirements, selecting suitable telecom and cloud solutions, coordinating technical feasibility assessments, and facilitating direct provisioning through TTBS.",
+          "Vsanco Technologies is an authorised partner of Tata Tele Business Services. Operating from Green Boulevard, Sector 62, Noida, we assist enterprise clients across India in understanding requirements, selecting suitable telecom and cloud solutions, coordinating technical feasibility assessments, and facilitating direct provisioning through TTBS.",
       },
       {
         question: "Who bills our business for the telecom and cloud services?",

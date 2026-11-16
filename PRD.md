@@ -27,7 +27,7 @@ Business buyers need to understand connectivity and business communication solut
 - Offering unrelated VMC Media services such as general digital marketing, web development, AIWCRM, or custom software development.
 - Building a customer portal, billing platform, provisioning workflow or telecom service-management console in phase one.
 - Publishing product pages that VMC Media is not authorized to market.
-- Copying Brixbyte page layouts, text, images, or brand assets.
+- Copying third-party partner page layouts, text, images, or brand assets.
 
 ## 5. Target audiences
 ### Primary

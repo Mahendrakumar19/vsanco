@@ -20,7 +20,7 @@ import { TataTeleLogo, VsancoLogo } from "@/components/ui/Logos";
 export const metadata: Metadata = {
   title: "About Vsanco Technologies | Authorised Partner Of TATA Tele Business Services",
   description:
-    "Learn about Vsanco Technologies, an authorised partner of Tata Tele Business Services located near Noida City Centre Metro Station, Sector 32, Noida. Explore our consultative approach for internet leased lines and cloud communications.",
+    "Learn about Vsanco Technologies, an authorised partner of Tata Tele Business Services located at Green Boulevard, Sector 62, Noida. Explore our consultative approach for internet leased lines and cloud communications.",
 };
 
 export default function AboutPage() {
@@ -99,13 +99,13 @@ export default function AboutPage() {
             <div className="space-y-2">
               <span className="text-xs font-bold uppercase tracking-wider text-brand-blue flex items-center gap-1.5">
                 <MapPin className="w-4 h-4" />
-                <span>Noida Sector 32 Advisory Center</span>
+                <span>Noida Sector 62 Advisory Center</span>
               </span>
               <h3 className="text-xl font-bold text-ink">
-                Conveniently Located at Regus, Logix City Centre
+                Located at Green Boulevard, Tower C, Sector 62, Noida
               </h3>
               <p className="text-sm text-muted max-w-2xl leading-relaxed">
-                Operating near the Noida City Centre Metro Station in Sector 32, our team coordinates physical feasibility assessments, fiber route verifications, and enterprise consultations for NCR and Pan-India locations.
+                Operating near the Noida Electronic City Metro Station in Sector 62 (Green Boulevard, Tower C, Room 501), our team coordinates physical feasibility assessments, fiber route verifications, and enterprise consultations for NCR and Pan-India locations.
               </p>
             </div>
             <Button href="/contact" size="md">

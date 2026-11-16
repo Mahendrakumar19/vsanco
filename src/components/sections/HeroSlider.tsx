@@ -181,7 +181,7 @@ export const HeroSlider: React.FC = () => {
       setFormSubmitted(true);
     } catch (err: unknown) {
       setFormError(
-        err instanceof Error ? err.message : "Something went wrong. Please call 1800-266-1800."
+        err instanceof Error ? err.message : "Something went wrong. Please call / WhatsApp +91 92505 92505."
       );
     } finally {
       setFormSubmitting(false);
@@ -292,7 +292,7 @@ export const HeroSlider: React.FC = () => {
               </div>
             </div>
 
-            {/* Right Column: Brixbyte-style Fast Callback / Feasibility Form Card */}
+            {/* Right Column: Fast Callback / Feasibility Form Card */}
             <div className="lg:col-span-5">
               <div className="relative bg-white/95 backdrop-blur-md rounded-2xl p-6 sm:p-7 shadow-2xl border border-white/30 text-ink">
                 {/* Form Header */}

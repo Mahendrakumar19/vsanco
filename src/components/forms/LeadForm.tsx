@@ -133,7 +133,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
     } catch (err) {
       setStatus("error");
       setErrorMessage(
-        "Network connection error. Please try again or reach our sales desk directly at 1800-266-1800."
+        "Network connection error. Please try again or reach our sales desk directly at +91 92505 92505."
       );
     }
   };

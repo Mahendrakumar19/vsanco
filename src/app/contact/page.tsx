@@ -17,7 +17,7 @@ import { TataTeleLogo, VsancoLogo } from "@/components/ui/Logos";
 export const metadata: Metadata = {
   title: "Contact Vsanco Technologies | Authorised Partner Of TATA Tele Business Services",
   description:
-    "Contact Vsanco Technologies at Regus, Logix City Centre, Sector 32, Noida (Near Noida City Centre Metro Station). Request a free site feasibility survey for Tata Tele Business Services.",
+    "Contact Vsanco Technologies at Room No. 501, 5th Floor, Tower C, Green Boulevard, Sector 62, Noida. Call or WhatsApp +91 92505 92505 for Tata Tele Business Services feasibility survey.",
 };
 
 export default function ContactPage() {
@@ -62,7 +62,7 @@ export default function ContactPage() {
                   Direct Communication Channels
                 </h2>
                 <p className="text-xs sm:text-sm text-muted leading-relaxed">
-                  Visit our regional office in Sector 32 Noida or reach out directly to our certified TTBS enterprise advisory desk.
+                  Visit our regional office in Sector 62 Noida or reach out directly to our certified TTBS enterprise advisory desk.
                 </p>
               </div>
 
@@ -79,11 +79,11 @@ export default function ContactPage() {
                       Vsanco Technologies
                     </div>
                     <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                      Regus, Logix City Centre, Sector 32, Near Noida City Centre Metro Station, Noida, Uttar Pradesh 201301, India
+                      Room No. 501, 5th Floor, Tower C, Block C, Green Boulevard, B-9/A, Sector 62, Near Noida Electronic City Metro Station, Noida, Uttar Pradesh 201301, India
                     </p>
                     <div className="mt-2 inline-flex items-center gap-1 text-[11px] font-semibold text-brand-blue">
                       <Navigation className="w-3 h-3" />
-                      <span>Adjacent to Wave City Centre / Metro Station</span>
+                      <span>Near Noida Electronic City Metro Station / Sector 62</span>
                     </div>
                   </div>
                 </div>
@@ -94,13 +94,24 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-xs font-semibold uppercase text-slate-500 tracking-wider">
-                      Sales & Feasibility Hotline
+                      Call & WhatsApp Hotline
                     </span>
-                    <div className="text-base font-bold text-ink mt-0.5">
-                      1800-266-1800 / +91-98710-00000
+                    <div className="text-base font-bold text-ink mt-0.5 flex flex-wrap items-center gap-3">
+                      <a href="tel:9250592505" className="hover:text-brand-blue transition-colors">
+                        +91 92505 92505
+                      </a>
+                      <a
+                        href="https://wa.me/919250592505?text=Hello%20Vsanco%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Tata%20Tele%20Business%20Services."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-xs font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"
+                      >
+                        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                        Chat on WhatsApp
+                      </a>
                     </div>
                     <span className="text-xs text-slate-500 block mt-1">
-                      Toll-free across India • Mon–Sat 9:30 AM – 6:30 PM IST
+                      Direct Voice & WhatsApp • Mon–Sat 9:30 AM – 6:30 PM IST
                     </span>
                   </div>
                 </div>

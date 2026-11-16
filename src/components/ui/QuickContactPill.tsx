@@ -31,21 +31,21 @@ export const QuickContactPill: React.FC = () => {
 
           <div className="mt-3.5 space-y-2">
             <a
-              href="https://wa.me/919871000000?text=Hello%20Vsanco%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Tata%20Tele%20Business%20Services."
+              href="https://wa.me/919250592505?text=Hello%20Vsanco%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Tata%20Tele%20Business%20Services."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all shadow-sm active:scale-[0.99]"
             >
               <MessageCircle className="w-4 h-4" />
-              <span>Chat on WhatsApp</span>
+              <span>WhatsApp: +91 92505 92505</span>
             </a>
 
             <a
-              href="tel:18002661800"
+              href="tel:9250592505"
               className="flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-all shadow-sm active:scale-[0.99]"
             >
               <Phone className="w-4 h-4 text-brand-cyan" />
-              <span>Call Toll-Free: 1800-266-1800</span>
+              <span>Call: +91 92505 92505</span>
             </a>
           </div>
 

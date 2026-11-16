@@ -46,7 +46,7 @@ export const SolutionsCarousel: React.FC = () => {
           <div>
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-blue mb-2">
               <span className="w-2 h-2 rounded-full bg-brand-blue" />
-              Brixbyte-Style Enterprise Portfolio Slider
+              Certified Enterprise Solutions Portfolio
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
               Popular Tata Tele Business Services

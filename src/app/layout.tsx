@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Vsanco Technologies | Authorised Partner Of TATA Tele Business Services",
     description:
-      "Enterprise connectivity and cloud communications powered by Tata Tele Business Services. Visit our advisory desk at Regus, Logix City Centre, Sector 32, Noida or request a free site feasibility survey today.",
+      "Enterprise connectivity and cloud communications powered by Tata Tele Business Services. Visit our advisory desk at Room No. 501, 5th Floor, Tower C, Green Boulevard, Sector 62, Noida or call / WhatsApp +91 92505 92505.",
     url: "https://vsanco.com",
     siteName: "Vsanco Technologies — TTBS Partner Solutions",
     locale: "en_IN",
@@ -63,7 +63,8 @@ export default function RootLayout({
       "Authorised partner for Tata Tele Business Services (TTBS) providing enterprise connectivity, internet leased lines, Smartflo cloud telephony, and digital solutions.",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Regus, Logix City Centre, Sector 32, Near Noida City Centre Metro Station",
+      streetAddress:
+        "Room No. 501, 5th Floor, Tower C, Block C, Green Boulevard, B-9/A, Sector 62, Near Noida Electronic City Metro Station",
       addressLocality: "Noida",
       addressRegion: "Uttar Pradesh",
       postalCode: "201301",
@@ -71,7 +72,7 @@ export default function RootLayout({
     },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+91-18002661800",
+      telephone: "+91-9250592505",
       contactType: "sales",
       areaServed: "IN",
       availableLanguage: ["en", "hi"],

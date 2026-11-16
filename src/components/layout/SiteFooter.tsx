@@ -35,7 +35,12 @@ export const SiteFooter: React.FC = () => {
             <div className="pt-2 space-y-2.5 text-xs text-slate-300">
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-brand-cyan shrink-0" />
-                <span>Sales & Feasibility: 1800-266-1800 / +91-98710-00000</span>
+                <span>
+                  Call & WhatsApp:{" "}
+                  <a href="tel:9250592505" className="hover:text-white underline">
+                    +91 92505 92505
+                  </a>
+                </span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-brand-cyan shrink-0" />
@@ -44,8 +49,8 @@ export const SiteFooter: React.FC = () => {
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-brand-cyan shrink-0 mt-0.5" />
                 <span>
-                  Regus, Logix City Centre, Sector 32 (Near Noida City Centre Metro Station),
-                  Noida, Uttar Pradesh 201301, India
+                  Room No. 501, 5th Floor, Tower C, Block C, Green Boulevard, B-9/A, Sector 62
+                  (Near Noida Electronic City Metro Station), Noida, Uttar Pradesh 201301, India
                 </span>
               </div>
             </div>

@@ -1,7 +1,7 @@
 # Vsanco Technologies — Authorised Partner Of TATA Tele Business Services
 
 ## Project overview
-A premium B2B website for **Vsanco Technologies** focused exclusively on Tata Tele Business Services (TTBS) partner solutions. Located at Regus, Logix City Centre (Near Noida City Centre Metro Station), Sector 32, Noida, Vsanco Technologies helps Indian enterprises understand relevant business connectivity and communications offerings, request consultations, and submit qualified enquiries.
+A premium B2B website for **Vsanco Technologies** focused exclusively on Tata Tele Business Services (TTBS) partner solutions. Located at Green Boulevard (Tower C, Room 501), Sector 62, Noida, Vsanco Technologies helps Indian enterprises understand relevant business connectivity and communications offerings, request consultations, and submit qualified enquiries.
 
 **Confirmed Brand:** Vsanco Technologies — Authorised Partner Of TATA Tele Business Services.
 

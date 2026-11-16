@@ -93,7 +93,8 @@ export default function PrivacyPolicyPage() {
             <div className="p-4 rounded-xl bg-surface-muted border border-border text-xs sm:text-sm space-y-1">
               <div><strong>Grievance Officer:</strong> Vsanco Technologies Privacy Desk</div>
               <div><strong>Email:</strong> privacy@vsanco.com</div>
-              <div><strong>Address:</strong> Regus, Logix City Centre, Sector 32, Near Noida City Centre Metro Station, Noida, UP 201301, India</div>
+              <div><strong>Address:</strong> Room No. 501, 5th Floor, Tower C, Block C, Green Boulevard, B-9/A, Sector 62, Noida, UP 201301, India</div>
+              <div><strong>Phone / WhatsApp:</strong> +91 92505 92505</div>
             </div>
           </section>
         </div>

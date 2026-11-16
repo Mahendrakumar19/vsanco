@@ -29,7 +29,7 @@ export const QuickFeasibilityCheck: React.FC = () => {
             <div className="space-y-1.5 max-w-xl">
               <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-cyan">
                 <MapPin className="w-3.5 h-3.5" />
-                <span>Noida Sector 32 & Pan-India Network Coverage</span>
+                <span>Noida Sector 62 & Pan-India Network Coverage</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-white">
                 Check Physical Fiber Feasibility for Your Office

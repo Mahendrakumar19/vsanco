@@ -1,7 +1,7 @@
 # Page-by-Page Design Specification
 
 ## Creative direction
-Premium enterprise technology: calm, precise, modern, credible. Use Brixbyte as a reference for a clear partner-led solution narrative and conversion structure, not as a source to copy. Visual identity must remain VMC Media's own.
+Premium enterprise technology: calm, precise, modern, credible. Visual identity must remain Vsanco Technologies' own.
 
 ### Global layout
 - Max content width: approximately 1200–1280px.
