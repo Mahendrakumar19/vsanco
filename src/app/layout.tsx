@@ -7,6 +7,7 @@ import "@/styles/globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { QuickContactPill } from "@/components/ui/QuickContactPill";
+import { TalkToUsWidget } from "@/components/ui/TalkToUsWidget";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vsanco.com"),
@@ -97,6 +98,7 @@ export default function RootLayout({
           {children}
         </main>
         <SiteFooter />
+        <TalkToUsWidget />
         <QuickContactPill />
       </body>
     </html>
