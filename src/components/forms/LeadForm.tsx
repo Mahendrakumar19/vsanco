@@ -329,10 +329,12 @@ export const LeadForm: React.FC<LeadFormProps> = ({
             <optgroup label="Voice & Marketing Solutions">
               <option value="smartflo-cloud-telephony">Smartflo</option>
               <option value="sip-trunk">SIP Trunk</option>
+              <option value="smartflo-ai">Smartflo AI</option>
               <option value="toll-free-services">Toll Free Services</option>
               <option value="sms-solutions">SMS Solutions</option>
             </optgroup>
-            <optgroup label="Cloud, Collaboration & Security">
+            <optgroup label="Cloud, AI, Collaboration & Security">
+              <option value="azure-ai">Azure AI</option>
               <option value="whatsapp-business-platform">WhatsApp Business Platform</option>
               <option value="microsoft-365">Microsoft 365</option>
               <option value="google-workspace">Google Workspace</option>

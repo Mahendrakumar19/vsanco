@@ -182,7 +182,7 @@ export const SolutionFinderWizard: React.FC = () => {
             <Sparkles className="w-3.5 h-3.5" />
             <span>Interactive Solution Finder</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
             Find the Exact TTBS Offering for Your Organization
           </h2>
           <p className="text-sm text-muted mt-2">

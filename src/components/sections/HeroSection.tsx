@@ -41,7 +41,7 @@ export const HeroSection: React.FC = () => {
               <TataTeleLogo variant="white" size="sm" />
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-5xl font-extrabold tracking-tight leading-[1.15] text-white">
+            <h1 className="text-3xl sm:text-5xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-white">
               Enterprise connectivity and cloud communication,{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-sky-200 to-white">
                 engineered for performance.

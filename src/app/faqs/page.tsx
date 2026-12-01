@@ -57,7 +57,7 @@ export default function FAQsPage() {
       <section className="bg-navy text-white py-16 sm:py-20">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
               Frequently Asked Questions
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">

@@ -26,9 +26,11 @@ export const SolutionsCarousel: React.FC = () => {
   const carouselSlugs = [
     "smart-internet-leased-line",
     "smartflo-cloud-telephony",
+    "sip-trunk",
+    "smartflo-ai",
+    "azure-ai",
     "managed-sd-wan",
     "mpls-vpn",
-    "sip-trunk",
     "ddos-mitigation",
     "whatsapp-business-platform",
     "microsoft-365",
@@ -48,7 +50,7 @@ export const SolutionsCarousel: React.FC = () => {
               <span className="w-2 h-2 rounded-full bg-brand-blue" />
               Certified Enterprise Solutions Portfolio
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
               Popular Tata Tele Business Services
             </h2>
             <p className="text-sm text-slate-500 mt-1 max-w-xl">

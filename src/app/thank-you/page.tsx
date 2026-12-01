@@ -41,7 +41,7 @@ function ThankYouContent({
         Submission Confirmed
       </span>
 
-      <h1 className="text-2xl sm:text-3xl font-extrabold text-ink mt-4 tracking-tight">
+      <h1 className="text-2xl sm:text-3xl font-bold text-ink mt-4 tracking-tight">
         Thank You for Your Enterprise Enquiry
       </h1>
 

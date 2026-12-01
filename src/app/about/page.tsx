@@ -61,7 +61,7 @@ export default function AboutPage() {
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-brand-cyan mb-3">
               Authorised Partner of Tata Tele Business Services
             </span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight leading-tight">
               A dedicated enterprise partner for business connectivity and communications.
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-4 leading-relaxed">
@@ -118,7 +118,7 @@ export default function AboutPage() {
             <span className="text-xs font-bold uppercase tracking-wider text-brand-blue">
               Our Methodology
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight mt-1">
               How We Help You Choose & Deploy
             </h2>
             <p className="text-sm text-muted mt-2">

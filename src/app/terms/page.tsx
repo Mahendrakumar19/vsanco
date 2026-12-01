@@ -23,7 +23,7 @@ export default function TermsPage() {
             <span className="text-xs font-bold uppercase text-brand-blue tracking-wider">
               Legal Terms
             </span>
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-ink mt-1">
+            <h1 className="text-3xl sm:text-4xl font-bold text-ink mt-1">
               Terms of Use
             </h1>
             <p className="text-xs text-muted mt-2">

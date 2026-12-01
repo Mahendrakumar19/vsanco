@@ -66,7 +66,7 @@ export default function IndustryDetailPage({ params }: Props) {
             <Badge variant="cyan" className="mb-4">
               Industry Architecture
             </Badge>
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
               {industry.name}
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-2 font-medium text-sky-200">

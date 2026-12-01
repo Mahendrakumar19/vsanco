@@ -25,7 +25,7 @@ export default function PartnerDisclaimerPage() {
               <ShieldAlert className="w-4 h-4 text-amber-600" />
               <span>Mandatory Disclosure Notice</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-ink">
+            <h1 className="text-3xl sm:text-4xl font-bold text-ink">
               Channel Partner & Brand Disclaimer
             </h1>
             <p className="text-xs text-muted mt-2">

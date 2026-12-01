@@ -1,0 +1,29 @@
+<svg width="240" height="52" viewBox="0 0 240 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vsancoMarkBg" x1="2" y1="2" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2942" />
+      <stop offset="100%" stop-color="#091828" />
+    </linearGradient>
+    <linearGradient id="vsancoMarkLeft" x1="12" y1="14" x2="27" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBE7FF" />
+    </linearGradient>
+    <linearGradient id="vsancoMarkRight" x1="24" y1="40" x2="40" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#7DD3FC" />
+    </linearGradient>
+  </defs>
+  <!-- Badge Mark -->
+  <rect x="2" y="2" width="48" height="48" rx="12" fill="url(#vsancoMarkBg)" />
+  <rect x="2.75" y="2.75" width="46.5" height="46.5" rx="11.25" stroke="white" stroke-opacity="0.14" stroke-width="1.5" />
+  <path d="M12.5 15.5C12.5 14.6716 13.1716 14 14 14H18.2C18.82 14 19.38 14.38 19.6 14.96L26.5 33.2L23.6 38.8C23.2 39.55 22.1 39.5 21.75 38.72L12.65 16.3C12.55 16.05 12.5 15.78 12.5 15.5Z" fill="url(#vsancoMarkLeft)" />
+  <path d="M34.4 14.96C34.62 14.38 35.18 14 35.8 14H39.2C40.05 14 40.62 14.88 40.28 15.66L28.8 38.65C28.42 39.42 27.35 39.48 26.88 38.75L23.9 34.1L34.4 14.96Z" fill="url(#vsancoMarkRight)" />
+  <path d="M37.5 10.5C39.8 11.2 41.5 12.9 42.2 15.2" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+  <circle cx="37.2" cy="14.2" r="2" fill="#E0F2FE" />
+
+  <!-- Wordmark -->
+  <text x="62" y="25" font-family="Inter, system-ui, sans-serif" font-size="21" font-weight="700" fill="#101828" letter-spacing="-0.03em">Vsanco</text>
+  <text x="139" y="25" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1769AA" letter-spacing="0.06em">TECH</text>
+  <text x="62" y="40" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#526174" letter-spacing="0.14em">AUTHORISED PARTNER • TTBS</text>
+</svg>

@@ -68,6 +68,7 @@ export const SOLUTION_CATEGORIES: SolutionCategory[] = [
     solutions: [
       "smartflo-cloud-telephony",
       "sip-trunk",
+      "smartflo-ai",
       "hosted-contact-center",
       "toll-free-services",
     ],
@@ -115,7 +116,7 @@ export const SOLUTION_CATEGORIES: SolutionCategory[] = [
       "High-availability compute and isolated virtual private clouds (VPC)",
       "Predictable billing with no hidden egress surcharges",
     ],
-    solutions: ["tata-tele-cloud", "cloud-backup-dr"],
+    solutions: ["azure-ai", "cloud-backup-dr", "tata-tele-cloud"],
   },
   {
     slug: "cybersecurity",
@@ -412,6 +413,116 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
         question: "Can we keep our existing Direct Inward Dialing (DID) numbers?",
         answer:
           "In many telecom circles, existing numbers can be ported to SIP trunks. Our team will verify porting feasibility for your circle.",
+      },
+    ],
+  },
+  "smartflo-ai": {
+    id: "sol_smartflo_ai",
+    slug: "smartflo-ai",
+    name: "Smartflo AI",
+    categorySlug: "business-communications",
+    categoryName: "Cloud Communications",
+    shortSummary:
+      "AI-powered contact center and omnichannel automation platform across voice, chat, and video.",
+    overview:
+      "Tata Tele Business Services Smartflo AI powers enterprises with 24/7 intelligent automation across voice, chat, and video channels. Built to streamline high-volume customer engagement, Smartflo AI combines conversational AI voicebots and chatbots with Smartflo's carrier-grade cloud telephony, reducing agent load while delivering faster resolutions.",
+    targetAudience: [
+      "Enterprises automating 24/7 inbound customer support and lead qualification",
+      "Contact centers seeking AI-assisted call routing, sentiment analysis, and transcription",
+      "Organizations deploying omnichannel bots across voice, WhatsApp, and web chat",
+    ],
+    keyCapabilities: [
+      "24/7 conversational AI voicebots and chatbots with natural language understanding",
+      "Automated omnichannel customer engagement across voice, chat, and video",
+      "Real-time call transcription, sentiment analysis, and agent-assist summaries",
+      "Seamless handoff from AI bot to live human agents with full context",
+    ],
+    businessBenefits: [
+      "Resolves routine customer queries automatically 24/7 without wait times",
+      "Improves agent productivity by automating post-call notes and qualification",
+      "Delivers consistent, scalable customer experiences during peak demand",
+    ],
+    useCases: [
+      {
+        title: "Automated Lead Qualification & Appointment Booking",
+        description:
+          "AI voicebots qualify inbound leads, verify intent, and schedule callbacks or demos in real time.",
+      },
+      {
+        title: "24x7 Intelligent Support Triage",
+        description:
+          "Handles order status, FAQs, and ticket creation automatically, escalating complex issues to live agents.",
+      },
+    ],
+    prerequisites: [
+      "Active Smartflo subscription or enterprise voice/messaging setup",
+      "Defined conversational flows and CRM/webhook endpoints",
+    ],
+    limitationsAndNotes: [
+      "Custom bot training and CRM integrations are scoped during technical onboarding",
+    ],
+    officialProviderLink:
+      "https://www.tatatelebusiness.com/business-communication/integrated-solutions/smartflo-ai/",
+    faqs: [
+      {
+        question: "How does Smartflo AI hand off calls to live agents?",
+        answer:
+          "When a customer requests a human or reaches an escalation rule, Smartflo AI transfers the live call along with the conversation transcript directly to an available agent.",
+      },
+    ],
+  },
+  "azure-ai": {
+    id: "sol_azure_ai",
+    slug: "azure-ai",
+    name: "Azure AI",
+    categorySlug: "cloud-infrastructure",
+    categoryName: "Cloud & Infrastructure",
+    shortSummary:
+      "AI-driven analytics, intelligent automation, and cloud integration powered by Microsoft Azure AI.",
+    overview:
+      "Tata Tele Business Services delivers Microsoft Azure AI solutions to help Indian enterprises modernize operations with predictive analytics, document intelligence, and generative AI workloads. Combined with TTBS connectivity and managed cloud expertise, Azure AI enables secure, compliant enterprise AI adoption.",
+    targetAudience: [
+      "Enterprises building AI-driven analytics, document processing, and copilot workflows",
+      "IT teams modernizing legacy workloads on Microsoft Azure cloud infrastructure",
+      "Organizations requiring enterprise-grade data security and Indian cloud compliance",
+    ],
+    keyCapabilities: [
+      "Azure OpenAI Service and pre-built cognitive APIs for vision, speech, and language",
+      "Automated document intelligence and enterprise knowledge search",
+      "Predictive analytics and machine learning pipelines on scalable Azure compute",
+      "Managed cloud onboarding, architecture advisory, and unified INR billing via TTBS",
+    ],
+    businessBenefits: [
+      "Accelerates decision-making with real-time AI insights and automation",
+      "Reduces manual effort across document-heavy finance, HR, and support workflows",
+      "Enterprise-grade privacy, RBAC governance, and SLA-backed availability",
+    ],
+    useCases: [
+      {
+        title: "Enterprise Knowledge Copilot & Document Processing",
+        description:
+          "Automates invoice extraction, contract review, and internal policy Q&A with Azure AI.",
+      },
+      {
+        title: "Customer Sentiment & Predictive Analytics",
+        description:
+          "Analyzes operational and customer interaction data to uncover trends and churn risks.",
+      },
+    ],
+    prerequisites: [
+      "Microsoft Azure tenant or willingness to onboard via TTBS Cloud Solutions",
+      "Defined data governance and workload requirements",
+    ],
+    limitationsAndNotes: [
+      "Consumption-based Azure AI usage is billed based on deployed models and compute tiers",
+    ],
+    officialProviderLink:
+      "https://www.tatatelebusiness.com/cloud-infrastructure/microsoft-azure/azure-ai/",
+    faqs: [
+      {
+        question: "Does TTBS provide managed support for Azure AI deployment?",
+        answer:
+          "Yes, TTBS and partner specialists assist with architecture sizing, cloud migration, and ongoing managed Azure operations.",
       },
     ],
   },

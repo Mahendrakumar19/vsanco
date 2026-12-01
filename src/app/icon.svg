@@ -1,0 +1,26 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vsancoFavBg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2942" />
+      <stop offset="100%" stop-color="#091828" />
+    </linearGradient>
+    <linearGradient id="vsancoFavLeft" x1="10" y1="12" x2="25" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBE7FF" />
+    </linearGradient>
+    <linearGradient id="vsancoFavRight" x1="22" y1="38" x2="38" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#7DD3FC" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#vsancoFavBg)" />
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="11.25" stroke="white" stroke-opacity="0.14" stroke-width="1.5" />
+  <!-- Left ribbon arm of V -->
+  <path d="M10.5 13.5C10.5 12.6716 11.1716 12 12 12H16.2C16.82 12 17.38 12.38 17.6 12.96L24.5 31.2L21.6 36.8C21.2 37.55 20.1 37.5 19.75 36.72L10.65 14.3C10.55 14.05 10.5 13.78 10.5 13.5Z" fill="url(#vsancoFavLeft)" />
+  <!-- Right sweeping fiber-signal arm of V -->
+  <path d="M32.4 12.96C32.62 12.38 33.18 12 33.8 12H37.2C38.05 12 38.62 12.88 38.28 13.66L26.8 36.65C26.42 37.42 25.35 37.48 24.88 36.75L21.9 32.1L32.4 12.96Z" fill="url(#vsancoFavRight)" />
+  <!-- Connectivity signal arcs -->
+  <path d="M35.5 8.5C37.8 9.2 39.5 10.9 40.2 13.2" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+  <circle cx="35.2" cy="12.2" r="2" fill="#E0F2FE" />
+</svg>

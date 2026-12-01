@@ -58,7 +58,7 @@ export default function RequestAQuotePage({
               <Sparkles className="w-4 h-4" />
               <span>Official Commercial Proposal Request</span>
             </div>
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
               Request a Custom Solution Quotation
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">

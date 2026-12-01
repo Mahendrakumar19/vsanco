@@ -37,7 +37,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
             <HelpCircle className="w-4 h-4" />
             <span>Got Questions?</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
             {title}
           </h2>
           {subtitle && <p className="text-sm text-muted mt-1.5">{subtitle}</p>}

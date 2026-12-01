@@ -96,7 +96,7 @@ export const ComparisonMatrix: React.FC = () => {
           <span className="text-xs font-bold uppercase tracking-wider text-brand-blue">
             Technical Benchmark
           </span>
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-ink tracking-tight mt-1.5">
+          <h2 className="text-2xl sm:text-4xl font-bold text-ink tracking-tight mt-1.5">
             Why Enterprise Leaders Upgrade to Tata Tele Solutions
           </h2>
           <p className="text-base text-muted mt-2">

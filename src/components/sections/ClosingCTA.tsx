@@ -27,7 +27,7 @@ export const ClosingCTA: React.FC<ClosingCTAProps> = ({
           <span>Free Site Feasibility • Official TTBS Partner</span>
         </div>
 
-        <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight max-w-2xl mx-auto">
+        <h2 className="text-2xl sm:text-4xl font-bold tracking-tight max-w-2xl mx-auto">
           {headline}
         </h2>
 

@@ -33,7 +33,7 @@ export const HowEngagementWorks: React.FC = () => {
           <span className="text-xs font-bold uppercase tracking-wider text-brand-blue">
             Structured Onboarding
           </span>
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-ink tracking-tight mt-1.5">
+          <h2 className="text-2xl sm:text-4xl font-bold text-ink tracking-tight mt-1.5">
             How Engagement Works with Vsanco Technologies
           </h2>
           <p className="text-base text-muted mt-2">
@@ -52,7 +52,7 @@ export const HowEngagementWorks: React.FC = () => {
                   <div className="p-3 rounded-xl bg-blue-50 border border-blue-100">
                     {s.icon}
                   </div>
-                  <span className="text-2xl font-black text-slate-200">
+                  <span className="text-2xl font-bold text-slate-200">
                     {s.step}
                   </span>
                 </div>

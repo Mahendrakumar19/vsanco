@@ -44,7 +44,7 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
           <Badge variant="blue" className="mb-3">
             Authorized TTBS Portfolio
           </Badge>
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-ink tracking-tight">
+          <h2 className="text-2xl sm:text-4xl font-bold text-ink tracking-tight">
             Enterprise Solutions Grounded in Official TTBS Capability
           </h2>
           <p className="text-base text-muted mt-3 leading-relaxed">

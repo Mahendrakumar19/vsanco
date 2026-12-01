@@ -35,7 +35,7 @@ export default function ContactPage() {
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-brand-cyan mb-3">
               Authorised Partner of Tata Tele Business Services
             </span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
               Contact Vsanco Technologies
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">

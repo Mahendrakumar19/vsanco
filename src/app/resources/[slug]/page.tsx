@@ -68,7 +68,7 @@ export default function ResourceDetailPage({ params }: Props) {
           <Badge variant="cyan" className="mb-4">
             {resource.category}
           </Badge>
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight leading-tight">
             {resource.title}
           </h1>
 
