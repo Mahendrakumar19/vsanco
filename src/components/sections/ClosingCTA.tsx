@@ -22,12 +22,12 @@ export const ClosingCTA: React.FC<ClosingCTAProps> = ({
     <section className="bg-navy py-16 sm:py-20 text-white relative overflow-hidden">
       <div className="absolute top-0 right-0 w-80 h-80 bg-brand-blue/20 rounded-full blur-3xl pointer-events-none" />
       <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-cyan text-xs font-semibold mb-4 border border-white/15">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-cyan text-xs font-normal mb-4 border border-white/15">
           <ShieldCheck className="w-4 h-4" />
           <span>Free Site Feasibility • Official TTBS Partner</span>
         </div>
 
-        <h2 className="text-2xl sm:text-4xl font-bold tracking-tight max-w-2xl mx-auto">
+        <h2 className="text-2xl sm:text-4xl font-medium tracking-tight max-w-2xl mx-auto">
           {headline}
         </h2>
 
@@ -40,7 +40,7 @@ export const ClosingCTA: React.FC<ClosingCTAProps> = ({
             href={quoteUrl}
             size="lg"
             variant="cyan"
-            className="w-full sm:w-auto gap-2 text-navy font-bold text-base shadow-lg"
+            className="w-full sm:w-auto gap-2 text-navy font-medium text-base shadow-lg"
           >
             <span>Request a Custom Quote</span>
             <ArrowRight className="w-4 h-4" />
@@ -48,7 +48,7 @@ export const ClosingCTA: React.FC<ClosingCTAProps> = ({
 
           <a
             href="tel:9250592505"
-            className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-button text-sm font-semibold border border-white/20 hover:bg-white/10 transition-colors w-full sm:w-auto"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-button text-sm font-normal border border-white/20 hover:bg-white/10 transition-colors w-full sm:w-auto"
           >
             <Phone className="w-4 h-4 text-brand-cyan" />
             <span>Call +91 92505 92505</span>

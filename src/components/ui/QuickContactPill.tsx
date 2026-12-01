@@ -13,7 +13,7 @@ export const QuickContactPill: React.FC = () => {
           <div className="flex items-center justify-between pb-3 border-b border-border">
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="text-xs font-bold text-ink">Vsanco Advisory Desk</span>
+              <span className="text-xs font-medium text-ink">Vsanco Advisory Desk</span>
             </div>
             <button
               type="button"
@@ -34,7 +34,7 @@ export const QuickContactPill: React.FC = () => {
               href="https://wa.me/919250592505?text=Hello%20Vsanco%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Tata%20Tele%20Business%20Services."
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all shadow-sm active:scale-[0.99]"
+              className="flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-medium transition-all shadow-sm active:scale-[0.99]"
             >
               <MessageCircle className="w-4 h-4" />
               <span>WhatsApp: +91 92505 92505</span>
@@ -42,7 +42,7 @@ export const QuickContactPill: React.FC = () => {
 
             <a
               href="tel:9250592505"
-              className="flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-navy hover:bg-navy-dark text-white text-xs font-bold transition-all shadow-sm active:scale-[0.99]"
+              className="flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-navy hover:bg-navy-dark text-white text-xs font-medium transition-all shadow-sm active:scale-[0.99]"
             >
               <Phone className="w-4 h-4 text-brand-cyan" />
               <span>Call: +91 92505 92505</span>
@@ -67,7 +67,7 @@ export const QuickContactPill: React.FC = () => {
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
           <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500" />
         </span>
-        <span className="text-xs font-bold tracking-wide">
+        <span className="text-xs font-medium tracking-wide">
           {isOpen ? "Close Desk" : "Quick Inquiry"}
         </span>
         {isOpen ? (

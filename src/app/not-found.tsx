@@ -6,8 +6,8 @@ export default function NotFound() {
   return (
     <div className="min-h-[60vh] flex items-center justify-center py-20 px-4 bg-surface-muted">
       <div className="max-w-md w-full text-center bg-white p-8 sm:p-10 rounded-card border border-border shadow-card">
-        <span className="text-4xl font-bold text-brand-blue">404</span>
-        <h1 className="text-2xl font-bold text-ink mt-3">Page Not Found</h1>
+        <span className="text-4xl font-medium text-brand-blue">404</span>
+        <h1 className="text-2xl font-medium text-ink mt-3">Page Not Found</h1>
         <p className="text-sm text-muted mt-2 leading-relaxed">
           The page or solution you are looking for might have been updated, moved, or is temporarily unavailable.
         </p>

@@ -20,10 +20,10 @@ export default function PrivacyPolicyPage() {
       <article className="py-16 sm:py-20 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 text-slate-700 leading-relaxed text-sm sm:text-base">
           <div>
-            <span className="text-xs font-bold uppercase text-brand-blue tracking-wider">
+            <span className="text-xs font-medium uppercase text-brand-blue tracking-wider">
               Legal Compliance
             </span>
-            <h1 className="text-3xl sm:text-4xl font-bold text-ink mt-1">
+            <h1 className="text-3xl sm:text-4xl font-medium text-ink mt-1">
               Privacy Policy
             </h1>
             <p className="text-xs text-muted mt-2">
@@ -32,14 +32,14 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">1. Overview</h2>
+            <h2 className="text-xl font-medium text-ink">1. Overview</h2>
             <p>
               Vsanco Technologies (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) operates this B2B website as an authorised partner of Tata Tele Business Services (TTBS). This Privacy Policy explains our practices regarding the collection, use, processing, and protection of business contact and inquiry information when you use our website (vsanco.com) or submit an enterprise enquiry for telecommunications solutions.
             </p>
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">2. Information We Collect</h2>
+            <h2 className="text-xl font-medium text-ink">2. Information We Collect</h2>
             <p>
               We adhere strictly to the principle of data minimization and collect only information required to evaluate, process, and respond to your enterprise request:
             </p>
@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">3. Purpose and Legal Basis for Processing</h2>
+            <h2 className="text-xl font-medium text-ink">3. Purpose and Legal Basis for Processing</h2>
             <p>
               We process submitted data exclusively for the following legitimate business purposes:
             </p>
@@ -65,28 +65,28 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">4. Sharing and Disclosure</h2>
+            <h2 className="text-xl font-medium text-ink">4. Sharing and Disclosure</h2>
             <p>
               We do not sell, rent, or trade your personal or business data to third parties. We share enquiry information solely with <strong>Tata Teleservices Limited / Tata Tele Business Services</strong> for the purpose of validating service availability, scheduling site feasibility audits, and issuing authorized commercial proposals.
             </p>
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">5. Data Retention</h2>
+            <h2 className="text-xl font-medium text-ink">5. Data Retention</h2>
             <p>
               Enquiry records are retained in our secure operational systems only for the duration required to process your transaction or maintain ongoing commercial relationship records, typically up to 24 months, after which they are safely purged.
             </p>
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">6. Your Rights</h2>
+            <h2 className="text-xl font-medium text-ink">6. Your Rights</h2>
             <p>
               In accordance with applicable Indian data protection principles, you have the right to request access to the data we hold regarding your inquiry, request rectification of inaccurate records, or request deletion of your information from our advisory systems. Requests may be directed to our grievance officer.
             </p>
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">7. Grievance Officer & Contact</h2>
+            <h2 className="text-xl font-medium text-ink">7. Grievance Officer & Contact</h2>
             <p>
               For privacy inquiries, data correction, or grievance escalation, please contact:
             </p>

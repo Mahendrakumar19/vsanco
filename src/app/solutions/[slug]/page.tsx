@@ -97,7 +97,7 @@ export default function SolutionDetailPage({ params }: Props) {
               <Badge variant="cyan" className="mb-4">
                 Approved TTBS Category
               </Badge>
-              <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+              <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
                 {category.name}
               </h1>
               <p className="text-lg text-slate-300 mt-2 font-medium text-sky-200">
@@ -117,7 +117,7 @@ export default function SolutionDetailPage({ params }: Props) {
               {/* Left Column: Products in this category */}
               <div className="lg:col-span-7 space-y-10">
                 <div>
-                  <h2 className="text-2xl font-bold text-ink mb-4">
+                  <h2 className="text-2xl font-medium text-ink mb-4">
                     Authorized Offerings in {category.name}
                   </h2>
                   <p className="text-sm text-muted mb-6 leading-relaxed">
@@ -132,10 +132,10 @@ export default function SolutionDetailPage({ params }: Props) {
                       >
                         <div className="flex items-start justify-between gap-4">
                           <div>
-                            <span className="text-xs font-semibold text-brand-blue uppercase tracking-wider">
+                            <span className="text-xs font-normal text-brand-blue uppercase tracking-wider">
                               Product Overview
                             </span>
-                            <h3 className="text-xl font-bold text-ink mt-0.5">
+                            <h3 className="text-xl font-medium text-ink mt-0.5">
                               {prod.name}
                             </h3>
                           </div>
@@ -158,7 +158,7 @@ export default function SolutionDetailPage({ params }: Props) {
                           </span>
                           <Link
                             href={`/solutions/${prod.slug}`}
-                            className="font-bold text-brand-blue hover:underline inline-flex items-center gap-1"
+                            className="font-medium text-brand-blue hover:underline inline-flex items-center gap-1"
                           >
                             <span>Read Full Specification</span>
                             <ArrowRight className="w-3.5 h-3.5" />
@@ -171,7 +171,7 @@ export default function SolutionDetailPage({ params }: Props) {
 
                 {/* Selection Considerations */}
                 <div className="bg-surface-muted p-6 rounded-card border border-border">
-                  <h3 className="font-bold text-base text-ink mb-3 flex items-center gap-2">
+                  <h3 className="font-medium text-base text-ink mb-3 flex items-center gap-2">
                     <Info className="w-4 h-4 text-brand-blue" />
                     <span>Key Evaluation Considerations</span>
                   </h3>
@@ -250,7 +250,7 @@ export default function SolutionDetailPage({ params }: Props) {
                 Tata Tele Business Services Solution
               </Badge>
             </div>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               {product.name}
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-4 leading-relaxed">
@@ -268,7 +268,7 @@ export default function SolutionDetailPage({ params }: Props) {
             <div className="lg:col-span-7 space-y-12">
               {/* Overview */}
               <div>
-                <h2 className="text-2xl font-bold text-ink mb-3">
+                <h2 className="text-2xl font-medium text-ink mb-3">
                   Product Overview & Technical Description
                 </h2>
                 <p className="text-sm text-slate-700 leading-relaxed">
@@ -278,7 +278,7 @@ export default function SolutionDetailPage({ params }: Props) {
 
               {/* Who it is for */}
               <div className="bg-surface-muted p-6 rounded-card border border-border">
-                <h3 className="text-base font-bold text-ink mb-3 flex items-center gap-2">
+                <h3 className="text-base font-medium text-ink mb-3 flex items-center gap-2">
                   <Building className="w-5 h-5 text-brand-blue" />
                   <span>Ideal For Organizations That Need:</span>
                 </h3>
@@ -294,7 +294,7 @@ export default function SolutionDetailPage({ params }: Props) {
 
               {/* Core Verified Capabilities */}
               <div>
-                <h2 className="text-xl font-bold text-ink mb-4">
+                <h2 className="text-xl font-medium text-ink mb-4">
                   Core Verified Capabilities
                 </h2>
                 <div className="grid grid-cols-1 gap-3">
@@ -314,7 +314,7 @@ export default function SolutionDetailPage({ params }: Props) {
 
               {/* Real Enterprise Use Cases */}
               <div>
-                <h2 className="text-xl font-bold text-ink mb-4">
+                <h2 className="text-xl font-medium text-ink mb-4">
                   Enterprise Use Cases
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -323,7 +323,7 @@ export default function SolutionDetailPage({ params }: Props) {
                       key={idx}
                       className="p-5 rounded-xl border border-border bg-surface-muted/40"
                     >
-                      <h4 className="font-bold text-sm text-ink mb-1.5">
+                      <h4 className="font-medium text-sm text-ink mb-1.5">
                         {uc.title}
                       </h4>
                       <p className="text-xs text-muted leading-relaxed">
@@ -337,7 +337,7 @@ export default function SolutionDetailPage({ params }: Props) {
               {/* Prerequisites & Limitations */}
               <div className="p-6 rounded-card border border-amber-200 bg-amber-50/50 space-y-4">
                 <div>
-                  <h4 className="font-bold text-sm text-amber-900 flex items-center gap-2 mb-2">
+                  <h4 className="font-medium text-sm text-amber-900 flex items-center gap-2 mb-2">
                     <AlertCircle className="w-4 h-4 text-amber-700" />
                     <span>Deployment Prerequisites</span>
                   </h4>
@@ -352,7 +352,7 @@ export default function SolutionDetailPage({ params }: Props) {
                 </div>
 
                 <div className="pt-3 border-t border-amber-200/80">
-                  <h4 className="font-bold text-sm text-amber-900 mb-2">
+                  <h4 className="font-medium text-sm text-amber-900 mb-2">
                     Operational Boundaries & Availability
                   </h4>
                   <ul className="space-y-1.5 text-xs text-amber-800 leading-relaxed">
@@ -386,7 +386,7 @@ export default function SolutionDetailPage({ params }: Props) {
                   href={product.officialProviderLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-bold text-brand-blue hover:underline inline-flex items-center gap-1"
+                  className="font-medium text-brand-blue hover:underline inline-flex items-center gap-1"
                 >
                   <span>View Provider Source Document</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -413,7 +413,7 @@ export default function SolutionDetailPage({ params }: Props) {
       {relatedProducts.length > 0 && (
         <section className="py-14 bg-surface-muted/60 border-t border-border">
           <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
-            <h3 className="text-lg font-bold text-ink mb-6">
+            <h3 className="text-lg font-medium text-ink mb-6">
               Related Offerings in {product.categoryName}
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -424,14 +424,14 @@ export default function SolutionDetailPage({ params }: Props) {
                   className="bg-white border border-border rounded-xl p-5 hover:border-brand-blue hover:shadow-card transition-all group flex flex-col justify-between"
                 >
                   <div>
-                    <h4 className="font-bold text-sm text-ink group-hover:text-brand-blue transition-colors">
+                    <h4 className="font-medium text-sm text-ink group-hover:text-brand-blue transition-colors">
                       {rel.name}
                     </h4>
                     <p className="text-xs text-muted mt-2 line-clamp-2 leading-relaxed">
                       {rel.shortSummary}
                     </p>
                   </div>
-                  <div className="mt-4 pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-brand-blue">
+                  <div className="mt-4 pt-3 border-t border-border/60 flex items-center justify-between text-xs font-normal text-brand-blue">
                     <span>View Specifications</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>

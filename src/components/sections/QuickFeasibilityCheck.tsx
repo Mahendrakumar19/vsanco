@@ -27,11 +27,11 @@ export const QuickFeasibilityCheck: React.FC = () => {
         <div className="bg-white/10 border border-white/15 rounded-card p-6 sm:p-8 backdrop-blur-md">
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-1.5 max-w-xl">
-              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-cyan">
+              <div className="inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-brand-cyan">
                 <MapPin className="w-3.5 h-3.5" />
                 <span>Noida Sector 62 & Pan-India Network Coverage</span>
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-white">
+              <h3 className="text-xl sm:text-2xl font-medium tracking-tight text-white">
                 Check Physical Fiber Feasibility for Your Office
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
@@ -70,7 +70,7 @@ export const QuickFeasibilityCheck: React.FC = () => {
                 type="submit"
                 variant="cyan"
                 size="md"
-                className="gap-2 shrink-0 font-bold text-navy"
+                className="gap-2 shrink-0 font-medium text-navy"
               >
                 <span>Verify Feasibility</span>
                 <ArrowRight className="w-4 h-4" />

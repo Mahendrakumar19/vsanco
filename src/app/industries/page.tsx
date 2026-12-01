@@ -49,7 +49,7 @@ export default function IndustriesIndexPage() {
             <Badge variant="cyan" className="mb-4">
               Sector Specialization
             </Badge>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Enterprise Telecom Built for Your Industry
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
@@ -75,10 +75,10 @@ export default function IndustriesIndexPage() {
                     {industryIcons[ind.slug] || <Briefcase className="w-6 h-6 text-brand-blue" />}
                   </div>
 
-                  <h2 className="text-xl font-bold text-ink group-hover:text-brand-blue transition-colors">
+                  <h2 className="text-xl font-medium text-ink group-hover:text-brand-blue transition-colors">
                     {ind.name}
                   </h2>
-                  <p className="text-xs font-semibold text-brand-blue mt-1">
+                  <p className="text-xs font-normal text-brand-blue mt-1">
                     {ind.headline}
                   </p>
                   <p className="text-xs sm:text-sm text-muted mt-3 leading-relaxed line-clamp-3">
@@ -86,7 +86,7 @@ export default function IndustriesIndexPage() {
                   </p>
 
                   <div className="mt-6 pt-4 border-t border-border space-y-2">
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-2">
+                    <span className="text-[11px] font-medium uppercase tracking-wider text-slate-400 block mb-2">
                       Recommended Solutions:
                     </span>
                     {ind.recommendedSolutions.slice(0, 2).map((rec) => (
@@ -101,7 +101,7 @@ export default function IndustriesIndexPage() {
                 <div className="mt-6 pt-4 border-t border-border">
                   <Link
                     href={`/industries/${ind.slug}`}
-                    className="w-full text-xs font-bold text-brand-blue group-hover:text-brand-hover inline-flex items-center justify-between"
+                    className="w-full text-xs font-medium text-brand-blue group-hover:text-brand-hover inline-flex items-center justify-between"
                   >
                     <span>Explore Industry Blueprint</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

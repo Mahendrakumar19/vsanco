@@ -33,11 +33,11 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
     <div className="w-full">
       {title && (
         <div className="mb-8">
-          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-blue mb-2">
+          <div className="inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-brand-blue mb-2">
             <HelpCircle className="w-4 h-4" />
             <span>Got Questions?</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-medium text-ink tracking-tight">
             {title}
           </h2>
           {subtitle && <p className="text-sm text-muted mt-1.5">{subtitle}</p>}
@@ -55,7 +55,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
               <button
                 type="button"
                 onClick={() => toggleIndex(index)}
-                className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-ink hover:text-brand-blue transition-colors focus-visible:outline-none focus-visible:bg-surface-muted"
+                className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-normal text-sm sm:text-base text-ink hover:text-brand-blue transition-colors focus-visible:outline-none focus-visible:bg-surface-muted"
                 aria-expanded={isOpen}
               >
                 <span>{item.question}</span>

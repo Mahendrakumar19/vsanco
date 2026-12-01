@@ -30,10 +30,10 @@ export const HowEngagementWorks: React.FC = () => {
     <section className="py-16 sm:py-24 bg-white">
       <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="text-xs font-bold uppercase tracking-wider text-brand-blue">
+          <span className="text-xs font-medium uppercase tracking-wider text-brand-blue">
             Structured Onboarding
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold text-ink tracking-tight mt-1.5">
+          <h2 className="text-2xl sm:text-4xl font-medium text-ink tracking-tight mt-1.5">
             How Engagement Works with Vsanco Technologies
           </h2>
           <p className="text-base text-muted mt-2">
@@ -52,17 +52,17 @@ export const HowEngagementWorks: React.FC = () => {
                   <div className="p-3 rounded-xl bg-blue-50 border border-blue-100">
                     {s.icon}
                   </div>
-                  <span className="text-2xl font-bold text-slate-200">
+                  <span className="text-2xl font-medium text-slate-200">
                     {s.step}
                   </span>
                 </div>
-                <h3 className="text-lg font-bold text-ink mb-2">{s.title}</h3>
+                <h3 className="text-lg font-medium text-ink mb-2">{s.title}</h3>
                 <p className="text-sm text-muted leading-relaxed">
                   {s.description}
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-border flex items-center text-xs font-semibold text-brand-blue">
+              <div className="mt-6 pt-4 border-t border-border flex items-center text-xs font-normal text-brand-blue">
                 <span>Phase {idx + 1} Milestone</span>
               </div>
             </div>

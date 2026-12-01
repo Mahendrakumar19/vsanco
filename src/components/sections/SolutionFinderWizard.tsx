@@ -178,11 +178,11 @@ export const SolutionFinderWizard: React.FC = () => {
     <section className="py-16 sm:py-24 bg-surface-muted border-y border-border">
       <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100/70 text-brand-blue text-xs font-bold uppercase tracking-wider mb-3">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100/70 text-brand-blue text-xs font-medium uppercase tracking-wider mb-3">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Interactive Solution Finder</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-medium text-ink tracking-tight">
             Find the Exact TTBS Offering for Your Organization
           </h2>
           <p className="text-sm text-muted mt-2">
@@ -194,7 +194,7 @@ export const SolutionFinderWizard: React.FC = () => {
           {!completed ? (
             <div className="space-y-6">
               {/* Step indicator */}
-              <div className="flex items-center justify-between text-xs font-semibold text-slate-400 border-b border-border pb-3">
+              <div className="flex items-center justify-between text-xs font-normal text-slate-400 border-b border-border pb-3">
                 <span>
                   Step {currentStep + 1} of {QUESTIONS.length}
                 </span>
@@ -205,7 +205,7 @@ export const SolutionFinderWizard: React.FC = () => {
 
               {/* Question header */}
               <div>
-                <h3 className="text-lg sm:text-xl font-bold text-ink">
+                <h3 className="text-lg sm:text-xl font-medium text-ink">
                   {QUESTIONS[currentStep].title}
                 </h3>
                 <p className="text-xs sm:text-sm text-muted mt-1">
@@ -225,7 +225,7 @@ export const SolutionFinderWizard: React.FC = () => {
                     className="w-full text-left p-4 rounded-xl border border-border hover:border-brand-blue hover:bg-blue-50/40 transition-all duration-150 flex items-center justify-between group focus-visible:ring-2 focus-visible:ring-brand-blue"
                   >
                     <div>
-                      <div className="text-sm font-bold text-ink group-hover:text-brand-blue transition-colors">
+                      <div className="text-sm font-medium text-ink group-hover:text-brand-blue transition-colors">
                         {opt.label}
                       </div>
                       <div className="text-xs text-muted mt-0.5">
@@ -243,7 +243,7 @@ export const SolutionFinderWizard: React.FC = () => {
               <div className="flex items-center justify-between border-b border-border pb-4">
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                  <span className="text-xs font-bold text-emerald-800 uppercase tracking-wide">
+                  <span className="text-xs font-medium text-emerald-800 uppercase tracking-wide">
                     Tailored Recommendation
                   </span>
                 </div>
@@ -262,17 +262,17 @@ export const SolutionFinderWizard: React.FC = () => {
                   {recommendation.icon}
                 </div>
                 <div className="space-y-1">
-                  <span className="text-xs font-bold text-brand-blue uppercase tracking-wider">
+                  <span className="text-xs font-medium text-brand-blue uppercase tracking-wider">
                     {recommendation.category}
                   </span>
-                  <h3 className="text-xl font-bold text-ink">
+                  <h3 className="text-xl font-medium text-ink">
                     {recommendation.title}
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed pt-1">
                     {recommendation.reason}
                   </p>
                   <div className="text-xs font-medium text-slate-500 pt-1">
-                    <span className="font-semibold text-slate-700">Estimated Scope:</span>{" "}
+                    <span className="font-normal text-slate-700">Estimated Scope:</span>{" "}
                     {recommendation.recommendedBandwidthOrPlan}
                   </div>
                 </div>

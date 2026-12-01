@@ -130,22 +130,22 @@ export const VsancoLogo: React.FC<{
       <div className="flex flex-col">
         <div className="flex items-baseline gap-1.5">
           <span
-            className={`font-bold text-[19px] sm:text-[21px] tracking-tight leading-none ${
-              isDark ? "text-ink" : "text-white"
+            className={`font-medium text-[19px] sm:text-[21px] tracking-tight leading-none ${
+              isDark ? "text-brand-blue" : "text-brand-cyan"
             }`}
           >
             Vsanco
           </span>
           <span
-            className={`text-[11px] font-semibold uppercase tracking-[0.14em] ${
-              isDark ? "text-brand-blue" : "text-brand-cyan"
+            className={`text-[11px] font-normal uppercase tracking-[0.14em] ${
+              isDark ? "text-slate-600" : "text-slate-300"
             }`}
           >
             Technologies
           </span>
         </div>
         <span
-          className={`text-[9.5px] font-medium tracking-[0.12em] uppercase mt-1 ${
+          className={`text-[9.5px] font-normal tracking-[0.12em] uppercase mt-1 ${
             isDark ? "text-slate-500" : "text-slate-300"
           }`}
         >
@@ -176,7 +176,7 @@ export const PartnerLockup: React.FC<{
       />
       <div className="hidden sm:flex flex-col justify-center">
         <span
-          className={`text-[9px] font-semibold uppercase tracking-wider ${
+          className={`text-[9px] font-normal uppercase tracking-wider ${
             isDark ? "text-slate-400" : "text-slate-300"
           }`}
         >

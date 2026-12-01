@@ -21,7 +21,7 @@ export default function ErrorBoundary({
         <div className="w-12 h-12 rounded-full bg-red-100 text-red-600 flex items-center justify-center mx-auto mb-4">
           <AlertCircle className="w-6 h-6" />
         </div>
-        <h1 className="text-xl font-bold text-ink">Something went wrong</h1>
+        <h1 className="text-xl font-medium text-ink">Something went wrong</h1>
         <p className="text-sm text-muted mt-2 leading-relaxed">
           An unexpected operational error occurred while rendering this page.
         </p>

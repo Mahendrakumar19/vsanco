@@ -142,12 +142,12 @@ export const LeadForm: React.FC<LeadFormProps> = ({
     return (
       <div className="bg-emerald-50 border border-emerald-200 rounded-card p-8 text-center animate-in fade-in duration-200">
         <CheckCircle2 className="w-14 h-14 text-emerald-600 mx-auto mb-4" />
-        <h3 className="text-xl font-bold text-ink mb-2">
+        <h3 className="text-xl font-medium text-ink mb-2">
           Thank You! Your Request Has Been Received.
         </h3>
         <p className="text-sm text-slate-700 max-w-md mx-auto mb-4">
           Your enquiry reference ID is{" "}
-          <span className="font-mono font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">
+          <span className="font-mono font-medium text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded">
             {leadReference || "RECEIVED"}
           </span>
           . Our enterprise solutions specialist will contact you shortly to verify feasibility.
@@ -160,7 +160,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
   return (
     <div className="bg-white border border-border rounded-card p-6 sm:p-8 shadow-card">
       <div className="mb-6">
-        <h3 className="text-xl sm:text-2xl font-bold text-ink tracking-tight">
+        <h3 className="text-xl sm:text-2xl font-medium text-ink tracking-tight">
           {headline}
         </h3>
         <p className="text-sm text-muted mt-1.5 leading-relaxed">{subheadline}</p>
@@ -170,7 +170,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
         <div className="mb-6 p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm flex items-start gap-3">
           <AlertCircle className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />
           <div>
-            <span className="font-semibold">Submission Problem:</span> {errorMessage}
+            <span className="font-normal">Submission Problem:</span> {errorMessage}
           </div>
         </div>
       )}
@@ -195,7 +195,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
           <div>
             <label
               htmlFor="fullName"
-              className="block text-xs font-semibold uppercase text-slate-700 tracking-wider mb-1.5"
+              className="block text-xs font-normal uppercase text-slate-700 tracking-wider mb-1.5"
             >
               Full Name <span className="text-brand-blue">*</span>
             </label>
@@ -222,7 +222,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
           <div>
             <label
               htmlFor="companyName"
-              className="block text-xs font-semibold uppercase text-slate-700 tracking-wider mb-1.5"
+              className="block text-xs font-normal uppercase text-slate-700 tracking-wider mb-1.5"
             >
               Company Name <span className="text-brand-blue">*</span>
             </label>
@@ -252,7 +252,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
           <div>
             <label
               htmlFor="businessEmail"
-              className="block text-xs font-semibold uppercase text-slate-700 tracking-wider mb-1.5"
+              className="block text-xs font-normal uppercase text-slate-700 tracking-wider mb-1.5"
             >
               Work Email <span className="text-brand-blue">*</span>
             </label>
@@ -279,7 +279,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
           <div>
             <label
               htmlFor="phone"
-              className="block text-xs font-semibold uppercase text-slate-700 tracking-wider mb-1.5"
+              className="block text-xs font-normal uppercase text-slate-700 tracking-wider mb-1.5"
             >
               Business Phone <span className="text-brand-blue">*</span>
             </label>
@@ -308,7 +308,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
         <div>
           <label
             htmlFor="solutionSlug"
-            className="block text-xs font-semibold uppercase text-slate-700 tracking-wider mb-1.5"
+            className="block text-xs font-normal uppercase text-slate-700 tracking-wider mb-1.5"
           >
             Solution of Interest <span className="text-brand-blue">*</span>
           </label>
@@ -416,7 +416,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
         <div>
           <label
             htmlFor="message"
-            className="block text-xs font-semibold uppercase text-slate-700 tracking-wider mb-1.5"
+            className="block text-xs font-normal uppercase text-slate-700 tracking-wider mb-1.5"
           >
             Brief Requirement Description (Optional)
           </label>
@@ -463,7 +463,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({
             type="submit"
             size="lg"
             variant="primary"
-            className="w-full gap-2 text-base font-semibold shadow-md"
+            className="w-full gap-2 text-base font-normal shadow-md"
             disabled={status === "loading"}
           >
             {status === "loading" ? (

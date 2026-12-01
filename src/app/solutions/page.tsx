@@ -51,7 +51,7 @@ export default function SolutionsIndexPage() {
             <Badge variant="cyan" className="mb-4">
               Authorized TTBS Portfolio
             </Badge>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Enterprise Solutions Directory
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
@@ -79,10 +79,10 @@ export default function SolutionsIndexPage() {
                       {iconMap[cat.iconName]}
                     </div>
                     <div>
-                      <span className="text-xs font-bold text-brand-blue uppercase tracking-wider">
+                      <span className="text-xs font-medium text-brand-blue uppercase tracking-wider">
                         Category 0{idx + 1}
                       </span>
-                      <h2 className="text-2xl font-bold text-ink mt-0.5">
+                      <h2 className="text-2xl font-medium text-ink mt-0.5">
                         {cat.name}
                       </h2>
                       <p className="text-sm font-medium text-slate-600 mt-1">
@@ -127,7 +127,7 @@ export default function SolutionsIndexPage() {
 
                 {/* Individual Products Grid */}
                 <div className="mt-8">
-                  <span className="text-xs font-bold uppercase tracking-wider text-slate-500 block mb-4">
+                  <span className="text-xs font-medium uppercase tracking-wider text-slate-500 block mb-4">
                     Available Approved Products in this Category:
                   </span>
 
@@ -142,14 +142,14 @@ export default function SolutionsIndexPage() {
                           className="bg-white border border-border rounded-xl p-5 hover:border-brand-blue hover:shadow-card transition-all group flex flex-col justify-between"
                         >
                           <div>
-                            <h3 className="font-bold text-sm text-ink group-hover:text-brand-blue transition-colors">
+                            <h3 className="font-medium text-sm text-ink group-hover:text-brand-blue transition-colors">
                               {sol.name}
                             </h3>
                             <p className="text-xs text-muted mt-2 line-clamp-2 leading-relaxed">
                               {sol.shortSummary}
                             </p>
                           </div>
-                          <div className="mt-4 pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-brand-blue">
+                          <div className="mt-4 pt-3 border-t border-border/60 flex items-center justify-between text-xs font-normal text-brand-blue">
                             <span>Read Technical Spec</span>
                             <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                           </div>

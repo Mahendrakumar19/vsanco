@@ -11,7 +11,7 @@ export const PartnerTrustStrip: React.FC = () => {
               <Shield className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-bold text-sm text-ink">Authorised TTBS Partner</h4>
+              <h4 className="font-medium text-sm text-ink">Authorised TTBS Partner</h4>
               <p className="text-xs text-muted mt-0.5 leading-relaxed">
                 Vsanco Technologies is an authorized business partner with direct access to TTBS engineering.
               </p>
@@ -23,7 +23,7 @@ export const PartnerTrustStrip: React.FC = () => {
               <FileCheck className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-bold text-sm text-ink">Direct Operator Invoicing</h4>
+              <h4 className="font-medium text-sm text-ink">Direct Operator Invoicing</h4>
               <p className="text-xs text-muted mt-0.5 leading-relaxed">
                 Official billing and contracts executed directly with Tata Teleservices Limited.
               </p>
@@ -35,7 +35,7 @@ export const PartnerTrustStrip: React.FC = () => {
               <Network className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-bold text-sm text-ink">Strict Carrier SLAs</h4>
+              <h4 className="font-medium text-sm text-ink">Strict Carrier SLAs</h4>
               <p className="text-xs text-muted mt-0.5 leading-relaxed">
                 Up to 99.5%+ uptime guaranteed with proactive 24x7 NOC monitoring and MTTR benchmarks.
               </p>
@@ -47,7 +47,7 @@ export const PartnerTrustStrip: React.FC = () => {
               <Headset className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-bold text-sm text-ink">Noida Sector 62 Advisory Desk</h4>
+              <h4 className="font-medium text-sm text-ink">Noida Sector 62 Advisory Desk</h4>
               <p className="text-xs text-muted mt-0.5 leading-relaxed">
                 Local consultative guidance at Sector 62 (Green Boulevard) paired with direct support at +91 92505 92505.
               </p>

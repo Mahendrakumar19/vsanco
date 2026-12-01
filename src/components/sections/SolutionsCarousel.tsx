@@ -46,11 +46,11 @@ export const SolutionsCarousel: React.FC = () => {
         {/* Section Header with Carousel Navigation Controls */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-blue mb-2">
+            <div className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-brand-blue mb-2">
               <span className="w-2 h-2 rounded-full bg-brand-blue" />
               Certified Enterprise Solutions Portfolio
             </div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-medium text-ink tracking-tight">
               Popular Tata Tele Business Services
             </h2>
             <p className="text-sm text-slate-500 mt-1 max-w-xl">
@@ -94,13 +94,13 @@ export const SolutionsCarousel: React.FC = () => {
                   <Badge variant="blue">
                     {sol.categoryName}
                   </Badge>
-                  <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                  <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wider">
                     TTBS Certified
                   </span>
                 </div>
 
                 {/* Title */}
-                <h3 className="text-lg font-bold text-ink group-hover:text-brand-blue transition-colors leading-snug mb-2">
+                <h3 className="text-lg font-medium text-ink group-hover:text-brand-blue transition-colors leading-snug mb-2">
                   <Link href={`/solutions/${sol.slug}`}>{sol.name}</Link>
                 </h3>
 
@@ -124,14 +124,14 @@ export const SolutionsCarousel: React.FC = () => {
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between">
                 <Link
                   href={`/solutions/${sol.slug}`}
-                  className="text-xs font-bold text-brand-blue hover:text-brand-blue-dark inline-flex items-center gap-1 group-hover:gap-1.5 transition-all"
+                  className="text-xs font-medium text-brand-blue hover:text-brand-blue-dark inline-flex items-center gap-1 group-hover:gap-1.5 transition-all"
                 >
                   <span>View Details</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
                 <Link
                   href={`/request-a-quote?solution=${encodeURIComponent(sol.name)}`}
-                  className="text-[11px] font-bold px-3 py-1.5 rounded-lg bg-blue-50 text-brand-blue hover:bg-brand-blue hover:text-white transition-colors"
+                  className="text-[11px] font-medium px-3 py-1.5 rounded-lg bg-blue-50 text-brand-blue hover:bg-brand-blue hover:text-white transition-colors"
                 >
                   Get Quote
                 </Link>

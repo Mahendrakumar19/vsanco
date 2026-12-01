@@ -48,7 +48,7 @@ export const SiteFooter: React.FC = () => {
 
           {/* Solutions Column */}
           <div className="space-y-3">
-            <h4 className="text-sm font-bold text-white tracking-wider uppercase">
+            <h4 className="text-sm font-medium text-white tracking-wider uppercase">
               Solutions
             </h4>
             <ul className="space-y-2 text-sm">
@@ -75,7 +75,7 @@ export const SiteFooter: React.FC = () => {
 
           {/* Industries Column */}
           <div className="space-y-3">
-            <h4 className="text-sm font-bold text-white tracking-wider uppercase">
+            <h4 className="text-sm font-medium text-white tracking-wider uppercase">
               By Industry
             </h4>
             <ul className="space-y-2 text-sm">
@@ -132,7 +132,7 @@ export const SiteFooter: React.FC = () => {
 
           {/* Quick Links & Legal Column */}
           <div className="space-y-3">
-            <h4 className="text-sm font-bold text-white tracking-wider uppercase">
+            <h4 className="text-sm font-medium text-white tracking-wider uppercase">
               Company & Legal
             </h4>
             <ul className="space-y-2 text-sm">
@@ -182,7 +182,7 @@ export const SiteFooter: React.FC = () => {
         <div className="py-6 my-6 border-b border-navy-light/60 bg-navy-dark/70 rounded-xl p-4 sm:p-5 text-xs text-slate-300 leading-relaxed flex items-start gap-3">
           <ShieldAlert className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
           <div className="space-y-1">
-            <p className="font-semibold text-slate-200">
+            <p className="font-normal text-slate-200">
               Important Channel Partner and Intellectual Property Disclaimer:
             </p>
             <p>

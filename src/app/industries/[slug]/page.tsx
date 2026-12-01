@@ -66,7 +66,7 @@ export default function IndustryDetailPage({ params }: Props) {
             <Badge variant="cyan" className="mb-4">
               Industry Architecture
             </Badge>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               {industry.name}
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-2 font-medium text-sky-200">
@@ -87,7 +87,7 @@ export default function IndustryDetailPage({ params }: Props) {
             <div className="lg:col-span-7 space-y-12">
               {/* Sector Challenges */}
               <div>
-                <h2 className="text-2xl font-bold text-ink mb-4 flex items-center gap-2">
+                <h2 className="text-2xl font-medium text-ink mb-4 flex items-center gap-2">
                   <AlertTriangle className="w-5 h-5 text-amber-500" />
                   <span>Key Operational Challenges in {industry.name}</span>
                 </h2>
@@ -105,7 +105,7 @@ export default function IndustryDetailPage({ params }: Props) {
 
               {/* Recommended TTBS Solutions */}
               <div>
-                <h2 className="text-2xl font-bold text-ink mb-4">
+                <h2 className="text-2xl font-medium text-ink mb-4">
                   Recommended Tata Tele Business Services Blueprint
                 </h2>
                 <div className="space-y-4">
@@ -115,12 +115,12 @@ export default function IndustryDetailPage({ params }: Props) {
                       className="bg-white border border-border rounded-card p-6 shadow-subtle hover:border-brand-blue/60 transition-colors"
                     >
                       <div className="flex items-center justify-between gap-4 mb-2">
-                        <h3 className="text-base font-bold text-ink">
+                        <h3 className="text-base font-medium text-ink">
                           {sol.name}
                         </h3>
                         <Link
                           href={`/solutions/${sol.slug}`}
-                          className="text-xs font-bold text-brand-blue hover:underline inline-flex items-center gap-1"
+                          className="text-xs font-medium text-brand-blue hover:underline inline-flex items-center gap-1"
                         >
                           <span>Spec</span>
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -136,7 +136,7 @@ export default function IndustryDetailPage({ params }: Props) {
 
               {/* Key Benefits */}
               <div className="bg-surface-muted p-6 rounded-card border border-border">
-                <h3 className="text-base font-bold text-ink mb-3">
+                <h3 className="text-base font-medium text-ink mb-3">
                   Measurable Business Outcomes
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-slate-700">

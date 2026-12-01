@@ -22,9 +22,9 @@ export const Button: React.FC<ButtonProps> = ({
     "inline-flex items-center justify-center font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-button select-none";
 
   const sizeStyles = {
-    sm: "px-3.5 py-1.5 text-xs font-semibold",
-    md: "px-5 py-2.5 text-sm font-semibold",
-    lg: "px-7 py-3.5 text-base font-semibold",
+    sm: "px-3.5 py-1.5 text-xs font-normal",
+    md: "px-5 py-2.5 text-sm font-normal",
+    lg: "px-7 py-3.5 text-base font-normal",
   };
 
   const variantStyles = {
@@ -37,7 +37,7 @@ export const Button: React.FC<ButtonProps> = ({
     ghost:
       "text-ink hover:bg-surface-muted hover:text-brand-blue focus-visible:ring-brand-blue",
     cyan:
-      "bg-brand-cyan text-navy font-bold hover:bg-sky-400 focus-visible:ring-brand-cyan shadow-sm active:scale-[0.99]",
+      "bg-brand-cyan text-navy font-medium hover:bg-sky-400 focus-visible:ring-brand-cyan shadow-sm active:scale-[0.99]",
   };
 
   const combinedClasses = cn(

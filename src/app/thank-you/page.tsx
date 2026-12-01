@@ -37,11 +37,11 @@ function ThankYouContent({
         <CheckCircle2 className="w-10 h-10" />
       </div>
 
-      <span className="text-xs font-bold text-emerald-800 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+      <span className="text-xs font-medium text-emerald-800 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
         Submission Confirmed
       </span>
 
-      <h1 className="text-2xl sm:text-3xl font-bold text-ink mt-4 tracking-tight">
+      <h1 className="text-2xl sm:text-3xl font-medium text-ink mt-4 tracking-tight">
         Thank You for Your Enterprise Enquiry
       </h1>
 
@@ -53,7 +53,7 @@ function ThankYouContent({
         <div className="mt-6 p-4 rounded-xl bg-surface-muted border border-border inline-block text-left text-xs max-w-sm w-full">
           <div className="flex justify-between items-center text-slate-500 mb-1">
             <span>Enquiry Reference ID:</span>
-            <span className="font-mono font-bold text-ink text-sm bg-white px-2 py-0.5 rounded border border-border">
+            <span className="font-mono font-medium text-ink text-sm bg-white px-2 py-0.5 rounded border border-border">
               {leadId}
             </span>
           </div>
@@ -70,7 +70,7 @@ function ThankYouContent({
 
       {/* Immediate Next Steps Timeline */}
       <div className="mt-8 text-left border-t border-border pt-6 space-y-3">
-        <h2 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+        <h2 className="text-xs font-medium uppercase tracking-wider text-slate-500">
           What to Expect Next:
         </h2>
         <div className="space-y-2 text-xs text-slate-700">

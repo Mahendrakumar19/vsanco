@@ -93,10 +93,10 @@ export const ComparisonMatrix: React.FC = () => {
     <section className="py-16 sm:py-24 bg-white border-y border-border">
       <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-10">
-          <span className="text-xs font-bold uppercase tracking-wider text-brand-blue">
+          <span className="text-xs font-medium uppercase tracking-wider text-brand-blue">
             Technical Benchmark
           </span>
-          <h2 className="text-2xl sm:text-4xl font-bold text-ink tracking-tight mt-1.5">
+          <h2 className="text-2xl sm:text-4xl font-medium text-ink tracking-tight mt-1.5">
             Why Enterprise Leaders Upgrade to Tata Tele Solutions
           </h2>
           <p className="text-base text-muted mt-2">
@@ -108,7 +108,7 @@ export const ComparisonMatrix: React.FC = () => {
             <button
               type="button"
               onClick={() => setActiveTab("connectivity")}
-              className={`px-5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+              className={`px-5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all ${
                 activeTab === "connectivity"
                   ? "bg-navy text-white shadow-sm"
                   : "text-slate-600 hover:text-ink"
@@ -119,7 +119,7 @@ export const ComparisonMatrix: React.FC = () => {
             <button
               type="button"
               onClick={() => setActiveTab("telephony")}
-              className={`px-5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+              className={`px-5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all ${
                 activeTab === "telephony"
                   ? "bg-navy text-white shadow-sm"
                   : "text-slate-600 hover:text-ink"
@@ -132,7 +132,7 @@ export const ComparisonMatrix: React.FC = () => {
 
         {/* Comparison Table */}
         <div className="bg-white border border-border rounded-card overflow-hidden shadow-card max-w-4xl mx-auto">
-          <div className="grid grid-cols-12 bg-slate-900 text-white p-4 sm:p-5 text-xs sm:text-sm font-bold">
+          <div className="grid grid-cols-12 bg-slate-900 text-white p-4 sm:p-5 text-xs sm:text-sm font-medium">
             <div className="col-span-4 sm:col-span-4 text-slate-300">
               Technical Parameter
             </div>
@@ -151,10 +151,10 @@ export const ComparisonMatrix: React.FC = () => {
                 key={idx}
                 className="grid grid-cols-12 p-4 sm:p-5 text-xs sm:text-sm hover:bg-surface-muted/40 transition-colors items-center"
               >
-                <div className="col-span-4 sm:col-span-4 font-bold text-ink pr-3">
+                <div className="col-span-4 sm:col-span-4 font-medium text-ink pr-3">
                   {r.feature}
                 </div>
-                <div className="col-span-4 sm:col-span-4 font-semibold text-slate-900 pr-3 flex items-start gap-2">
+                <div className="col-span-4 sm:col-span-4 font-normal text-slate-900 pr-3 flex items-start gap-2">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span className="leading-snug">{r.ttbs}</span>
                 </div>

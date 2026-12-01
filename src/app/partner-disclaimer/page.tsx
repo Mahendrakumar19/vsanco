@@ -21,11 +21,11 @@ export default function PartnerDisclaimerPage() {
       <article className="py-16 sm:py-20 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 text-slate-700 leading-relaxed text-sm sm:text-base">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-xs font-semibold mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-xs font-normal mb-3">
               <ShieldAlert className="w-4 h-4 text-amber-600" />
               <span>Mandatory Disclosure Notice</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl font-bold text-ink">
+            <h1 className="text-3xl sm:text-4xl font-medium text-ink">
               Channel Partner & Brand Disclaimer
             </h1>
             <p className="text-xs text-muted mt-2">
@@ -34,7 +34,7 @@ export default function PartnerDisclaimerPage() {
           </div>
 
           <div className="p-6 rounded-card bg-amber-50/60 border border-amber-200 text-amber-950 space-y-3 text-sm">
-            <h2 className="font-bold text-base text-amber-900">
+            <h2 className="font-medium text-base text-amber-900">
               Clear Summary of Legal Relationship
             </h2>
             <p>
@@ -43,16 +43,16 @@ export default function PartnerDisclaimerPage() {
           </div>
 
           <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200">
-            <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider block">
+            <span className="text-xs font-normal text-slate-500 uppercase tracking-wider block">
               Official Provider Brand:
             </span>
-            <span className="text-sm font-bold text-ink">
+            <span className="text-sm font-medium text-ink">
               Tata Tele Business Services (Tata Teleservices Limited)
             </span>
           </div>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">1. Partner Authorization Scope</h2>
+            <h2 className="text-xl font-medium text-ink">1. Partner Authorization Scope</h2>
             <p>
               Vsanco Technologies is authorized to promote, market, consult on, and facilitate customer inquiries for enterprise telecommunication and cloud products offered under the Tata Tele Business Services brand portfolio.
             </p>
@@ -62,7 +62,7 @@ export default function PartnerDisclaimerPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">2. Contracting, Invoicing & Service Delivery</h2>
+            <h2 className="text-xl font-medium text-ink">2. Contracting, Invoicing & Service Delivery</h2>
             <p>
               Every telecommunication service, including but not limited to Smart Internet Leased Lines, MPLS VPN circuits, SIP Trunks, Smartflo Cloud Telephony licenses, and Toll-Free numbers, is provided under direct commercial contracts executed between the customer and <strong>Tata Teleservices Limited / Tata Teleservices (Maharashtra) Limited</strong>.
             </p>
@@ -74,7 +74,7 @@ export default function PartnerDisclaimerPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">3. Intellectual Property & Trademarks</h2>
+            <h2 className="text-xl font-medium text-ink">3. Intellectual Property & Trademarks</h2>
             <p>
               The names &quot;Tata&quot;, &quot;Tata Tele Business Services&quot;, &quot;TTBS&quot;, &quot;Smartflo&quot;, and all related logos, product names, and brand designs are registered trademarks of their respective owners. Their display on this website is solely to accurately identify authorized offerings available through the partnership.
             </p>
@@ -84,7 +84,7 @@ export default function PartnerDisclaimerPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">4. Product Availability & Feasibility Disclaimer</h2>
+            <h2 className="text-xl font-medium text-ink">4. Product Availability & Feasibility Disclaimer</h2>
             <p>
               Products, specifications, bandwidth tiers, and SLAs presented on this website are based on current official provider materials. However:
             </p>
@@ -96,7 +96,7 @@ export default function PartnerDisclaimerPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-ink">5. Official TTBS Portal Reference</h2>
+            <h2 className="text-xl font-medium text-ink">5. Official TTBS Portal Reference</h2>
             <p>
               For complete corporate information and official public filings of the telecom provider, please visit the official Tata Tele Business Services corporate website:
             </p>
@@ -105,7 +105,7 @@ export default function PartnerDisclaimerPage() {
                 href="https://www.tatatelebusiness.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-surface-muted hover:bg-slate-200 border border-border text-xs sm:text-sm font-semibold text-brand-blue transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-surface-muted hover:bg-slate-200 border border-border text-xs sm:text-sm font-normal text-brand-blue transition-colors"
               >
                 <span>Visit Official TTBS Website (tatatelebusiness.com)</span>
                 <ExternalLink className="w-4 h-4" />

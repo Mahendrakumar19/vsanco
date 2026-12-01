@@ -31,7 +31,7 @@ export default function ResourcesIndexPage() {
             <Badge variant="cyan" className="mb-4">
               Buyer Education
             </Badge>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Enterprise Telecom Knowledge Base
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
@@ -54,7 +54,7 @@ export default function ResourcesIndexPage() {
               >
                 <div>
                   <div className="flex items-center gap-3 text-xs text-muted mb-3">
-                    <span className="font-bold text-brand-blue uppercase tracking-wider">
+                    <span className="font-medium text-brand-blue uppercase tracking-wider">
                       {art.category}
                     </span>
                     <span>•</span>
@@ -69,7 +69,7 @@ export default function ResourcesIndexPage() {
                     </span>
                   </div>
 
-                  <h2 className="text-xl font-bold text-ink group-hover:text-brand-blue transition-colors">
+                  <h2 className="text-xl font-medium text-ink group-hover:text-brand-blue transition-colors">
                     {art.title}
                   </h2>
 
@@ -81,7 +81,7 @@ export default function ResourcesIndexPage() {
                 <div className="mt-6 pt-4 border-t border-border">
                   <Link
                     href={`/resources/${art.slug}`}
-                    className="text-xs font-bold text-brand-blue group-hover:text-brand-hover inline-flex items-center gap-1.5"
+                    className="text-xs font-medium text-brand-blue group-hover:text-brand-hover inline-flex items-center gap-1.5"
                   >
                     <span>Read Complete Guide</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

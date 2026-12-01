@@ -44,7 +44,7 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
           <Badge variant="blue" className="mb-3">
             Authorized TTBS Portfolio
           </Badge>
-          <h2 className="text-2xl sm:text-4xl font-bold text-ink tracking-tight">
+          <h2 className="text-2xl sm:text-4xl font-medium text-ink tracking-tight">
             Enterprise Solutions Grounded in Official TTBS Capability
           </h2>
           <p className="text-base text-muted mt-3 leading-relaxed">
@@ -64,12 +64,12 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
                   <div className="p-3 rounded-xl bg-blue-50 border border-blue-100 group-hover:bg-brand-blue group-hover:text-white transition-colors">
                     {categoryIcons[cat.iconName]}
                   </div>
-                  <span className="text-xs font-semibold text-slate-400">
+                  <span className="text-xs font-normal text-slate-400">
                     {cat.solutions.length} Products
                   </span>
                 </div>
 
-                <h3 className="text-lg font-bold text-ink group-hover:text-brand-blue transition-colors">
+                <h3 className="text-lg font-medium text-ink group-hover:text-brand-blue transition-colors">
                   {cat.name}
                 </h3>
                 <p className="text-xs font-medium text-brand-blue mt-0.5">
@@ -80,7 +80,7 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
                 </p>
 
                 <div className="mt-5 pt-4 border-t border-border space-y-2">
-                  <span className="text-xs font-semibold uppercase text-slate-400 tracking-wider block mb-2">
+                  <span className="text-xs font-normal uppercase text-slate-400 tracking-wider block mb-2">
                     Key Offerings:
                   </span>
                   {cat.solutions.slice(0, 3).map((solSlug) => {
@@ -103,7 +103,7 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
               <div className="mt-6 pt-4 border-t border-border flex items-center justify-between">
                 <Link
                   href={`/solutions/${cat.slug}`}
-                  className="text-xs font-bold text-brand-blue group-hover:text-brand-hover inline-flex items-center gap-1.5"
+                  className="text-xs font-medium text-brand-blue group-hover:text-brand-hover inline-flex items-center gap-1.5"
                 >
                   <span>Explore Category</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -123,7 +123,7 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
           <div className="text-center mt-12">
             <Link
               href="/solutions"
-              className="inline-flex items-center gap-2 font-bold text-sm text-brand-blue hover:text-brand-hover"
+              className="inline-flex items-center gap-2 font-medium text-sm text-brand-blue hover:text-brand-hover"
             >
               <span>View All 7 TTBS Solution Categories</span>
               <ArrowRight className="w-4 h-4" />

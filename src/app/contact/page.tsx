@@ -32,10 +32,10 @@ export default function ContactPage() {
       <section className="bg-navy text-white py-16 sm:py-20">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="inline-block text-xs font-bold uppercase tracking-wider text-brand-cyan mb-3">
+            <span className="inline-block text-xs font-medium uppercase tracking-wider text-brand-cyan mb-3">
               Authorised Partner of Tata Tele Business Services
             </span>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Contact Vsanco Technologies
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
@@ -54,7 +54,7 @@ export default function ContactPage() {
             {/* Left Column: Verified Contact Information & Operational Transparency */}
             <div className="lg:col-span-5 space-y-8">
               <div>
-                <h2 className="text-2xl font-bold text-ink mb-2">
+                <h2 className="text-2xl font-medium text-ink mb-2">
                   Direct Communication Channels
                 </h2>
                 <p className="text-xs sm:text-sm text-muted leading-relaxed">
@@ -68,16 +68,16 @@ export default function ContactPage() {
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs font-semibold uppercase text-slate-500 tracking-wider">
+                    <span className="text-xs font-normal uppercase text-slate-500 tracking-wider">
                       Office Address (Noida)
                     </span>
-                    <div className="text-sm font-bold text-ink mt-0.5">
+                    <div className="text-sm font-medium text-ink mt-0.5">
                       Vsanco Technologies
                     </div>
                     <p className="text-xs text-slate-600 mt-1 leading-relaxed">
                       Room No. 501, 5th Floor, Tower C, Block C, Green Boulevard, B-9/A, Sector 62, Near Noida Electronic City Metro Station, Noida, Uttar Pradesh 201301, India
                     </p>
-                    <div className="mt-2 inline-flex items-center gap-1 text-[11px] font-semibold text-brand-blue">
+                    <div className="mt-2 inline-flex items-center gap-1 text-[11px] font-normal text-brand-blue">
                       <Navigation className="w-3 h-3" />
                       <span>Near Noida Electronic City Metro Station / Sector 62</span>
                     </div>
@@ -89,10 +89,10 @@ export default function ContactPage() {
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs font-semibold uppercase text-slate-500 tracking-wider">
+                    <span className="text-xs font-normal uppercase text-slate-500 tracking-wider">
                       Call & WhatsApp Hotline
                     </span>
-                    <div className="text-base font-bold text-ink mt-0.5 flex flex-wrap items-center gap-3">
+                    <div className="text-base font-medium text-ink mt-0.5 flex flex-wrap items-center gap-3">
                       <a href="tel:9250592505" className="hover:text-brand-blue transition-colors">
                         +91 92505 92505
                       </a>
@@ -100,7 +100,7 @@ export default function ContactPage() {
                         href="https://wa.me/919250592505?text=Hello%20Vsanco%20Technologies,%20I%20would%20like%20to%20inquire%20about%20Tata%20Tele%20Business%20Services."
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-xs font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"
+                        className="inline-flex items-center gap-1 text-xs font-medium text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200 hover:bg-emerald-100 transition-colors"
                       >
                         <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                         Chat on WhatsApp
@@ -117,10 +117,10 @@ export default function ContactPage() {
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs font-semibold uppercase text-slate-500 tracking-wider">
+                    <span className="text-xs font-normal uppercase text-slate-500 tracking-wider">
                       Enterprise Email Inquiries
                     </span>
-                    <div className="text-base font-bold text-ink mt-0.5">
+                    <div className="text-base font-medium text-ink mt-0.5">
                       sales@vsanco.com
                     </div>
                     <span className="text-xs text-slate-500 block mt-1">
@@ -134,10 +134,10 @@ export default function ContactPage() {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs font-semibold uppercase text-slate-500 tracking-wider">
+                    <span className="text-xs font-normal uppercase text-slate-500 tracking-wider">
                       Working Hours
                     </span>
-                    <div className="text-sm font-bold text-ink mt-0.5">
+                    <div className="text-sm font-medium text-ink mt-0.5">
                       Monday to Saturday: 9:30 AM to 6:30 PM IST
                     </div>
                     <span className="text-xs text-slate-500 block mt-1">
@@ -149,7 +149,7 @@ export default function ContactPage() {
 
               {/* Support Separation Callout */}
               <div className="p-5 rounded-card bg-slate-50 border border-slate-200 text-xs text-slate-600 space-y-2">
-                <div className="font-bold text-slate-800 flex items-center gap-1.5">
+                <div className="font-medium text-slate-800 flex items-center gap-1.5">
                   <Headphones className="w-4 h-4 text-brand-blue" />
                   <span>Existing Customer Support Escalations:</span>
                 </div>

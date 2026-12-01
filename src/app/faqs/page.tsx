@@ -57,7 +57,7 @@ export default function FAQsPage() {
       <section className="bg-navy text-white py-16 sm:py-20">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Frequently Asked Questions
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
@@ -89,7 +89,7 @@ export default function FAQsPage() {
             <button
               type="button"
               onClick={() => setSelectedCategory("all")}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors ${
+              className={`px-3.5 py-1.5 rounded-full text-xs font-normal transition-colors ${
                 selectedCategory === "all"
                   ? "bg-brand-blue text-white"
                   : "bg-surface-muted text-slate-600 hover:bg-slate-200"
@@ -102,7 +102,7 @@ export default function FAQsPage() {
                 key={g.categorySlug}
                 type="button"
                 onClick={() => setSelectedCategory(g.categorySlug)}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors ${
+                className={`px-3.5 py-1.5 rounded-full text-xs font-normal transition-colors ${
                   selectedCategory === g.categorySlug
                     ? "bg-brand-blue text-white"
                     : "bg-surface-muted text-slate-600 hover:bg-slate-200"
@@ -117,7 +117,7 @@ export default function FAQsPage() {
           {filteredGroups.length === 0 ? (
             <div className="text-center py-16 bg-surface-muted rounded-card border border-border">
               <HelpCircle className="w-10 h-10 text-slate-400 mx-auto mb-3" />
-              <h3 className="font-bold text-ink">No matching questions found</h3>
+              <h3 className="font-medium text-ink">No matching questions found</h3>
               <p className="text-xs text-muted mt-1">
                 Try searching with different terms or contact our sales specialists directly.
               </p>
@@ -129,7 +129,7 @@ export default function FAQsPage() {
             <div className="space-y-12">
               {filteredGroups.map((group, gIdx) => (
                 <div key={group.categorySlug} className="space-y-4">
-                  <h2 className="text-xl font-bold text-ink border-l-4 border-brand-blue pl-3">
+                  <h2 className="text-xl font-medium text-ink border-l-4 border-brand-blue pl-3">
                     {group.category}
                   </h2>
 
@@ -146,7 +146,7 @@ export default function FAQsPage() {
                           <button
                             type="button"
                             onClick={() => toggleItem(itemId)}
-                            className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-ink hover:text-brand-blue transition-colors focus-visible:outline-none focus-visible:bg-surface-muted"
+                            className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-normal text-sm sm:text-base text-ink hover:text-brand-blue transition-colors focus-visible:outline-none focus-visible:bg-surface-muted"
                             aria-expanded={isOpen}
                           >
                             <span>{item.question}</span>

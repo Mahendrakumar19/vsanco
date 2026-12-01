@@ -68,7 +68,7 @@ export default function ResourceDetailPage({ params }: Props) {
           <Badge variant="cyan" className="mb-4">
             {resource.category}
           </Badge>
-          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-medium tracking-tight leading-tight">
             {resource.title}
           </h1>
 
@@ -96,13 +96,13 @@ export default function ResourceDetailPage({ params }: Props) {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Table of contents */}
           <div className="mb-12 p-6 rounded-card bg-surface-muted border border-border">
-            <h3 className="font-bold text-sm text-ink mb-3 uppercase tracking-wider">
+            <h3 className="font-medium text-sm text-ink mb-3 uppercase tracking-wider">
               Table of Contents
             </h3>
             <ol className="space-y-2 text-xs sm:text-sm text-slate-700">
               {resource.tableOfContents.map((toc, idx) => (
                 <li key={idx} className="flex items-center gap-2">
-                  <span className="font-semibold text-brand-blue">{idx + 1}.</span>
+                  <span className="font-normal text-brand-blue">{idx + 1}.</span>
                   <span>{toc}</span>
                 </li>
               ))}
@@ -113,7 +113,7 @@ export default function ResourceDetailPage({ params }: Props) {
           <div className="space-y-10 text-slate-800 leading-relaxed">
             {resource.content.map((sec, idx) => (
               <section key={idx} className="space-y-4">
-                <h2 className="text-xl sm:text-2xl font-bold text-ink pt-2">
+                <h2 className="text-xl sm:text-2xl font-medium text-ink pt-2">
                   {sec.heading}
                 </h2>
                 {sec.paragraphs.map((p, pIdx) => (
@@ -128,10 +128,10 @@ export default function ResourceDetailPage({ params }: Props) {
           {/* Related Solution Banner */}
           {relatedSolution && (
             <div className="mt-14 p-6 sm:p-8 rounded-card bg-gradient-to-br from-blue-50/60 to-white border border-blue-200">
-              <span className="text-xs font-bold text-brand-blue uppercase tracking-wider block mb-1">
+              <span className="text-xs font-medium text-brand-blue uppercase tracking-wider block mb-1">
                 Featured Implementation Solution
               </span>
-              <h3 className="text-xl font-bold text-ink">
+              <h3 className="text-xl font-medium text-ink">
                 {relatedSolution.name}
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">

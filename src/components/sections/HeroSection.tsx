@@ -35,13 +35,13 @@ export const HeroSection: React.FC = () => {
           <div className="lg:col-span-7 space-y-6">
             {/* Prominent Partner Badge with Official Tata Logo */}
             <div className="inline-flex items-center gap-3 px-4 py-2 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md">
-              <span className="text-xs font-bold uppercase tracking-wider text-slate-300">
+              <span className="text-xs font-medium uppercase tracking-wider text-slate-300">
                 Authorised Partner of:
               </span>
               <TataTeleLogo variant="white" size="sm" />
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-5xl font-bold tracking-tight leading-[1.15] text-white">
+            <h1 className="text-3xl sm:text-5xl lg:text-5xl font-medium tracking-tight leading-[1.15] text-white">
               Enterprise connectivity and cloud communication,{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-sky-200 to-white">
                 engineered for performance.
@@ -61,7 +61,7 @@ export const HeroSection: React.FC = () => {
                 href="/request-a-quote"
                 size="lg"
                 variant="cyan"
-                className="gap-2 text-navy font-bold text-base shadow-lg"
+                className="gap-2 text-navy font-medium text-base shadow-lg"
               >
                 <span>Talk to a Solutions Expert</span>
                 <ArrowRight className="w-4 h-4" />
@@ -116,7 +116,7 @@ export const HeroSection: React.FC = () => {
                       <Server className="w-5 h-5" />
                     </div>
                     <div>
-                      <div className="text-xs font-semibold text-white">
+                      <div className="text-xs font-normal text-white">
                         Smart Internet Leased Line
                       </div>
                       <div className="text-[11px] text-slate-400">
@@ -124,7 +124,7 @@ export const HeroSection: React.FC = () => {
                       </div>
                     </div>
                   </div>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                  <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                     SLA Active
                   </span>
                 </div>
@@ -136,7 +136,7 @@ export const HeroSection: React.FC = () => {
                       <PhoneCall className="w-5 h-5" />
                     </div>
                     <div>
-                      <div className="text-xs font-semibold text-white">
+                      <div className="text-xs font-normal text-white">
                         Smartflo Cloud Telephony & IVR
                       </div>
                       <div className="text-[11px] text-slate-400">
@@ -144,7 +144,7 @@ export const HeroSection: React.FC = () => {
                       </div>
                     </div>
                   </div>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30">
+                  <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30">
                     Multi-Agent
                   </span>
                 </div>
@@ -156,7 +156,7 @@ export const HeroSection: React.FC = () => {
                       <Globe className="w-5 h-5" />
                     </div>
                     <div>
-                      <div className="text-xs font-semibold text-white">
+                      <div className="text-xs font-normal text-white">
                         MPLS & Managed SD-WAN
                       </div>
                       <div className="text-[11px] text-slate-400">
@@ -164,7 +164,7 @@ export const HeroSection: React.FC = () => {
                       </div>
                     </div>
                   </div>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">
+                  <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">
                     High QoS
                   </span>
                 </div>
@@ -178,7 +178,7 @@ export const HeroSection: React.FC = () => {
                 </div>
                 <Link
                   href="/solutions"
-                  className="text-brand-cyan hover:underline font-semibold flex items-center gap-1"
+                  className="text-brand-cyan hover:underline font-normal flex items-center gap-1"
                 >
                   Solutions Index →
                 </Link>

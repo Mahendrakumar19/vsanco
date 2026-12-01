@@ -124,12 +124,12 @@ export const HeroSlider: React.FC = () => {
 
   return (
     <section
-      className="relative bg-slate-100 overflow-hidden border-b border-border"
+      className="relative bg-white overflow-hidden border-b border-border"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
-      {/* Full-Width 1920x600 Banner Slider */}
-      <div className="relative w-full h-[240px] sm:h-[380px] lg:h-[500px] xl:h-[540px] overflow-hidden">
+      {/* Fit-to-Screen 1920x600 Banner Slider (Exact 16:5 Aspect Ratio, Zero Cropping) */}
+      <div className="relative w-full aspect-[16/5] bg-slate-100 overflow-hidden">
         {SLIDES.map((slide, idx) => {
           const isActive = idx === currentSlide;
           return (
@@ -147,7 +147,7 @@ export const HeroSlider: React.FC = () => {
               <img
                 src={slide.image}
                 alt={slide.alt}
-                className="w-full h-full object-cover object-left sm:object-center"
+                className="w-full h-full object-contain object-center"
               />
             </Link>
           );
@@ -158,22 +158,22 @@ export const HeroSlider: React.FC = () => {
           type="button"
           onClick={prevSlide}
           aria-label="Previous Slide"
-          className="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 z-20 p-2 rounded-full bg-black/35 hover:bg-black/65 text-white backdrop-blur-sm border border-white/25 transition-all focus:outline-none focus:ring-2 focus:ring-brand-blue hidden sm:flex items-center justify-center shadow-md"
+          className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-20 p-1.5 sm:p-2 rounded-full bg-black/35 hover:bg-black/65 text-white backdrop-blur-sm border border-white/25 transition-all focus:outline-none focus:ring-2 focus:ring-brand-blue flex items-center justify-center shadow-md"
         >
-          <ChevronLeft className="w-5 h-5" />
+          <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5" />
         </button>
 
         <button
           type="button"
           onClick={nextSlide}
           aria-label="Next Slide"
-          className="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 z-20 p-2 rounded-full bg-black/35 hover:bg-black/65 text-white backdrop-blur-sm border border-white/25 transition-all focus:outline-none focus:ring-2 focus:ring-brand-blue hidden sm:flex items-center justify-center shadow-md lg:hidden"
+          className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-20 p-1.5 sm:p-2 rounded-full bg-black/35 hover:bg-black/65 text-white backdrop-blur-sm border border-white/25 transition-all focus:outline-none focus:ring-2 focus:ring-brand-blue flex lg:hidden items-center justify-center shadow-md"
         >
-          <ChevronRight className="w-5 h-5" />
+          <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5" />
         </button>
 
         {/* Bottom Slide Indicators */}
-        <div className="absolute bottom-3 sm:bottom-5 left-1/2 lg:left-1/3 -translate-x-1/2 z-20 flex items-center gap-2">
+        <div className="absolute bottom-2 sm:bottom-4 left-1/2 lg:left-1/3 -translate-x-1/2 z-20 flex items-center gap-2">
           {SLIDES.map((slide, idx) => {
             const isCurrent = idx === currentSlide;
             return (
@@ -184,8 +184,8 @@ export const HeroSlider: React.FC = () => {
                 aria-label={`Jump to slide ${idx + 1}: ${slide.alt}`}
                 className={`transition-all duration-300 rounded-full ${
                   isCurrent
-                    ? "w-8 h-2.5 bg-brand-blue shadow-sm ring-1 ring-white/70"
-                    : "w-2.5 h-2.5 bg-slate-400/70 hover:bg-white"
+                    ? "w-7 sm:w-8 h-2 bg-brand-blue shadow-sm ring-1 ring-white/70"
+                    : "w-2 h-2 bg-slate-400/70 hover:bg-white"
                 }`}
               />
             );
@@ -193,152 +193,125 @@ export const HeroSlider: React.FC = () => {
         </div>
       </div>
 
-      {/* Right-Aligned Overlaid Callback Form on Desktop (Clean Card Below on Mobile/Tablet) */}
+      {/* Compact Right-Aligned Callback Form on Desktop (Clean Card Below on Mobile/Tablet) */}
       <div className="lg:absolute lg:inset-0 lg:pointer-events-none lg:z-20">
-        <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-end py-6 lg:py-0">
-          <div className="w-full lg:w-[390px] xl:w-[410px] pointer-events-auto bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 shadow-elevated border border-slate-200/90 text-ink">
-            <div className="border-b border-slate-200 pb-3 mb-3.5">
-              <div className="flex items-center justify-between mb-1">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-brand-blue">
-                  Quick Feasibility Desk
-                </span>
-                <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  Live Response
-                </span>
+        <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-end py-5 lg:py-0">
+          <div className="w-full lg:w-[360px] xl:w-[380px] pointer-events-auto bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 shadow-elevated border border-slate-200/90 text-ink">
+            <div className="border-b border-slate-200 pb-2.5 mb-3 flex items-center justify-between">
+              <div>
+                <h2 className="text-base font-medium text-ink leading-tight">
+                  Request a Call Back
+                </h2>
+                <p className="text-[11px] text-slate-500 mt-0.5">
+                  Verify local TTBS fiber coverage &amp; pricing
+                </p>
               </div>
-              <h2 className="text-lg font-bold text-ink">Request a Call Back</h2>
-              <p className="text-xs text-slate-500 mt-0.5">
-                Share your details to verify local TTBS fiber coverage &amp; pricing.
-              </p>
+              <span className="inline-flex items-center gap-1 text-[10px] font-medium text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200 shrink-0">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                Live
+              </span>
             </div>
 
             {formSubmitted ? (
-              <div className="py-5 text-center space-y-2.5">
-                <div className="w-11 h-11 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
-                  <CheckCircle2 className="w-6 h-6" />
+              <div className="py-4 text-center space-y-2">
+                <div className="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                  <CheckCircle2 className="w-5 h-5" />
                 </div>
-                <h3 className="font-bold text-base text-ink">Thank You!</h3>
+                <h3 className="font-medium text-sm text-ink">Thank You!</h3>
                 <p className="text-xs text-slate-600 max-w-xs mx-auto">
-                  Our TTBS enterprise specialist will reach out shortly to discuss feasibility.
+                  Our TTBS specialist will reach out shortly.
                 </p>
                 <button
                   type="button"
                   onClick={() => setFormSubmitted(false)}
-                  className="text-xs font-semibold text-brand-blue hover:underline pt-1 block mx-auto"
+                  className="text-xs font-medium text-brand-blue hover:underline pt-1 block mx-auto"
                 >
                   Submit another inquiry
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleFormSubmit} className="space-y-2.5">
+              <form onSubmit={handleFormSubmit} className="space-y-2">
                 {formError && (
                   <div className="p-2 rounded-lg bg-red-50 text-red-700 text-xs border border-red-200">
                     {formError}
                   </div>
                 )}
 
-                <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1">
-                    Full Name *
-                  </label>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   <input
                     type="text"
                     required
+                    aria-label="Full Name"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    placeholder="e.g. Rajesh Sharma"
-                    className="w-full px-3 py-1.5 rounded-lg text-sm border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
+                    placeholder="Full Name *"
+                    className="w-full px-3 py-1.5 rounded-lg text-xs border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
+                  />
+                  <input
+                    type="tel"
+                    required
+                    aria-label="Phone Number"
+                    value={formData.phone}
+                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                    placeholder="Phone Number *"
+                    className="w-full px-3 py-1.5 rounded-lg text-xs border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
                   />
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1">
-                      Phone Number *
-                    </label>
-                    <input
-                      type="tel"
-                      required
-                      value={formData.phone}
-                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      placeholder="e.g. 9250592505"
-                      className="w-full px-3 py-1.5 rounded-lg text-sm border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1">
-                      Work Email *
-                    </label>
-                    <input
-                      type="email"
-                      required
-                      value={formData.email}
-                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      placeholder="name@company.com"
-                      className="w-full px-3 py-1.5 rounded-lg text-sm border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
-                    />
-                  </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <input
+                    type="email"
+                    required
+                    aria-label="Work Email"
+                    value={formData.email}
+                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    placeholder="Work Email *"
+                    className="w-full px-3 py-1.5 rounded-lg text-xs border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
+                  />
+                  <input
+                    type="text"
+                    aria-label="Location / City"
+                    value={formData.city}
+                    onChange={(e) => setFormData({ ...formData, city: e.target.value })}
+                    placeholder="City (e.g. Noida)"
+                    className="w-full px-3 py-1.5 rounded-lg text-xs border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
+                  />
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1">
-                      Solution Required
-                    </label>
-                    <select
-                      value={formData.solution}
-                      onChange={(e) => setFormData({ ...formData, solution: e.target.value })}
-                      className="w-full px-3 py-1.5 rounded-lg text-sm border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800"
-                    >
-                      <option value="Smart Internet">Smart Internet</option>
-                      <option value="Smartflo">Smartflo</option>
-                      <option value="SIP Trunk">SIP Trunk</option>
-                      <option value="Smartflo AI">Smartflo AI</option>
-                      <option value="Azure AI">Azure AI</option>
-                      <option value="SD-WAN iFLX">SD-WAN iFLX</option>
-                      <option value="Smart VPN-MPLS">Smart VPN-MPLS</option>
-                      <option value="Toll Free Services">Toll Free Services</option>
-                      <option value="Smart DDoS">Smart DDoS</option>
-                      <option value="WhatsApp Business Platform">WhatsApp Business Platform</option>
-                      <option value="Microsoft 365">Microsoft 365</option>
-                      <option value="Google Workspace">Google Workspace</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1">
-                      Location / City
-                    </label>
-                    <input
-                      type="text"
-                      value={formData.city}
-                      onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                      placeholder="e.g. Noida, Delhi NCR"
-                      className="w-full px-3 py-1.5 rounded-lg text-sm border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800 placeholder:text-slate-400"
-                    />
-                  </div>
-                </div>
+                <select
+                  aria-label="Solution Required"
+                  value={formData.solution}
+                  onChange={(e) => setFormData({ ...formData, solution: e.target.value })}
+                  className="w-full px-3 py-1.5 rounded-lg text-xs border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800"
+                >
+                  <option value="Smart Internet">Smart Internet</option>
+                  <option value="Smartflo">Smartflo</option>
+                  <option value="SIP Trunk">SIP Trunk</option>
+                  <option value="Smartflo AI">Smartflo AI</option>
+                  <option value="Azure AI">Azure AI</option>
+                  <option value="SD-WAN iFLX">SD-WAN iFLX</option>
+                  <option value="Smart VPN-MPLS">Smart VPN-MPLS</option>
+                  <option value="Toll Free Services">Toll Free Services</option>
+                  <option value="Smart DDoS">Smart DDoS</option>
+                  <option value="WhatsApp Business Platform">WhatsApp Business Platform</option>
+                  <option value="Microsoft 365">Microsoft 365</option>
+                  <option value="Google Workspace">Google Workspace</option>
+                </select>
 
-                <div className="pt-1.5">
-                  <Button
-                    type="submit"
-                    disabled={formSubmitting}
-                    className="w-full justify-center bg-brand-blue hover:bg-brand-hover text-white font-semibold py-2.5 rounded-lg shadow-sm transition-all gap-2"
-                  >
-                    {formSubmitting ? (
-                      <span>Submitting...</span>
-                    ) : (
-                      <>
-                        <Send className="w-4 h-4" />
-                        <span>Request Call Back Now</span>
-                      </>
-                    )}
-                  </Button>
-                </div>
-
-                <p className="text-[10px] text-slate-500 text-center leading-tight">
-                  Official TTBS Authorised Partner Feasibility Desk
-                </p>
+                <Button
+                  type="submit"
+                  disabled={formSubmitting}
+                  className="w-full justify-center bg-brand-blue hover:bg-brand-hover text-white font-medium py-2 rounded-lg shadow-sm transition-all gap-2 text-xs"
+                >
+                  {formSubmitting ? (
+                    <span>Submitting...</span>
+                  ) : (
+                    <>
+                      <Send className="w-3.5 h-3.5" />
+                      <span>Request Call Back Now</span>
+                    </>
+                  )}
+                </Button>
               </form>
             )}
           </div>

@@ -58,10 +58,10 @@ export default function AboutPage() {
       <section className="bg-navy text-white py-16 sm:py-24">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="inline-block text-xs font-bold uppercase tracking-wider text-brand-cyan mb-3">
+            <span className="inline-block text-xs font-medium uppercase tracking-wider text-brand-cyan mb-3">
               Authorised Partner of Tata Tele Business Services
             </span>
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-medium tracking-tight leading-tight">
               A dedicated enterprise partner for business connectivity and communications.
             </h1>
             <p className="text-base sm:text-lg text-slate-300 mt-4 leading-relaxed">
@@ -75,7 +75,7 @@ export default function AboutPage() {
       <section className="py-12 bg-white border-b border-border">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="p-6 sm:p-8 rounded-card bg-blue-50/60 border border-blue-200/80">
-            <h2 className="text-lg font-bold text-ink mb-2">
+            <h2 className="text-lg font-medium text-ink mb-2">
               Our Role & Operational Boundary
             </h2>
             <p className="text-sm text-slate-700 leading-relaxed">
@@ -93,11 +93,11 @@ export default function AboutPage() {
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white p-6 sm:p-8 rounded-card border border-border shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="space-y-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-blue flex items-center gap-1.5">
+              <span className="text-xs font-medium uppercase tracking-wider text-brand-blue flex items-center gap-1.5">
                 <MapPin className="w-4 h-4" />
                 <span>Noida Sector 62 Advisory Center</span>
               </span>
-              <h3 className="text-xl font-bold text-ink">
+              <h3 className="text-xl font-medium text-ink">
                 Located at Green Boulevard, Tower C, Sector 62, Noida
               </h3>
               <p className="text-sm text-muted max-w-2xl leading-relaxed">
@@ -115,10 +115,10 @@ export default function AboutPage() {
       <section className="py-16 sm:py-24 bg-white">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-brand-blue">
+            <span className="text-xs font-medium uppercase tracking-wider text-brand-blue">
               Our Methodology
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl font-medium text-ink tracking-tight mt-1">
               How We Help You Choose & Deploy
             </h2>
             <p className="text-sm text-muted mt-2">
@@ -133,7 +133,7 @@ export default function AboutPage() {
                 className="p-6 rounded-card border border-border bg-surface-muted/40 flex flex-col justify-between"
               >
                 <div>
-                  <h3 className="font-bold text-base text-ink mb-2">{st.title}</h3>
+                  <h3 className="font-medium text-base text-ink mb-2">{st.title}</h3>
                   <p className="text-sm text-muted leading-relaxed">
                     {st.description}
                   </p>
@@ -150,7 +150,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="bg-white p-6 rounded-xl border border-border shadow-sm">
               <FileText className="w-6 h-6 text-brand-blue mb-3" />
-              <h3 className="font-bold text-base text-ink mb-1.5">
+              <h3 className="font-medium text-base text-ink mb-1.5">
                 Zero Unverified Claims
               </h3>
               <p className="text-xs text-muted leading-relaxed">
@@ -160,7 +160,7 @@ export default function AboutPage() {
 
             <div className="bg-white p-6 rounded-xl border border-border shadow-sm">
               <Users2 className="w-6 h-6 text-brand-blue mb-3" />
-              <h3 className="font-bold text-base text-ink mb-1.5">
+              <h3 className="font-medium text-base text-ink mb-1.5">
                 Objective Solution Sizing
               </h3>
               <p className="text-xs text-muted leading-relaxed">
@@ -170,7 +170,7 @@ export default function AboutPage() {
 
             <div className="bg-white p-6 rounded-xl border border-border shadow-sm">
               <Headphones className="w-6 h-6 text-brand-blue mb-3" />
-              <h3 className="font-bold text-base text-ink mb-1.5">
+              <h3 className="font-medium text-base text-ink mb-1.5">
                 Responsive Escalations
               </h3>
               <p className="text-xs text-muted leading-relaxed">
