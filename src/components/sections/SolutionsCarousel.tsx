@@ -27,9 +27,9 @@ export const SolutionsCarousel: React.FC = () => {
     "smart-internet-leased-line",
     "smartflo-cloud-telephony",
     "managed-sd-wan",
+    "mpls-vpn",
     "sip-trunk",
-    "toll-free-services",
-    "cyber-security-services",
+    "ddos-mitigation",
     "whatsapp-business-platform",
     "microsoft-365",
   ];

@@ -158,7 +158,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "smart-internet-leased-line": {
     id: "sol_smart_internet",
     slug: "smart-internet-leased-line",
-    name: "Smart Internet Leased Line",
+    name: "Smart Internet",
     categorySlug: "connectivity",
     categoryName: "Business Connectivity",
     shortSummary:
@@ -228,7 +228,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "mpls-vpn": {
     id: "sol_mpls_vpn",
     slug: "mpls-vpn",
-    name: "MPLS VPN Private Networking",
+    name: "Smart VPN-MPLS",
     categorySlug: "connectivity",
     categoryName: "Business Connectivity",
     shortSummary:
@@ -288,7 +288,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "smartflo-cloud-telephony": {
     id: "sol_smartflo",
     slug: "smartflo-cloud-telephony",
-    name: "Smartflo Cloud Telephony",
+    name: "Smartflo",
     categorySlug: "business-communications",
     categoryName: "Cloud Communications",
     shortSummary:
@@ -358,7 +358,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "sip-trunk": {
     id: "sol_sip_trunk",
     slug: "sip-trunk",
-    name: "Enterprise SIP Trunk",
+    name: "SIP Trunk",
     categorySlug: "business-communications",
     categoryName: "Cloud Communications",
     shortSummary:
@@ -483,7 +483,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "smart-sms": {
     id: "sol_smart_sms",
     slug: "smart-sms",
-    name: "Smart SMS Solutions",
+    name: "SMS Solutions",
     categorySlug: "business-messaging",
     categoryName: "Business Messaging",
     shortSummary:
@@ -543,7 +543,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "microsoft-365": {
     id: "sol_m365",
     slug: "microsoft-365",
-    name: "Microsoft 365 for Business",
+    name: "Microsoft 365",
     categorySlug: "collaboration-productivity",
     categoryName: "Collaboration & Productivity",
     shortSummary:
@@ -605,7 +605,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "google-workspace": {
     id: "sol_gworkspace",
     slug: "google-workspace",
-    name: "Google Workspace for Business",
+    name: "Google Workspace",
     categorySlug: "collaboration-productivity",
     categoryName: "Collaboration & Productivity",
     shortSummary:
@@ -659,7 +659,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "cloud-backup-dr": {
     id: "sol_cloud_backup",
     slug: "cloud-backup-dr",
-    name: "Cloud Backup & Disaster Recovery",
+    name: "Backup & Archival Solution (Vaultastic)",
     categorySlug: "cloud-infrastructure",
     categoryName: "Cloud & Infrastructure",
     shortSummary:
@@ -714,7 +714,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "ddos-mitigation": {
     id: "sol_ddos",
     slug: "ddos-mitigation",
-    name: "DDoS Mitigation Services",
+    name: "Smart DDoS",
     categorySlug: "cybersecurity",
     categoryName: "Cybersecurity",
     shortSummary:
@@ -762,7 +762,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "managed-sd-wan": {
     id: "sol_sdwan",
     slug: "managed-sd-wan",
-    name: "Managed SD-WAN",
+    name: "SD-WAN iFLX",
     categorySlug: "managed-services",
     categoryName: "Managed Services",
     shortSummary:
@@ -816,7 +816,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
   "managed-wi-fi": {
     id: "sol_managed_wifi",
     slug: "managed-wi-fi",
-    name: "Managed Enterprise Wi-Fi",
+    name: "Managed Wi-Fi",
     categorySlug: "managed-services",
     categoryName: "Managed Services",
     shortSummary:

@@ -16,7 +16,6 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
-import { TataTeleLogo } from "@/components/ui/Logos";
 
 interface SlideData {
   id: string;
@@ -34,86 +33,86 @@ const SLIDES: SlideData[] = [
   {
     id: "smart-internet",
     image: "/images/banners/slide-smart-internet.jpg",
-    badge: "Flagship Dedicated Connectivity",
-    title: "Tata Smart Internet",
-    titleHighlight: "Leased Line Solutions",
+    badge: "Data Services",
+    title: "Smart Internet",
+    titleHighlight: "Leased Line",
     subtitle:
-      "Enterprise-grade 1:1 symmetric fiber bandwidth with built-in cloud security, 99.5% uptime SLA, and zero contention ratio.",
+      "Dedicated 1:1 symmetric fiber internet with built-in security and 99.5% uptime SLA.",
     features: [
-      "1:1 Symmetric Speeds (Up to 10 Gbps)",
-      "99.5%+ Committed SLA Uptime",
-      "DNS Security & Anti-DDoS Protection",
-      "Direct Billing from Tata Teleservices",
+      "1:1 Symmetric Bandwidth",
+      "99.5%+ Committed Uptime SLA",
+      "Built-in DNS & DDoS Security",
+      "Direct Tata Teleservices Billing",
     ],
-    ctaText: "Check Bandwidth Feasibility",
+    ctaText: "Check Feasibility",
     ctaHref: "/solutions/smart-internet-leased-line",
   },
   {
     id: "smartflo",
     image: "/images/banners/slide-smartflo.jpg",
-    badge: "Next-Gen Cloud Telephony",
-    title: "Smartflo Unified",
-    titleHighlight: "Communication Suite",
+    badge: "Cloud & SaaS",
+    title: "Smartflo",
+    titleHighlight: "Cloud Communication Suite",
     subtitle:
-      "Replace legacy PBX hardware with intelligent cloud communication—multi-level IVR, mobile/web softphones, and seamless CRM integrations.",
+      "Flexible cloud communication suite with intelligent call routing, IVR, and CRM integration.",
     features: [
-      "No Hardware / CAPEX Required",
-      "Intelligent IVR & Call Flow Routing",
-      "Zoho, Salesforce & LeadSquared Sync",
-      "Real-Time Executive Call Analytics",
+      "Zero Hardware / CAPEX",
+      "Intelligent Call Routing & IVR",
+      "CRM Integration Ready",
+      "Real-Time Call Analytics",
     ],
-    ctaText: "Explore Smartflo Features",
+    ctaText: "Explore Smartflo",
     ctaHref: "/solutions/smartflo-cloud-telephony",
   },
   {
     id: "sdwan",
     image: "/images/banners/slide-sdwan.jpg",
-    badge: "Intelligent Hybrid Networking",
-    title: "Enterprise Managed",
-    titleHighlight: "SD-WAN & MPLS",
+    badge: "Data Services",
+    title: "SD-WAN iFLX &",
+    titleHighlight: "Smart VPN-MPLS",
     subtitle:
-      "Connect distributed branch offices, warehouses, and multi-cloud infrastructure with sub-second failover and dynamic traffic prioritization.",
+      "Connect multi-branch offices and cloud workloads with automated failover and centralized visibility.",
     features: [
-      "Centralized Cloud NOC Orchestration",
-      "Sub-Second Automatic Link Failover",
+      "Centralized Cloud Management",
+      "Sub-Second Link Failover",
       "Zero-Touch Branch Deployment",
-      "Integrated Layer 7 Application Control",
+      "Application-Aware Routing",
     ],
-    ctaText: "Explore SD-WAN Architecture",
+    ctaText: "Explore SD-WAN iFLX",
     ctaHref: "/solutions/managed-sd-wan",
   },
   {
     id: "cyber-security",
     image: "/images/banners/slide-cyber-security.jpg",
-    badge: "Multi-Layered Threat Defense",
-    title: "Cyber Security &",
-    titleHighlight: "Endpoint Protection",
+    badge: "Cybersecurity",
+    title: "Smart DDoS &",
+    titleHighlight: "Cybersecurity Solutions",
     subtitle:
-      "Safeguard corporate networks, remote workforces, and SaaS applications with unified threat management and proactive threat intelligence.",
+      "Protect enterprise networks, email, and endpoints against volumetric DDoS and modern cyber threats.",
     features: [
-      "Virtual UTM & Cloud Firewall",
-      "Email Security & Anti-Phishing",
-      "Secure Web Gateway & DNS Filter",
-      "Regulatory Compliance Assurance",
+      "Smart DDoS Prevention",
+      "Email & Endpoint Security",
+      "Managed Security Services",
+      "24x7 SOC Monitoring",
     ],
-    ctaText: "View Security Solutions",
-    ctaHref: "/solutions/cyber-security-services",
+    ctaText: "Explore Cybersecurity",
+    ctaHref: "/solutions/ddos-mitigation",
   },
   {
     id: "cloud-telephony",
     image: "/images/banners/slide-cloud-telephony.jpg",
-    badge: "Customer Engagement & Scalability",
-    title: "Enterprise SIP Trunk &",
-    titleHighlight: "Toll-Free 1800 Services",
+    badge: "Voice & Marketing Solutions",
+    title: "SIP Trunk &",
+    titleHighlight: "Toll Free Services",
     subtitle:
-      "Carrier-grade voice infrastructure supporting thousands of concurrent channels, pan-India toll-free access, and official WhatsApp Business API.",
+      "Scalable enterprise voice channels, 1800 toll-free access, and WhatsApp Business Platform.",
     features: [
-      "Scalable from 10 to 1500+ Channels",
-      "Memorable Vanity 1800 Numbers",
-      "Official Meta WhatsApp Business API",
-      "TRAI & DLT Compliant Messaging",
+      "Scalable SIP Trunk Channels",
+      "Pan-India 1800 Toll Free Services",
+      "WhatsApp Business Platform",
+      "SMS Solutions (DLT Compliant)",
     ],
-    ctaText: "Request Voice Channels",
+    ctaText: "Request Voice Quote",
     ctaHref: "/solutions/sip-trunk",
   },
 ];
@@ -128,7 +127,7 @@ export const HeroSlider: React.FC = () => {
     name: "",
     phone: "",
     email: "",
-    solution: "Smart Internet Leased Line",
+    solution: "Smart Internet",
     city: "Noida / NCR",
   });
 
@@ -231,14 +230,6 @@ export const HeroSlider: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
             {/* Left Column: Dynamic Slide Information */}
             <div className="lg:col-span-7 space-y-5">
-              {/* Official Tata Partner Indicator */}
-              <div className="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-xl bg-white/10 border border-white/20 backdrop-blur-md shadow-sm">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-300">
-                  Authorised Partner:
-                </span>
-                <TataTeleLogo variant="white" size="sm" />
-              </div>
-
               {/* Dynamic Slide Badge */}
               <div>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-cyan/20 text-brand-cyan border border-brand-cyan/30">
@@ -390,13 +381,16 @@ export const HeroSlider: React.FC = () => {
                           onChange={(e) => setFormData({ ...formData, solution: e.target.value })}
                           className="w-full px-3 py-2 rounded-lg text-sm border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-blue bg-white text-slate-800"
                         >
-                          <option value="Smart Internet Leased Line">Smart Internet Leased Line</option>
-                          <option value="Smartflo Cloud Telephony">Smartflo Cloud Telephony</option>
-                          <option value="Managed SD-WAN / MPLS">Managed SD-WAN / MPLS</option>
-                          <option value="SIP Trunk & Toll-Free">SIP Trunk & Toll-Free</option>
-                          <option value="Cyber Security Suite">Cyber Security Suite</option>
-                          <option value="WhatsApp Business Platform">WhatsApp Business API</option>
-                          <option value="Microsoft 365 / Google Workspace">M365 / Google Workspace</option>
+                          <option value="Smart Internet">Smart Internet</option>
+                          <option value="Smartflo">Smartflo</option>
+                          <option value="SD-WAN iFLX">SD-WAN iFLX</option>
+                          <option value="Smart VPN-MPLS">Smart VPN-MPLS</option>
+                          <option value="SIP Trunk">SIP Trunk</option>
+                          <option value="Toll Free Services">Toll Free Services</option>
+                          <option value="Smart DDoS">Smart DDoS</option>
+                          <option value="WhatsApp Business Platform">WhatsApp Business Platform</option>
+                          <option value="Microsoft 365">Microsoft 365</option>
+                          <option value="Google Workspace">Google Workspace</option>
                         </select>
                       </div>
                       <div>

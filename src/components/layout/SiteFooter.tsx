@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { Phone, Mail, MapPin, ExternalLink, ShieldAlert } from "lucide-react";
 import { SOLUTION_CATEGORIES } from "@/content/solutions";
-import { VsancoLogo, TataTeleLogo } from "@/components/ui/Logos";
+import { VsancoLogo } from "@/components/ui/Logos";
 
 export const SiteFooter: React.FC = () => {
   return (
@@ -17,20 +17,10 @@ export const SiteFooter: React.FC = () => {
             </Link>
 
             <p className="text-sm text-slate-300 leading-relaxed pr-6">
-              Vsanco Technologies is an authorized partner of Tata Tele Business Services
-              (TTBS), delivering enterprise-grade Internet Leased Lines, Smartflo Cloud
-              Telephony, IVR solutions, and private networking to organizations across
-              India.
+              Vsanco Technologies is an Authorised Partner of Tata Tele Business Services
+              (TTBS), supporting enterprise connectivity, cloud communications, and managed
+              security deployments across India.
             </p>
-
-            <div className="pt-2">
-              <div className="p-3.5 rounded-xl bg-white/10 border border-white/15 inline-flex items-center gap-3">
-                <span className="text-[11px] font-semibold text-slate-300">
-                  Authorised Partner of:
-                </span>
-                <TataTeleLogo variant="white" size="sm" />
-              </div>
-            </div>
 
             <div className="pt-2 space-y-2.5 text-xs text-slate-300">
               <div className="flex items-center gap-2">

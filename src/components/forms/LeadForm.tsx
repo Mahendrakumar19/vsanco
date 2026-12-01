@@ -320,30 +320,24 @@ export const LeadForm: React.FC<LeadFormProps> = ({
             className="w-full px-3.5 py-2.5 text-sm bg-surface-muted/50 border border-border rounded-input focus:bg-white transition-colors"
           >
             <option value="general-enquiry">General TTBS Solutions Consultation</option>
-            <optgroup label="Business Connectivity">
-              <option value="smart-internet-leased-line">Smart Internet Leased Line (1:1 Dedicated)</option>
-              <option value="mpls-vpn">MPLS VPN Private Networking</option>
-              <option value="point-to-point-leased-line">Point-to-Point Leased Line</option>
+            <optgroup label="Data Services">
+              <option value="smart-internet-leased-line">Smart Internet</option>
+              <option value="mpls-vpn">Smart VPN-MPLS</option>
+              <option value="managed-sd-wan">SD-WAN iFLX</option>
+              <option value="managed-wi-fi">Managed Wi-Fi</option>
             </optgroup>
-            <optgroup label="Cloud Communications">
-              <option value="smartflo-cloud-telephony">Smartflo Cloud Telephony Suite</option>
-              <option value="sip-trunk">Enterprise SIP Trunking</option>
-              <option value="hosted-contact-center">Hosted Cloud Contact Center</option>
-              <option value="toll-free-services">1800 National Toll-Free Service</option>
+            <optgroup label="Voice & Marketing Solutions">
+              <option value="smartflo-cloud-telephony">Smartflo</option>
+              <option value="sip-trunk">SIP Trunk</option>
+              <option value="toll-free-services">Toll Free Services</option>
+              <option value="sms-solutions">SMS Solutions</option>
             </optgroup>
-            <optgroup label="Business Messaging">
-              <option value="whatsapp-business-platform">WhatsApp Business Platform API</option>
-              <option value="smart-sms">Smart SMS (Transactional & DLT Gateway)</option>
-            </optgroup>
-            <optgroup label="Collaboration & Cloud">
-              <option value="microsoft-365">Microsoft 365 for Business</option>
+            <optgroup label="Cloud, Collaboration & Security">
+              <option value="whatsapp-business-platform">WhatsApp Business Platform</option>
+              <option value="microsoft-365">Microsoft 365</option>
               <option value="google-workspace">Google Workspace</option>
-              <option value="cloud-backup-dr">Cloud Backup & Disaster Recovery</option>
-            </optgroup>
-            <optgroup label="Security & Managed Services">
-              <option value="ddos-mitigation">DDoS Mitigation & Cloud WAF</option>
-              <option value="managed-sd-wan">Managed SD-WAN</option>
-              <option value="managed-wi-fi">Managed Enterprise Wi-Fi</option>
+              <option value="cloud-backup-dr">Backup &amp; Archival Solution (Vaultastic)</option>
+              <option value="ddos-mitigation">Smart DDoS</option>
             </optgroup>
           </select>
         </div>

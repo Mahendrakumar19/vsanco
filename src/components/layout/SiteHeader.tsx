@@ -280,10 +280,10 @@ export const SiteHeader: React.FC = () => {
               </Button>
             </div>
 
-            {/* Official TATA Tele Business Services Logo - Ekdum Right Side */}
-            <div className="hidden sm:flex items-center pl-3 sm:pl-4 border-l border-slate-200 shrink-0">
+            {/* Official TATA Tele Business Services Logo - Top Right (Single Placement) */}
+            <div className="flex items-center pl-2 sm:pl-4 border-l border-slate-200 shrink-0">
               <div className="flex flex-col items-end">
-                <span className="text-[9px] font-bold uppercase tracking-wider text-slate-400 leading-tight mb-0.5">
+                <span className="hidden sm:block text-[9px] font-bold uppercase tracking-wider text-slate-400 leading-tight mb-0.5">
                   Authorised Partner
                 </span>
                 <TataTeleLogo variant="color" size="sm" />
@@ -320,12 +320,6 @@ export const SiteHeader: React.FC = () => {
         {/* Mobile Accordion Navigation Drawer */}
         {mobileMenuOpen && (
           <div className="lg:hidden border-t border-border bg-white px-4 pt-3 pb-6 space-y-3 animate-in fade-in duration-150">
-            {/* Mobile Tata Tele Logo Lockup */}
-            <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between">
-              <span className="text-xs font-semibold text-slate-500">Authorised Partner of:</span>
-              <TataTeleLogo variant="color" size="sm" />
-            </div>
-
             <div className="space-y-1">
               <Link
                 href="/"

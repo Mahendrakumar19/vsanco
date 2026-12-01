@@ -2,7 +2,6 @@ import React from "react";
 import type { Metadata } from "next";
 import { ShieldAlert, ExternalLink, FileCheck, CheckCircle2 } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
-import { TataTeleLogo } from "@/components/ui/Logos";
 
 export const metadata: Metadata = {
   title: "Partner & Brand Disclaimer | Vsanco Technologies",
@@ -43,16 +42,13 @@ export default function PartnerDisclaimerPage() {
             </p>
           </div>
 
-          <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-4">
-            <div>
-              <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider block">
-                Official Provider Brand:
-              </span>
-              <span className="text-sm font-bold text-ink">
-                Tata Tele Business Services (Tata Teleservices Limited)
-              </span>
-            </div>
-            <TataTeleLogo variant="color" size="sm" />
+          <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+            <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider block">
+              Official Provider Brand:
+            </span>
+            <span className="text-sm font-bold text-ink">
+              Tata Tele Business Services (Tata Teleservices Limited)
+            </span>
           </div>
 
           <section className="space-y-3">

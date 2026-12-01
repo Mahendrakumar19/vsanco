@@ -1,6 +1,5 @@
 import React from "react";
 import { Shield, FileCheck, Headset, Network } from "lucide-react";
-import { TataTeleLogo } from "@/components/ui/Logos";
 
 export const PartnerTrustStrip: React.FC = () => {
   return (
@@ -12,9 +11,7 @@ export const PartnerTrustStrip: React.FC = () => {
               <Shield className="w-5 h-5" />
             </div>
             <div>
-              <div className="mb-1">
-                <TataTeleLogo variant="color" size="sm" />
-              </div>
+              <h4 className="font-bold text-sm text-ink">Authorised TTBS Partner</h4>
               <p className="text-xs text-muted mt-0.5 leading-relaxed">
                 Vsanco Technologies is an authorized business partner with direct access to TTBS engineering.
               </p>

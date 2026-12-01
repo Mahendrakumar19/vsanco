@@ -15,7 +15,6 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import { ClosingCTA } from "@/components/sections/ClosingCTA";
 import { PartnerTrustStrip } from "@/components/sections/PartnerTrustStrip";
-import { TataTeleLogo, VsancoLogo } from "@/components/ui/Logos";
 
 export const metadata: Metadata = {
   title: "About Vsanco Technologies | Authorised Partner Of TATA Tele Business Services",
@@ -59,12 +58,9 @@ export default function AboutPage() {
       <section className="bg-navy text-white py-16 sm:py-24">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-3 px-4 py-2 rounded-2xl bg-white/10 border border-white/20 mb-4 backdrop-blur-md">
-              <span className="text-xs font-bold uppercase tracking-wider text-slate-300">
-                Authorised Partner of:
-              </span>
-              <TataTeleLogo variant="white" size="sm" />
-            </div>
+            <span className="inline-block text-xs font-bold uppercase tracking-wider text-brand-cyan mb-3">
+              Authorised Partner of Tata Tele Business Services
+            </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               A dedicated enterprise partner for business connectivity and communications.
             </h1>
