@@ -83,14 +83,14 @@ export const SiteHeader: React.FC = () => {
         Skip to main content
       </a>
 
-      {/* Top Partner Announcement Bar with Tata Tele Business Services Branding */}
-      <div className="bg-navy text-slate-300 text-xs py-2 px-4 border-b border-navy-light/60">
+      {/* Top Partner Announcement Bar */}
+      <div className="bg-navy-dark text-slate-300 text-[11px] py-2 px-4 border-b border-white/10">
         <div className="max-w-content mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
           <div className="flex items-center gap-2">
-            <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="font-normal text-white">Vsanco Technologies</span>
-            <span className="text-slate-400">•</span>
-            <span className="text-slate-200">
+            <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+            <span className="font-medium text-white">Vsanco Technologies</span>
+            <span className="text-slate-500">|</span>
+            <span className="text-slate-300">
               Authorised Partner Of TATA Tele Business Services
             </span>
           </div>
@@ -124,7 +124,7 @@ export const SiteHeader: React.FC = () => {
       <header
         className={`sticky top-0 z-50 transition-all duration-200 bg-white/95 backdrop-blur-md ${
           scrolled
-            ? "shadow-sm border-b border-border/80 py-2.5"
+            ? "shadow-card border-b border-border/90 py-2.5"
             : "border-b border-border py-3.5"
         }`}
       >
@@ -137,12 +137,12 @@ export const SiteHeader: React.FC = () => {
           </div>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2 text-sm font-normal text-ink">
+          <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 text-sm font-medium text-ink">
             <Link
               href="/"
               className={`px-3 py-2 rounded-lg transition-colors ${
                 currentPath === "/"
-                  ? "text-brand-blue bg-blue-50/50"
+                  ? "text-brand-blue bg-blue-50/70"
                   : "hover:text-brand-blue hover:bg-surface-muted"
               }`}
             >

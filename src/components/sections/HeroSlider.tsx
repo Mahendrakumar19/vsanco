@@ -204,7 +204,7 @@ export const HeroSlider: React.FC = () => {
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-white leading-[1.15]">
+            <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-medium tracking-[-0.02em] text-white leading-[1.15]">
               {active.title}{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-sky-200 to-white block sm:inline">
                 {active.titleHighlight}

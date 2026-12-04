@@ -22,22 +22,22 @@ export const Button: React.FC<ButtonProps> = ({
     "inline-flex items-center justify-center font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-button select-none";
 
   const sizeStyles = {
-    sm: "px-3.5 py-1.5 text-xs font-normal",
-    md: "px-5 py-2.5 text-sm font-normal",
-    lg: "px-7 py-3.5 text-base font-normal",
+    sm: "px-3.5 py-1.5 text-xs font-medium",
+    md: "px-5 py-2.5 text-sm font-medium",
+    lg: "px-7 py-3.5 text-base font-medium",
   };
 
   const variantStyles = {
     primary:
-      "bg-brand-blue text-white hover:bg-brand-hover focus-visible:ring-brand-blue shadow-sm active:scale-[0.99]",
+      "bg-brand-blue text-white hover:bg-brand-hover hover:-translate-y-[1px] hover:shadow-md focus-visible:ring-brand-blue shadow-sm active:translate-y-0",
     secondary:
-      "bg-navy text-white hover:bg-navy-dark focus-visible:ring-navy shadow-sm active:scale-[0.99]",
+      "bg-navy text-white hover:bg-navy-dark hover:-translate-y-[1px] hover:shadow-md focus-visible:ring-navy shadow-sm active:translate-y-0",
     outline:
       "border border-border bg-white text-ink hover:bg-surface-muted hover:border-slate-300 focus-visible:ring-brand-blue shadow-subtle",
     ghost:
       "text-ink hover:bg-surface-muted hover:text-brand-blue focus-visible:ring-brand-blue",
     cyan:
-      "bg-brand-cyan text-navy font-medium hover:bg-sky-400 focus-visible:ring-brand-cyan shadow-sm active:scale-[0.99]",
+      "bg-brand-cyan text-navy font-medium hover:bg-sky-400 hover:-translate-y-[1px] hover:shadow-md focus-visible:ring-brand-cyan shadow-sm active:translate-y-0",
   };
 
   const combinedClasses = cn(

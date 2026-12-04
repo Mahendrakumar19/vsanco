@@ -38,7 +38,7 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
     : SOLUTION_CATEGORIES;
 
   return (
-    <section className="py-16 sm:py-24 bg-white">
+    <section className="py-16 sm:py-24 bg-surface-muted/40">
       <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14">
           <Badge variant="blue" className="mb-3">
