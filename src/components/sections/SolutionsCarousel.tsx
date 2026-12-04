@@ -86,7 +86,7 @@ export const SolutionsCarousel: React.FC = () => {
           {carouselSolutions.map((sol) => (
             <div
               key={sol.slug}
-              className="w-[300px] sm:w-[340px] shrink-0 snap-start bg-white rounded-2xl border border-slate-200 hover:border-brand-blue/50 p-6 flex flex-col justify-between shadow-subtle hover:shadow-card transition-all group"
+              className="w-[300px] sm:w-[340px] shrink-0 snap-start bg-white rounded-2xl border border-border hover:border-brand-blue/60 p-6 flex flex-col justify-between shadow-subtle hover:shadow-hover hover:-translate-y-0.5 transition-all duration-200 group"
             >
               <div>
                 {/* Header Tag */}

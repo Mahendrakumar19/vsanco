@@ -22,9 +22,10 @@ export const QuickFeasibilityCheck: React.FC = () => {
   };
 
   return (
-    <section className="bg-gradient-to-r from-navy-dark via-navy to-slate-900 py-12 text-white border-y border-white/10">
-      <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white/10 border border-white/15 rounded-card p-6 sm:p-8 backdrop-blur-md">
+    <section className="bg-gradient-to-r from-navy-dark via-navy to-[#132C47] py-14 text-white border-y border-white/10 relative overflow-hidden">
+      <div className="absolute -right-24 -top-24 w-72 h-72 bg-brand-cyan/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div className="bg-white/[0.08] border border-white/15 rounded-2xl p-6 sm:p-8 backdrop-blur-md shadow-elevated">
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-1.5 max-w-xl">
               <div className="inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-brand-cyan">

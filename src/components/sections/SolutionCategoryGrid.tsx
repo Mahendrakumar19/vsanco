@@ -57,7 +57,7 @@ export const SolutionCategoryGrid: React.FC<SolutionCategoryGridProps> = ({
           {displayedCategories.map((cat) => (
             <div
               key={cat.slug}
-              className="bg-white border border-border rounded-card p-6 sm:p-7 shadow-card hover:shadow-hover transition-all duration-200 flex flex-col justify-between group"
+              className="bg-white border border-border rounded-card p-6 sm:p-7 shadow-subtle hover:shadow-hover hover:border-brand-blue/50 hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between group"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">

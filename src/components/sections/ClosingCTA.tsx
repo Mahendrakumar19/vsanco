@@ -19,8 +19,17 @@ export const ClosingCTA: React.FC<ClosingCTAProps> = ({
     : "/request-a-quote";
 
   return (
-    <section className="bg-navy py-16 sm:py-20 text-white relative overflow-hidden">
+    <section className="bg-gradient-to-br from-navy via-navy to-navy-dark py-16 sm:py-24 text-white relative overflow-hidden">
+      <div
+        className="absolute inset-0 opacity-10 pointer-events-none"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 1px 1px, #38BDF8 1px, transparent 0)",
+          backgroundSize: "32px 32px",
+        }}
+      />
       <div className="absolute top-0 right-0 w-80 h-80 bg-brand-blue/20 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-16 -left-16 w-72 h-72 bg-brand-cyan/15 rounded-full blur-3xl pointer-events-none" />
       <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-cyan text-xs font-normal mb-4 border border-white/15">
           <ShieldCheck className="w-4 h-4" />
