@@ -63,7 +63,7 @@ export default function ResourceDetailPage({ params }: Props) {
       </div>
 
       {/* Header */}
-      <section className="bg-navy text-white py-16 sm:py-20">
+      <section className="bg-gradient-to-r from-[#0583C7] to-[#1769AA] text-white py-12 sm:py-16 border-b border-sky-700/20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <Badge variant="cyan" className="mb-4">
             {resource.category}
@@ -72,19 +72,19 @@ export default function ResourceDetailPage({ params }: Props) {
             {resource.title}
           </h1>
 
-          <div className="flex flex-wrap items-center gap-4 text-xs text-slate-300 mt-6 pt-4 border-t border-white/10">
+          <div className="flex flex-wrap items-center gap-4 text-xs text-sky-50/90 mt-6 pt-4 border-t border-white/10">
             <div className="flex items-center gap-1.5">
-              <User className="w-3.5 h-3.5 text-brand-cyan" />
+              <User className="w-3.5 h-3.5 text-orange-200" />
               <span>Vsanco Technologies Engineering Review</span>
             </div>
             <span>•</span>
             <div className="flex items-center gap-1.5">
-              <Calendar className="w-3.5 h-3.5 text-brand-cyan" />
+              <Calendar className="w-3.5 h-3.5 text-orange-200" />
               <span>Published: {resource.publishedAt}</span>
             </div>
             <span>•</span>
             <div className="flex items-center gap-1.5">
-              <Clock className="w-3.5 h-3.5 text-brand-cyan" />
+              <Clock className="w-3.5 h-3.5 text-orange-200" />
               <span>{resource.readingTime}</span>
             </div>
           </div>

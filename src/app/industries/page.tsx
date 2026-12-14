@@ -43,7 +43,7 @@ export default function IndustriesIndexPage() {
       </div>
 
       {/* Header */}
-      <section className="bg-navy text-white py-16 sm:py-20">
+      <section className="bg-gradient-to-r from-[#0583C7] to-[#1769AA] text-white py-12 sm:py-16 border-b border-sky-700/20">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <Badge variant="cyan" className="mb-4">
@@ -52,7 +52,7 @@ export default function IndustriesIndexPage() {
             <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Enterprise Telecom Built for Your Industry
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
+            <p className="text-base sm:text-lg text-sky-50/90 mt-3 leading-relaxed">
               Every vertical faces distinct uptime, compliance, latency, and customer
               engagement demands. Explore certified Tata Tele Business Services architectures
               tailored to your operational landscape.

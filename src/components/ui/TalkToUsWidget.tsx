@@ -169,12 +169,12 @@ export const TalkToUsWidget: React.FC = () => {
 
   return (
     <>
-      {/* Sticky Right-Edge Vertical "Talk to Us" Tab */}
+      {/* Sticky Right-Edge Vertical "Talk to Us" Tab (Positioned lower to avoid hero slider arrows) */}
       <button
         type="button"
         onClick={() => setIsOpen(true)}
         aria-label="Talk to Us"
-        className="fixed right-0 top-1/2 -translate-y-1/2 z-40 flex flex-col items-center justify-center gap-2 py-4 px-2.5 sm:px-3 rounded-l-xl bg-gradient-to-b from-[#F47B20] to-[#E55B13] hover:from-[#e86d12] hover:to-[#d44e0a] text-white shadow-elevated border border-r-0 border-white/25 transition-all duration-200 hover:pr-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue"
+        className="fixed right-0 bottom-24 z-40 flex flex-col items-center justify-center gap-2 py-4 px-2.5 sm:px-3 rounded-l-xl bg-gradient-to-b from-[#F47B20] to-[#E55B13] hover:from-[#e86d12] hover:to-[#d44e0a] text-white shadow-elevated border border-r-0 border-white/25 transition-all duration-200 hover:pr-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue"
       >
         <span
           className="text-xs sm:text-sm font-medium tracking-wide whitespace-nowrap"

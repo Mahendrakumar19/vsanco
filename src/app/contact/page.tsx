@@ -29,16 +29,16 @@ export default function ContactPage() {
       </div>
 
       {/* Header */}
-      <section className="bg-navy text-white py-16 sm:py-20">
+      <section className="bg-gradient-to-r from-[#0583C7] to-[#1769AA] text-white py-12 sm:py-16 border-b border-sky-700/20">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="inline-block text-xs font-medium uppercase tracking-wider text-brand-cyan mb-3">
+            <span className="inline-block text-xs font-medium uppercase tracking-wider text-orange-200 mb-3">
               Authorised Partner of Tata Tele Business Services
             </span>
             <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Contact Vsanco Technologies
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
+            <p className="text-base sm:text-lg text-sky-50/90 mt-3 leading-relaxed">
               Connect with our enterprise solutions team in Noida. We conduct physical fiber
               feasibility assessments, verify bandwidth availability, and configure Smartflo
               cloud telephony for organizations across Delhi-NCR and Pan-India.

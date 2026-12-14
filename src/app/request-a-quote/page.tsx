@@ -51,17 +51,17 @@ export default function RequestAQuotePage({
       </div>
 
       {/* Header */}
-      <section className="bg-navy text-white py-16 sm:py-20">
+      <section className="bg-gradient-to-r from-[#0583C7] to-[#1769AA] text-white py-12 sm:py-16 border-b border-sky-700/20">
         <div className="max-w-content mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-brand-cyan text-xs font-normal mb-4 border border-white/15">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-orange-200 text-xs font-normal mb-4 border border-white/15">
               <Sparkles className="w-4 h-4" />
               <span>Official Commercial Proposal Request</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-medium tracking-tight">
               Request a Custom Solution Quotation
             </h1>
-            <p className="text-base sm:text-lg text-slate-300 mt-3 leading-relaxed">
+            <p className="text-base sm:text-lg text-sky-50/90 mt-3 leading-relaxed">
               Transparent, itemized pricing backed directly by Tata Teleservices Limited.
               Zero hidden fees, official GST invoices, and free site feasibility verification.
             </p>

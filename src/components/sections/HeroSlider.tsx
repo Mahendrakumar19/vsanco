@@ -1,129 +1,46 @@
 "use client";
 
 import React, { useState, useEffect, useRef, useCallback } from "react";
-import {
-  ChevronLeft,
-  ChevronRight,
-  ArrowRight,
-  CheckCircle2,
-  Sparkles,
-} from "lucide-react";
-import { Button } from "@/components/ui/Button";
+import Link from "next/link";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 interface SlideData {
   id: string;
   image: string;
-  badge: string;
-  title: string;
-  titleHighlight: string;
-  subtitle: string;
-  features: string[];
-  ctaText: string;
-  ctaHref: string;
+  alt: string;
+  href: string;
 }
 
 const SLIDES: SlideData[] = [
   {
-    id: "smart-internet",
+    id: "ttbs-portfolio",
     image: "/images/banners/slide-smart-internet.jpg",
-    badge: "Data Services",
-    title: "Smart Internet",
-    titleHighlight: "Leased Line",
-    subtitle:
-      "Dedicated 1:1 symmetric fiber internet with built-in security and 99.5% uptime SLA.",
-    features: [
-      "1:1 Symmetric Bandwidth",
-      "99.5%+ Committed Uptime SLA",
-      "Built-in DNS & DDoS Security",
-      "Direct Tata Teleservices Billing",
-    ],
-    ctaText: "Check Feasibility",
-    ctaHref: "/solutions/smart-internet-leased-line",
+    alt: "Tata Tele Business Services — Cloud & SaaS, Collaboration, Data and Voice, Marketing, and Security Solutions",
+    href: "/solutions",
   },
   {
-    id: "smartflo",
+    id: "whatsapp-business",
     image: "/images/banners/slide-smartflo.jpg",
-    badge: "Cloud & SaaS",
-    title: "Smartflo",
-    titleHighlight: "Cloud Communication Suite",
-    subtitle:
-      "Flexible cloud communication suite with intelligent call routing, IVR, and CRM integration.",
-    features: [
-      "Zero Hardware / CAPEX",
-      "Intelligent Call Routing & IVR",
-      "CRM Integration Ready",
-      "Real-Time Call Analytics",
-    ],
-    ctaText: "Explore Smartflo",
-    ctaHref: "/solutions/smartflo-cloud-telephony",
+    alt: "Elevate your business to greater heights with WhatsApp Business Platform",
+    href: "/solutions/whatsapp-business-platform",
   },
   {
-    id: "sip-trunk",
-    image: "/images/banners/slide-cloud-telephony.jpg",
-    badge: "Voice & Marketing Solutions",
-    title: "SIP Trunk &",
-    titleHighlight: "Toll Free Services",
-    subtitle:
-      "Scalable enterprise voice channels, 1800 toll-free access, and WhatsApp Business Platform.",
-    features: [
-      "Scalable SIP Trunk Channels",
-      "Pan-India 1800 Toll Free Services",
-      "WhatsApp Business Platform",
-      "SMS Solutions (DLT Compliant)",
-    ],
-    ctaText: "Explore SIP Trunk",
-    ctaHref: "/solutions/sip-trunk",
-  },
-  {
-    id: "smartflo-ai",
-    image: "/images/banners/slide-smartflo.jpg",
-    badge: "AI & Automation",
-    title: "Smartflo AI &",
-    titleHighlight: "Azure AI Solutions",
-    subtitle:
-      "24/7 omnichannel AI voicebots, chatbots, and Microsoft Azure AI analytics for smarter operations.",
-    features: [
-      "24/7 AI Voicebots & Chatbots",
-      "Real-Time Call Transcription",
-      "Azure AI & Document Intelligence",
-      "Seamless Live Agent Handoff",
-    ],
-    ctaText: "Explore Smartflo AI",
-    ctaHref: "/solutions/smartflo-ai",
-  },
-  {
-    id: "sdwan",
+    id: "flexible-bandwidth",
     image: "/images/banners/slide-sdwan.jpg",
-    badge: "Data Services",
-    title: "SD-WAN iFLX &",
-    titleHighlight: "Smart VPN-MPLS",
-    subtitle:
-      "Connect multi-branch offices and cloud workloads with automated failover and centralized visibility.",
-    features: [
-      "Centralized Cloud Management",
-      "Sub-Second Link Failover",
-      "Zero-Touch Branch Deployment",
-      "Application-Aware Routing",
-    ],
-    ctaText: "Explore SD-WAN iFLX",
-    ctaHref: "/solutions/managed-sd-wan",
+    alt: "Flexible Bandwidth to Boost Your Business Growth",
+    href: "/solutions/smart-internet-leased-line",
   },
   {
-    id: "cyber-security",
+    id: "microsoft-azure",
     image: "/images/banners/slide-cyber-security.jpg",
-    badge: "Cybersecurity",
-    title: "Smart DDoS &",
-    titleHighlight: "Cybersecurity Solutions",
-    subtitle:
-      "Protect enterprise networks, email, and endpoints against volumetric DDoS and modern cyber threats.",
-    features: [
-      "Smart DDoS Prevention",
-      "Email & Endpoint Security",
-      "Managed Security Services",
-      "24x7 SOC Monitoring",
-    ],
-    ctaText: "Explore Cybersecurity",
-    ctaHref: "/solutions/ddos-mitigation",
+    alt: "Microsoft Azure: A Cloud for Every Dream",
+    href: "/solutions/azure-ai",
+  },
+  {
+    id: "google-workspace",
+    image: "/images/banners/slide-cloud-telephony.jpg",
+    alt: "Google Workspace: Building the future of work, here and now",
+    href: "/solutions/google-workspace",
   },
 ];
 
@@ -146,29 +63,29 @@ export const HeroSlider: React.FC = () => {
 
     timerRef.current = setInterval(() => {
       nextSlide();
-    }, 5500);
+    }, 5000);
 
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
     };
   }, [isPaused, nextSlide]);
 
-  const active = SLIDES[currentSlide];
-
   return (
     <section
-      className="relative bg-navy-dark overflow-hidden text-white"
+      className="relative bg-white overflow-hidden border-b border-border"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
-      {/* Background Slides Container */}
-      <div className="relative min-h-[460px] sm:min-h-[500px] lg:min-h-[540px] flex items-center">
+      {/* Full-Width 1920x600 Banner Carousel */}
+      <div className="relative w-full aspect-[16/5] bg-slate-100 overflow-hidden">
         {SLIDES.map((slide, idx) => {
           const isActive = idx === currentSlide;
           return (
-            <div
+            <Link
               key={slide.id}
-              className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
+              href={slide.href}
+              aria-label={slide.alt}
+              className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
                 isActive
                   ? "opacity-100 z-10 pointer-events-auto"
                   : "opacity-0 z-0 pointer-events-none"
@@ -177,99 +94,34 @@ export const HeroSlider: React.FC = () => {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={slide.image}
-                alt={slide.title}
-                className="w-full h-full object-cover object-center"
-                style={{
-                  transform: isActive ? "scale(1.03)" : "scale(1)",
-                  transition: "transform 6s ease-out",
-                }}
+                alt={slide.alt}
+                className="w-full h-full object-contain object-center"
               />
-
-              {/* Multi-layered High-Contrast Gradient Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-r from-navy-dark/95 via-navy-dark/80 to-navy-dark/45" />
-              <div className="absolute inset-0 bg-gradient-to-t from-navy-dark/90 via-transparent to-navy-dark/55" />
-            </div>
+            </Link>
           );
         })}
-
-        {/* Hero Slide Content */}
-        <div className="relative z-20 max-w-content mx-auto px-4 sm:px-6 lg:px-12 py-12 lg:py-16 w-full">
-          <div className="max-w-2xl space-y-5">
-            {/* Dynamic Slide Badge */}
-            <div>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-brand-cyan/20 text-brand-cyan border border-brand-cyan/30">
-                <Sparkles className="w-3.5 h-3.5" />
-                {active.badge}
-              </span>
-            </div>
-
-            {/* Main Headline */}
-            <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-medium tracking-[-0.02em] text-white leading-[1.15]">
-              {active.title}{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-sky-200 to-white block sm:inline">
-                {active.titleHighlight}
-              </span>
-            </h1>
-
-            {/* Subtitle */}
-            <p className="text-base sm:text-lg font-normal text-slate-200 leading-relaxed max-w-xl">
-              {active.subtitle}
-            </p>
-
-            {/* Feature Checklist */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-sm font-normal text-slate-200">
-              {active.features.map((feature, fIdx) => (
-                <div key={fIdx} className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-brand-cyan shrink-0" />
-                  <span>{feature}</span>
-                </div>
-              ))}
-            </div>
-
-            {/* Call to Actions */}
-            <div className="flex flex-wrap items-center gap-3.5 pt-3">
-              <Button
-                href={active.ctaHref}
-                size="lg"
-                variant="cyan"
-                className="gap-2 text-navy font-medium shadow-lg shadow-sky-500/20"
-              >
-                <span>{active.ctaText}</span>
-                <ArrowRight className="w-4 h-4" />
-              </Button>
-              <Button
-                href="/solutions"
-                size="lg"
-                variant="outline"
-                className="bg-white/10 border-white/20 text-white hover:bg-white/20 font-medium"
-              >
-                View All Solutions
-              </Button>
-            </div>
-          </div>
-        </div>
 
         {/* Carousel Navigation Arrows */}
         <button
           type="button"
           onClick={prevSlide}
           aria-label="Previous Slide"
-          className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full bg-black/40 hover:bg-black/70 text-white backdrop-blur-sm border border-white/20 transition-all focus:outline-none focus:ring-2 focus:ring-sky-400 hidden sm:flex items-center justify-center shadow-lg hover:scale-105"
+          className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-20 p-1.5 sm:p-2 rounded-full bg-black/35 hover:bg-black/65 text-white backdrop-blur-sm border border-white/25 transition-all focus:outline-none focus:ring-2 focus:ring-brand-blue flex items-center justify-center shadow-md"
         >
-          <ChevronLeft className="w-6 h-6" />
+          <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5" />
         </button>
 
         <button
           type="button"
           onClick={nextSlide}
           aria-label="Next Slide"
-          className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full bg-black/40 hover:bg-black/70 text-white backdrop-blur-sm border border-white/20 transition-all focus:outline-none focus:ring-2 focus:ring-sky-400 hidden sm:flex items-center justify-center shadow-lg hover:scale-105"
+          className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-20 p-1.5 sm:p-2 rounded-full bg-black/35 hover:bg-black/65 text-white backdrop-blur-sm border border-white/25 transition-all focus:outline-none focus:ring-2 focus:ring-brand-blue flex items-center justify-center shadow-md"
         >
-          <ChevronRight className="w-6 h-6" />
+          <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5" />
         </button>
 
         {/* Bottom Slide Indicators */}
-        <div className="absolute bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2">
+        <div className="absolute bottom-2 sm:bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
           {SLIDES.map((slide, idx) => {
             const isCurrent = idx === currentSlide;
             return (
@@ -277,11 +129,11 @@ export const HeroSlider: React.FC = () => {
                 key={slide.id}
                 type="button"
                 onClick={() => setCurrentSlide(idx)}
-                aria-label={`Jump to slide ${idx + 1}: ${slide.title}`}
+                aria-label={`Jump to slide ${idx + 1}: ${slide.alt}`}
                 className={`transition-all duration-300 rounded-full ${
                   isCurrent
-                    ? "w-8 sm:w-10 h-2.5 bg-brand-cyan shadow-md shadow-sky-500/50"
-                    : "w-2.5 h-2.5 bg-white/40 hover:bg-white/70"
+                    ? "w-7 sm:w-8 h-2 bg-[#e77331] shadow-sm ring-1 ring-white/70"
+                    : "w-2 h-2 bg-white/70 hover:bg-white"
                 }`}
               />
             );
