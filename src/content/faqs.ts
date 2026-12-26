@@ -15,106 +15,106 @@ export const FAQ_DATA: FAQGroup[] = [
       {
         question: "What is Vsanco Technologies' relationship with Tata Tele Business Services (TTBS)?",
         answer:
-          "Vsanco Technologies is an authorised partner of Tata Tele Business Services. Operating from Green Boulevard, Sector 62, Noida, we assist enterprise clients across India in understanding requirements, selecting suitable telecom and cloud solutions, coordinating technical feasibility assessments, and facilitating direct provisioning through TTBS.",
+          "Vsanco Technologies is an Authorised Partner of Tata Tele Business Services (TTBS), based at Green Boulevard, Sector 62, Noida. We help businesses evaluate requirements, coordinate site feasibility checks, and connect with official TTBS solutions.",
       },
       {
-        question: "Who bills our business for the telecom and cloud services?",
+        question: "Who bills our business for TTBS services?",
         answer:
-          "All official telecom services, leased lines, voice products, and cloud subscriptions are contracted and billed directly by Tata Teleservices Limited / Tata Tele Business Services with official GST tax invoices. Vsanco Technologies acts as your authorized advisory and onboarding partner.",
+          "All official telecom, connectivity, cloud, and cybersecurity services are contracted and billed directly by Tata Teleservices Limited with GST-compliant invoices.",
       },
       {
         question: "How does the consultation and quotation process work?",
         answer:
-          "You submit your requirements through our online quote request or consultation form. Our solutions specialist contacts you to clarify technical specs (bandwidth, location, agent count). We then initiate a physical feasibility check and prepare an official, itemized commercial proposal directly from TTBS.",
+          "Submit your requirements through our Request a Call Back or Request a Quote form. Our team coordinates a feasibility assessment and shares an official commercial proposal for the selected TTBS solutions.",
       },
     ],
   },
   {
-    category: "Business Connectivity & Leased Lines",
+    category: "Data Services & Connectivity",
     categorySlug: "connectivity",
     items: [
       {
-        question: "What is the typical deployment timeline for a Smart Internet Leased Line?",
+        question: "What is Smart Internet Leased Line?",
         answer:
-          "Following successful feasibility verification and commercial order booking, standard delivery timelines range from 2 to 4 weeks depending on the municipal right-of-way (RoW) permissions and internal building fiber access.",
+          "Smart Internet is a dedicated, symmetrical Internet Leased Line (10 Mbps to 1 Gbps) with built-in DNS-layer security, proactive monitoring, DIY policies, and CXO-level dashboards in a single managed service.",
       },
       {
-        question: "What uptime SLA does Tata Tele Business Services provide?",
+        question: "How does Smart VPN-MPLS help multi-location businesses?",
         answer:
-          "TTBS Internet Leased Lines offer contractually guaranteed network availability of up to 99.5% to 99.9% depending on the redundancy tier selected, backed by 24x7 NOC monitoring and formal SLA penalty credits.",
+          "Smart VPN-MPLS provides reliable, secure multi-location connectivity with Quality of Service (QoS) capabilities to prioritize and manage dynamic converged application traffic across a fully meshed private network.",
       },
       {
-        question: "Do you provide static IP addresses with Internet Leased Lines?",
+        question: "What is SD-WAN iFLX?",
         answer:
-          "Yes. Each leased line comes with a dedicated pool of static IPv4 and IPv6 addresses, essential for hosting web servers, firewalls, VPN gateways, and biometric access controllers.",
+          "SD-WAN iFLX is an intelligent networking solution that optimizes ILL, MPLS, and Broadband last-mile resources with criticality-based routing, granular visibility and analytics, and unified threat protection.",
       },
       {
-        question: "Can our business upgrade bandwidth in the future?",
+        question: "What is TTBS Managed Wi-Fi?",
         answer:
-          "Yes. In most installations where terminating media converters and switches support higher capacities, bandwidth upgrades can be provisioned logically within 24 to 48 hours without changing physical cabling.",
+          "TTBS Managed Wi-Fi delivers seamless, secure Wi-Fi experiences with zero-touch deployment, centralized control, advanced AAA user authentication, and scalable firewalls on reliable OEM infrastructure.",
       },
     ],
   },
   {
-    category: "Cloud Communications & Smartflo",
+    category: "Smartflo, Smartflo AI & Voice Services",
     categorySlug: "communications",
     items: [
       {
-        question: "What is Smartflo and how does it replace our traditional EPABX?",
+        question: "What is Smartflo?",
         answer:
-          "Smartflo is a 100% cloud-hosted enterprise communication suite. It eliminates physical telephone exchange hardware, copper wiring, and PRI maintenance. Agents and managers make and receive calls through web browsers or mobile apps with built-in IVR, call recording, and CRM integration.",
+          "Smartflo is an anytime, anywhere cloud communication suite that integrates voice, WhatsApp, email, SMS, and video with intelligent routing, automated call handling, and actionable analytics.",
       },
       {
-        question: "Can our existing business phone numbers be ported to Smartflo?",
+        question: "What is Smartflo AI?",
         answer:
-          "Depending on your existing telecom circle and number type (fixed line, DID, or mobile), number porting or virtual number forwarding can be established. Our solutions architect will assess your number pool during onboarding.",
+          "Smartflo AI combines generative AI, natural language understanding, and predictive analytics to deliver 24/7 omnichannel engagement across voice, chat, and video — including voice intent routing in 10+ languages, sentiment detection, and AI auditing.",
       },
       {
-        question: "Which CRMs are supported natively by Smartflo?",
+        question: "How many simultaneous calls can TTBS SIP Trunk handle?",
         answer:
-          "Smartflo features out-of-the-box integrations with Salesforce, Zoho CRM, LeadSquared, Freshdesk, HubSpot, and Bitrix24, as well as comprehensive REST APIs and Webhooks for custom in-house software.",
-      },
-      {
-        question: "Does Smartflo record customer calls automatically?",
-        answer:
-          "Yes. Inbound and outbound calls are recorded and securely encrypted in sovereign cloud storage with role-based playback permissions, meeting strict compliance and quality assurance mandates.",
+          "TTBS SIP Trunk replaces legacy PSTN lines with a single, intelligent IP link supporting between 20 and 1,500 simultaneous calls with SLA-backed uptime, dual last-mile redundancy, and automatic failover.",
       },
     ],
   },
   {
-    category: "Business Messaging & Compliance",
+    category: "Messaging, Cloud & Cybersecurity",
     categorySlug: "messaging",
     items: [
       {
-        question: "What is TRAI DLT registration and is it required for SMS?",
+        question: "What is WhatsApp Business Platform from TTBS?",
         answer:
-          "DLT (Distributed Ledger Technology) is a blockchain-based platform mandated by TRAI in India to eliminate unauthorized commercial communications. Every enterprise sending transactional or promotional SMS must register their entity, sender headers, and content templates on an authorized operator portal.",
+          "WhatsApp Business Platform through the Smartflo business suite enables businesses to connect with customers for support, automated notifications, and marketing with advanced API integration and dedicated TTBS support.",
       },
       {
-        question: "Can Vsanco Technologies help our company with DLT approval?",
+        question: "How do TTBS SMS Solutions ensure compliance?",
         answer:
-          "Yes. Our team provides step-by-step guidance on entity registration, documentation requirements, KYC verification, header approvals, and message template submissions to ensure smooth approval.",
+          "SMS Solutions combine direct operator connectivity, geo-redundant infrastructure, and DLT-registered headers and templates for secure, compliant OTPs, alerts, and campaign messaging.",
       },
       {
-        question: "How does the official WhatsApp Business Platform differ from the regular app?",
+        question: "What is Vaultastic — Backup & Archival Solution?",
         answer:
-          "The WhatsApp Business Platform API is built for multi-user enterprise operations, high-throughput automated broadcasts, programmatic CRM integrations, and interactive chatbots, whereas the free app is limited to individual phones and manual chats.",
+          "Vaultastic is a managed backup and archival solution from TTBS offering automated capture, long-term retention, and real-time search across emails, chats, files, cloud drives, SaaS, and CRM data — supporting RBI, SEBI, and IRDAI mandates.",
+      },
+      {
+        question: "How does Smart DDoS protect businesses?",
+        answer:
+          "Smart DDoS detects and mitigates sophisticated botnet and DDoS attacks to help maintain uninterrupted business continuity, operational stability, and quick recovery.",
       },
     ],
   },
   {
-    category: "Support, Billing & Service Availability",
+    category: "Support & Site Feasibility",
     categorySlug: "support",
     items: [
       {
-        question: "How do we report technical faults or network issues once deployed?",
+        question: "How do existing customers report faults or network issues?",
         answer:
-          "You receive direct access to Tata Tele Business Services' 24x7 centralized customer support helpline, digital ticket management portal, and dedicated Enterprise Account Manager. Vsanco Technologies also remains available as your local relationship manager to escalate any operational concerns.",
+          "Active TTBS customers receive direct access to the Tata Tele Business Services 24x7 enterprise helpdesk and digital ticket portal. Vsanco Technologies also supports local relationship escalation.",
       },
       {
-        question: "Can we request a site feasibility check before committing?",
+        question: "Can we request a site feasibility check before placing an order?",
         answer:
-          "Yes! We offer 100% free, no-obligation site feasibility surveys. Provide your exact company address, and our field network engineers will verify fiber proximity and technical availability.",
+          "Yes. Share your office address or PIN code through our contact or quote form, and feasibility verification will be initiated with the TTBS team for your location.",
       },
     ],
   },

@@ -137,7 +137,7 @@ export const HeroSection: React.FC = () => {
                     </div>
                     <div>
                       <div className="text-xs font-normal text-white">
-                        Smartflo Cloud Telephony & IVR
+                        Smartflo & IVR
                       </div>
                       <div className="text-[11px] text-slate-400">
                         Intelligent IVR • Two-Way CRM Sync

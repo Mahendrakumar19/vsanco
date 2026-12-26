@@ -235,7 +235,6 @@ export const SiteHeader: React.FC = () => {
                               </Link>
                             </li>
                             <li>
-                              <Link href="/solutions/sd-wan-iflx" className="hover:text-[#0583C7] transition-colors hidden" />
                               <Link href="/solutions/managed-sd-wan" className="hover:text-[#0583C7] transition-colors">
                                 SD-WAN iFLX
                               </Link>

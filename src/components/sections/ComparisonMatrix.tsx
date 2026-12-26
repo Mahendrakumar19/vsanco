@@ -125,7 +125,7 @@ export const ComparisonMatrix: React.FC = () => {
                   : "text-slate-600 hover:text-ink"
               }`}
             >
-              Smartflo Cloud Telephony vs Legacy EPABX
+              Smartflo vs Legacy EPABX
             </button>
           </div>
         </div>

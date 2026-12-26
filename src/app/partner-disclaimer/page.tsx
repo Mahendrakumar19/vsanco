@@ -64,7 +64,7 @@ export default function PartnerDisclaimerPage() {
           <section className="space-y-3">
             <h2 className="text-xl font-medium text-ink">2. Contracting, Invoicing & Service Delivery</h2>
             <p>
-              Every telecommunication service, including but not limited to Smart Internet Leased Lines, MPLS VPN circuits, SIP Trunks, Smartflo Cloud Telephony licenses, and Toll-Free numbers, is provided under direct commercial contracts executed between the customer and <strong>Tata Teleservices Limited / Tata Teleservices (Maharashtra) Limited</strong>.
+              Every telecommunication service, including but not limited to Smart Internet, Smart VPN-MPLS, SD-WAN iFLX, SIP Trunk, Smartflo, Smartflo AI, and Toll Free Services, is provided under direct commercial contracts executed between the customer and <strong>Tata Teleservices Limited / Tata Teleservices (Maharashtra) Limited</strong>.
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
               <li>All tax invoices are issued directly by Tata Teleservices Limited with official GST registration.</li>

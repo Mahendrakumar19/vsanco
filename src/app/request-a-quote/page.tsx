@@ -92,7 +92,7 @@ export default function RequestAQuotePage({
                       1. Solutions Engineer Assignment
                     </h3>
                     <p className="text-xs text-muted mt-1 leading-relaxed">
-                      A certified telecom specialist is assigned to review your technical specs within 4 business hours.
+                      A solutions specialist is assigned to review your requirements and coordinate next steps with you.
                     </p>
                   </div>
                 </div>

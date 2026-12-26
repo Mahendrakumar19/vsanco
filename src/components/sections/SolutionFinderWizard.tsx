@@ -121,7 +121,7 @@ export const SolutionFinderWizard: React.FC = () => {
       case "telephony":
         return {
           solutionSlug: "smartflo-cloud-telephony",
-          title: "Smartflo Cloud Telephony Suite",
+          title: "Smartflo Suite",
           category: "Cloud Communications",
           reason:
             "Smartflo completely eliminates physical EPABX hardware, giving your agents web and mobile calling with intelligent IVR, call recording, and native CRM synchronization.",

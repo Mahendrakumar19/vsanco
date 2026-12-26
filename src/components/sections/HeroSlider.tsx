@@ -15,31 +15,31 @@ const SLIDES: SlideData[] = [
   {
     id: "ttbs-portfolio",
     image: "/images/banners/slide-smart-internet.jpg",
-    alt: "Tata Tele Business Services — Cloud & SaaS, Collaboration, Data and Voice, Marketing, and Security Solutions",
+    alt: "Tata Tele Business Services: Leading the Digital Transformation Journey for Modern Enterprises",
     href: "/solutions",
   },
   {
     id: "whatsapp-business",
     image: "/images/banners/slide-smartflo.jpg",
-    alt: "Elevate your business to greater heights with WhatsApp Business Platform",
+    alt: "WhatsApp Business Platform: Elevate your CX to Greater Heights",
     href: "/solutions/whatsapp-business-platform",
   },
   {
-    id: "flexible-bandwidth",
+    id: "smart-internet",
     image: "/images/banners/slide-sdwan.jpg",
-    alt: "Flexible Bandwidth to Boost Your Business Growth",
+    alt: "Smart Internet Leased Line: Smarter, Safer Connectivity",
     href: "/solutions/smart-internet-leased-line",
   },
   {
-    id: "microsoft-azure",
+    id: "azure-ai",
     image: "/images/banners/slide-cyber-security.jpg",
-    alt: "Microsoft Azure: A Cloud for Every Dream",
+    alt: "Transform Your Operations Today With Azure AI Solutions",
     href: "/solutions/azure-ai",
   },
   {
     id: "google-workspace",
     image: "/images/banners/slide-cloud-telephony.jpg",
-    alt: "Google Workspace: Building the future of work, here and now",
+    alt: "Google Workspace: Create, connect and collaborate with the power of AI",
     href: "/solutions/google-workspace",
   },
 ];

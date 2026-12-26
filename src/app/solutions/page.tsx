@@ -22,7 +22,7 @@ import { Badge } from "@/components/ui/Badge";
 export const metadata: Metadata = {
   title: "Tata Tele Business Services Solutions Catalog | Vsanco Technologies",
   description:
-    "Explore the complete portfolio of approved Tata Tele Business Services offerings through Vsanco Technologies: business internet leased lines, Smartflo cloud telephony, WhatsApp API, and managed networks.",
+    "Explore official Tata Tele Business Services solutions through Vsanco Technologies: Smart Internet, Smartflo, Smartflo AI, SIP Trunk, SD-WAN iFLX, Smart VPN-MPLS, WhatsApp Business Platform, Azure AI, Smart DDoS, and Vaultastic.",
 };
 
 const iconMap: Record<string, React.ReactNode> = {

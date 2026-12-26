@@ -124,7 +124,7 @@ export default function ContactPage() {
                       sales@vsanco.com
                     </div>
                     <span className="text-xs text-slate-500 block mt-1">
-                      Direct response from dedicated solution architects within 4 business hours
+                      Our solutions team will review your requirements and respond promptly
                     </span>
                   </div>
                 </div>

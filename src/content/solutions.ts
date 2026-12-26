@@ -163,9 +163,9 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "connectivity",
     categoryName: "Business Connectivity",
     shortSummary:
-      "High-speed dedicated symmetrical internet leased line with built-in cloud security and comprehensive SLA.",
+      "Get dedicated Internet Leased Line with built-in DNS security, centralised control, and full network visibility for multi-location businesses.",
     overview:
-      "Smart Internet Leased Line (SILL) combines high-availability 1:1 dedicated internet bandwidth with integrated cloud-edge security. Unlike traditional broadband connections that suffer from shared bandwidth and fluctuating peak-hour speeds, SILL delivers consistent, symmetric upload and download speeds backed by an industry-leading Service Level Agreement (SLA). Built-in DNS-level security filters malware, phishing domains, and malicious web traffic before it reaches your local network.",
+      "You get enterprise-grade Internet Leased Line with DNS-based security, proactive monitoring, and CXO-level dashboards in a single managed service, reducing cyber risk, simplifying operations, and improving ROI across every location.",
     targetAudience: [
       "Mid-market to large enterprises running cloud-hosted ERP, CRM, and voice services",
       "IT/ITeS companies requiring consistent high-bandwidth video conferencing and code deployments",
@@ -173,17 +173,16 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Corporate headquarters and multi-floor branch offices",
     ],
     keyCapabilities: [
-      "1:1 dedicated, uncontended symmetrical bandwidth from 10 Mbps up to 10 Gbps",
-      "Dual-last-mile fiber redundancy for high network availability",
-      "Integrated DNS-based threat filtering protecting against malware, phishing, and botnets",
-      "Static IPv4 and IPv6 allocation with reverse DNS configuration support",
-      "Self-service digital portal for real-time bandwidth utilization, latency, and packet loss monitoring",
+      "Dedicated, symmetrical Internet Leased Line with bandwidth options from 10 Mbps to 1 Gbps",
+      "DNS-layer security restricting unwanted and risky domains",
+      "Blocks malware, botnets, phishing, ransomware, adware, and command-and-control callbacks",
+      "Proactive monitoring, DIY policies, and CXO-level dashboards in a single managed service",
     ],
     businessBenefits: [
-      "Eliminates bandwidth contention and buffer delays during peak business hours",
-      "Guarantees SLA-backed uptime with proactive monitoring and dedicated service managers",
-      "Enhances security posture without requiring expensive on-premises firewall appliances for smaller branch sites",
-      "Provides transparent performance visibility through automated SLA credit reporting",
+      "Reduced Cyber Risk: DNS-layer protection significantly lowers exposure to malware, phishing, and ransomware across users and locations",
+      "Stronger Network Manageability: Proactive monitoring and managed configuration reduce IT effort and keep links healthy",
+      "Better Policy Control & Compliance: DIY policies let you enforce acceptable-use rules aligned with company guidelines",
+      "Cost Optimisation for Growing Teams: Bandwidth-based pricing secures unlimited users with no incremental per-user cost",
     ],
     useCases: [
       {
@@ -207,7 +206,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Standard contract terms require an annual or multi-year enterprise commitment",
       "DNS security features filter known malicious domains but do not replace comprehensive endpoint protection",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/connectivity/smart-internet/",
+    officialProviderLink: "https://www.tatatelebusiness.com/data-services/smart-internet/",
     faqs: [
       {
         question: "How does a leased line differ from standard business broadband?",
@@ -233,24 +232,24 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "connectivity",
     categoryName: "Business Connectivity",
     shortSummary:
-      "Secure, fully meshed private networking connecting distributed enterprise branches, data centers, and factories.",
+      "Enjoy seamless, reliable and secure multi-location connectivity that is ideal for your digital workplace.",
     overview:
-      "Tata Tele Business Services MPLS VPN enables organizations to interconnect geographically dispersed offices, manufacturing facilities, warehouses, and data centers on a secure, private Pan-India IP backbone. By bypassing the public internet, MPLS VPN guarantees low latency, high throughput, and strict Quality of Service (QoS) classes for latency-sensitive applications like ERP queries, voice, and real-time inventory synchronization.",
+      "Deploy Smart VPN MPLS to overcome capacity limitations and manage dynamic converged application traffic patterns. Stay ahead with Quality of Service (QoS) capabilities that prioritize and manage traffic with consistent high-performance across multiple applications.",
     targetAudience: [
       "Enterprises with 5+ branches, retail outlets, or manufacturing plants across India",
       "Banks, NBFCs, and financial institutions adhering to strict RBI data transmission guidelines",
       "Pharmaceutical and healthcare networks running centralized core systems",
     ],
     keyCapabilities: [
-      "Any-to-any and hub-and-spoke meshed private network topologies",
-      "Granular Quality of Service (QoS) and Class of Service (CoS) traffic prioritization",
-      "Private routing completely isolated from the public internet for maximum data security",
-      "High reliability with self-healing redundant network rings across key Indian industrial corridors",
+      "Seamless, reliable and secure multi-location connectivity for digital workplaces",
+      "Quality of Service (QoS) capabilities that prioritize and manage dynamic converged application traffic",
+      "Fail-safe connectivity with multiple last-mile options and optimized bandwidth sizing",
+      "Fully meshed private network architecture",
     ],
     businessBenefits: [
-      "Predictable application performance for centralized SAP, Oracle, and Core Banking solutions",
-      "Reduces branch security risk by eliminating direct open internet exposure",
-      "Enables flexible expansion of new branch locations under a unified enterprise policy",
+      "Consistent high-performance across multiple business applications",
+      "Overcomes capacity limitations of commercial internet connections",
+      "Tailor-made connectivity to support multi-location growth and resiliency",
     ],
     useCases: [
       {
@@ -272,7 +271,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "MPLS is an internal private network and requires a separate gateway or breakout for public internet access",
       "Pricing depends on the number of sites, bandwidth per node, and localized last-mile infrastructure",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/connectivity/mpls-vpn/",
+    officialProviderLink: "https://www.tatatelebusiness.com/data-services/smart-mpls-vpn/",
     faqs: [
       {
         question: "Can we combine MPLS VPN with our existing Internet connections?",
@@ -293,9 +292,9 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "business-communications",
     categoryName: "Cloud Communications",
     shortSummary:
-      "Enterprise-grade cloud communication suite offering intelligent IVR, CRM integration, and hybrid agent operations.",
+      "Seamlessly connect with your customers across multiple channels with our smart, flexible, secure, and reliable cloud communication suite.",
     overview:
-      "Smartflo is the flagship cloud communication platform from Tata Tele Business Services, engineered to modernize enterprise voice operations. It replaces expensive on-premises EPABX hardware with a scalable, software-defined cloud communication system. Agents and managers can manage inbound and outbound calls through browser dashboards or mobile apps with enterprise security, live call analytics, call recording, and seamless two-way CRM integration.",
+      "Smartflo is an anytime, anywhere cloud communication suite that integrates voice, WhatsApp, email, SMS, and video. Connect customers to the right agent in real time, automate call handling for faster resolutions, and gain actionable insights into contact center performance.",
     targetAudience: [
       "Inside sales teams, telesales, and customer support desks",
       "Organizations with hybrid, remote, or field sales workforces",
@@ -303,18 +302,15 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Businesses needing strict call tracking, recording, and agent productivity metrics",
     ],
     keyCapabilities: [
-      "Multi-level Interactive Voice Response (IVR) with custom visual flow designer",
-      "Click-to-call, automated call distribution (ACD), and smart skill-based routing",
-      "Native integrations with Salesforce, Zoho CRM, LeadSquared, Freshdesk, and HubSpot",
-      "Real-time supervisor dashboard, live call monitoring, whispering, and barging",
-      "100% cloud-hosted call recording with secure storage and granular playback permissions",
-      "Custom REST APIs and webhooks for integration with internal ERPs and databases",
+      "Integrates voice, WhatsApp, email, SMS, and video in one cloud communication suite",
+      "Intelligent routing connects customers to the right agent or department in real time",
+      "Automates call handling for faster resolutions",
+      "Actionable insights into contact center performance and CRM integrations",
     ],
     businessBenefits: [
-      "Enables work-from-anywhere agility without requiring fixed desk phones",
-      "Reduces lead turnaround time by connecting inbound prospects directly to the right account manager",
-      "Provides complete auditability and quality management through automatic call recordings",
-      "Eliminates hardware maintenance contracts, AMC fees, and PRI line physical failures",
+      "Seamlessly connect with customers across multiple channels from anywhere",
+      "Streamline contact center operations and elevate customer engagement",
+      "Flexible, scalable, and secure cloud-based operating model",
     ],
     useCases: [
       {
@@ -337,7 +333,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Voice quality relies on the underlying internet connection stability of the agent's location",
       "Outbound campaigns must comply with TRAI telemarketing and DND guidelines",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/communications/smartflo/",
+    officialProviderLink: "https://www.tatatelebusiness.com/cloud-and-saas/smartflo/",
     faqs: [
       {
         question: "Do our agents need physical desk phones to use Smartflo?",
@@ -363,24 +359,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "business-communications",
     categoryName: "Cloud Communications",
     shortSummary:
-      "Scalable IP-based voice trunking replacing legacy PRI lines with flexible concurrent call channels.",
+      "Harness the power of a flexible, scalable, and future-ready IP-based voice solution with TTBS SIP Trunk.",
     overview:
-      "Tata Tele Business Services SIP Trunking provides a direct, carrier-grade IP connection between your enterprise IP-PBX or contact center platform and the public switched telephone network (PSTN). Traditional PRI lines are limited to rigid 30-channel multiples and require physical copper/E1 cards. In contrast, SIP Trunking delivers high scalability from 10 to over 1,500 simultaneous voice channels over a single dedicated fiber connection.",
+      "TTBS SIP Trunk ensures your business never misses a call, opportunity, or connection. Replace outdated PSTN lines with a single, intelligent IP link that supports between 20 and 1,500 simultaneous calls with SLA-backed uptime, automatic failover, and real-time monitoring.",
     targetAudience: [
       "Large contact centers and BPOs with high outbound and inbound call volumes",
       "Enterprises with IP-PBX systems (Avaya, Cisco, Asterisk, FreePBX, 3CX)",
       "Organizations wanting to consolidate multiple regional telephone lines into a single centralized pipe",
     ],
     keyCapabilities: [
-      "Scales dynamically from 10 to 1,500+ concurrent voice calls without adding physical hardware",
-      "Delivers carrier-grade G.711 / G.729 audio codecs for crystal-clear voice fidelity",
-      "Direct inward dialing (DID) pool allocation across departments and executives",
-      "Centralized billing and simplified telecommunications cost management",
+      "Single, intelligent IP link supporting between 20 and 1,500 simultaneous calls",
+      "Dual last-mile redundancy and automatic failover for business continuity",
+      "High-definition voice and agile channel management from a single dashboard",
+      "SLA-backed uptime and real-time monitoring",
     ],
     businessBenefits: [
-      "Substantially lowers telecommunication costs compared to maintaining legacy PRI connections",
-      "Eliminates hardware failure points associated with physical telecom line cards",
-      "Enables rapid scalability during seasonal call surges without waiting for physical cable pulls",
+      "Always-On Connectivity: Maintain 24x7 voice access with redundant design",
+      "Future-Ready Scalability: Scale from 20 to 1,500 channels effortlessly",
+      "Lower Infrastructure Costs: Reduce hardware and maintenance expenses",
+      "Secure and Compliant: Ensure safe, standards-aligned voice communication",
     ],
     useCases: [
       {
@@ -402,7 +399,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Requires an enterprise Session Border Controller (SBC) or IP-PBX configured by qualified network engineers",
       "Telephony regulations in India prohibit interconnecting PSTN and VoIP on the same unmanaged PBX without authorized architecture",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/communications/sip-trunk/",
+    officialProviderLink: "https://www.tatatelebusiness.com/voice-services/sip-trunk-services/",
     faqs: [
       {
         question: "What is the difference between a PRI line and a SIP Trunk?",
@@ -423,24 +420,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "business-communications",
     categoryName: "Cloud Communications",
     shortSummary:
-      "AI-powered contact center and omnichannel automation platform across voice, chat, and video.",
+      "Deliver human-like, omnichannel experiences with AI-powered voice, chat, and video — built for personalization and scale.",
     overview:
-      "Tata Tele Business Services Smartflo AI powers enterprises with 24/7 intelligent automation across voice, chat, and video channels. Built to streamline high-volume customer engagement, Smartflo AI combines conversational AI voicebots and chatbots with Smartflo's carrier-grade cloud telephony, reducing agent load while delivering faster resolutions.",
+      "Smartflo AI is an intelligent communication suite that combines generative AI, natural language understanding, and predictive analytics to help businesses automate, personalize, and scale customer conversations across chat, voice, and video.",
     targetAudience: [
       "Enterprises automating 24/7 inbound customer support and lead qualification",
       "Contact centers seeking AI-assisted call routing, sentiment analysis, and transcription",
       "Organizations deploying omnichannel bots across voice, WhatsApp, and web chat",
     ],
     keyCapabilities: [
-      "24/7 conversational AI voicebots and chatbots with natural language understanding",
-      "Automated omnichannel customer engagement across voice, chat, and video",
-      "Real-time call transcription, sentiment analysis, and agent-assist summaries",
-      "Seamless handoff from AI bot to live human agents with full context",
+      "24/7 conversational AI on WhatsApp, Web, RCS, Facebook & Instagram",
+      "Voice intent real-time routing in 10+ languages",
+      "Sentiment detection, KYC checks, and automated meeting summaries",
+      "Generative AI, natural language understanding, and predictive analytics",
     ],
     businessBenefits: [
-      "Resolves routine customer queries automatically 24/7 without wait times",
-      "Improves agent productivity by automating post-call notes and qualification",
-      "Delivers consistent, scalable customer experiences during peak demand",
+      "24x7 Omnichannel Support: Serve customers where and when they need you",
+      "Reduced Operational Costs: Automate routine interactions without additional headcount",
+      "Regulatory Confidence: AI-audited conversations ensure script and legal compliance",
+      "Scalable Personalization: Deliver 1:1 experience in any language or channel",
     ],
     useCases: [
       {
@@ -478,24 +476,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "cloud-infrastructure",
     categoryName: "Cloud & Infrastructure",
     shortSummary:
-      "AI-driven analytics, intelligent automation, and cloud integration powered by Microsoft Azure AI.",
+      "Drive innovation and enhance decision-making with Azure AI capabilities, tailored for your business needs.",
     overview:
-      "Tata Tele Business Services delivers Microsoft Azure AI solutions to help Indian enterprises modernize operations with predictive analytics, document intelligence, and generative AI workloads. Combined with TTBS connectivity and managed cloud expertise, Azure AI enables secure, compliant enterprise AI adoption.",
+      "Transform your operations with Microsoft Azure AI solutions from TTBS. Build, train, and deploy AI models at scale, extract information from structured and unstructured data, develop conversational agents, and boost efficiency across industries.",
     targetAudience: [
       "Enterprises building AI-driven analytics, document processing, and copilot workflows",
       "IT teams modernizing legacy workloads on Microsoft Azure cloud infrastructure",
       "Organizations requiring enterprise-grade data security and Indian cloud compliance",
     ],
     keyCapabilities: [
-      "Azure OpenAI Service and pre-built cognitive APIs for vision, speech, and language",
-      "Automated document intelligence and enterprise knowledge search",
-      "Predictive analytics and machine learning pipelines on scalable Azure compute",
-      "Managed cloud onboarding, architecture advisory, and unified INR billing via TTBS",
+      "Build, train, and deploy AI models at scale on Microsoft Azure",
+      "Extract information from structured and unstructured data",
+      "Develop conversational agents for customer service",
+      "Leverage Azure cloud capabilities for secure enterprise AI",
     ],
     businessBenefits: [
-      "Accelerates decision-making with real-time AI insights and automation",
-      "Reduces manual effort across document-heavy finance, HR, and support workflows",
-      "Enterprise-grade privacy, RBAC governance, and SLA-backed availability",
+      "Increased Efficiency: Automate routine tasks to save time and resources",
+      "Enhanced Decision-Making: Gain insights from data to inform strategies",
+      "Customer Personalization: Deliver customized experiences at scale",
+      "Scalable Solutions: Grow your AI capabilities with your business",
     ],
     useCases: [
       {
@@ -533,9 +532,9 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "business-messaging",
     categoryName: "Business Messaging",
     shortSummary:
-      "Official enterprise WhatsApp messaging API for customer support, service alerts, and conversational commerce.",
+      "Ensure a seamless and superior customer experience with enhanced business communication on WhatsApp Business Platform.",
     overview:
-      "The WhatsApp Business Platform enables mid-market and enterprise organizations to connect with customers on India's most popular messaging channel. Through official Meta-authorized cloud APIs backed by TTBS infrastructure, businesses can send high-priority transactional notifications, OTPs, appointment reminders, delivery updates, and automated interactive customer service chatbots.",
+      "WhatsApp Business Platform through the Smartflo business suite allows businesses to chat with customers, provide support, send notifications, and adapt to new challenges with advanced API integration and dedicated TTBS support.",
     targetAudience: [
       "E-commerce, retail, and delivery businesses automating order tracking and customer queries",
       "Banks, fintechs, and insurance providers delivering statement updates and policy alerts",
@@ -543,17 +542,15 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Educational institutions communicating with prospective and enrolled students",
     ],
     keyCapabilities: [
-      "Official Meta-verified enterprise API with high throughput message delivery",
-      "Interactive message templates: quick-reply buttons, call-to-action links, and list pickers",
-      "Automated conversational flows, FAQ bots, and live human agent escalation",
-      "Rich media support: PDFs, images, video brochures, and location sharing",
-      "Comprehensive analytics: sent, delivered, read, and response metrics",
+      "WhatsApp Business Platform API integration through the Smartflo business suite",
+      "Customer support, automated notifications, and marketing communication on WhatsApp",
+      "Scalable enterprise architecture with robust security",
+      "Dedicated TTBS onboarding and technical support",
     ],
     businessBenefits: [
-      "Significantly higher engagement and open rates compared to traditional email",
-      "Enhances brand trust with official business profile verification (Green Tick eligibility)",
-      "Automates up to 60% of routine customer queries, freeing up human support personnel",
-      "Enables frictionless 2-way conversations directly within the customer's preferred app",
+      "Ensure a seamless and superior customer experience across messaging",
+      "Boost impactful customer interactions with Smartflo-enabled WhatsApp",
+      "Adapt to new business communication challenges with scalable APIs",
     ],
     useCases: [
       {
@@ -577,7 +574,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Green Tick verification is granted exclusively at Meta's discretion based on brand notability",
       "Message costs are structured under Meta's conversation-based pricing model",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/marketing-solutions/whatsapp-business-platform/",
+    officialProviderLink: "https://www.tatatelebusiness.com/cloud-and-saas/smartflo/whatsapp-business-platform/",
     faqs: [
       {
         question: "Can we use our existing company landline or toll-free number for WhatsApp?",
@@ -598,24 +595,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "business-messaging",
     categoryName: "Business Messaging",
     shortSummary:
-      "Enterprise SMS gateway with DLT compliance, high throughput, and real-time delivery tracking.",
+      "Enable secure and compliant business messaging for OTPs, alerts, and campaigns with reliable delivery at scale.",
     overview:
-      "Smart SMS provides a high-reliability enterprise messaging gateway engineered for time-critical transactional notifications, two-factor authentication (OTP), and scheduled promotional marketing campaigns. Full integration with India's Telecom Commercial Communications Customer Preference Regulations (TCCCPR) DLT platform ensures strict regulatory compliance and sender ID protection.",
+      "TTBS SMS Solutions bring direct operator connectivity, geo-redundant infrastructure, DLT-registered headers and templates, and end-to-end ownership into one platform — delivering lower compliance risk and reliable enterprise messaging.",
     targetAudience: [
       "Financial institutions and online portals requiring sub-5-second OTP delivery",
       "Service businesses issuing automated appointment, renewal, and billing reminders",
       "Brands running large-scale seasonal promotional campaigns to opted-in audiences",
     ],
     keyCapabilities: [
-      "High-speed direct telecom operator routing ensuring low latency for OTPs",
-      "Full compliance with TRAI Distributed Ledger Technology (DLT) regulations",
-      "Web-based campaign management portal and developer-friendly HTTP/SMPP APIs",
-      "Detailed delivery status reports (DSR) with click-tracking analytics",
+      "Direct operator connectivity through dedicated SMSC links",
+      "Geo-redundant infrastructure with multiple backups for uptime and continuity",
+      "DLT-registered headers and templates for compliant messaging",
+      "Campaign creation, scheduling, and real-time tracking with CRM-linked tools",
     ],
     businessBenefits: [
-      "Universal reach across 100% of mobile phones without requiring internet access or app installation",
-      "Guarantees critical transactional message delivery via multiple redundant operator routes",
-      "Protects enterprise reputation through official 6-character alphabetic sender IDs",
+      "Lower Compliance Risk: Supports compliant messaging with registered headers and templates",
+      "More Reliable Delivery: Improves delivery confidence for OTPs, alerts, and campaigns",
+      "Better Visibility: Track delivery status and campaign performance in real time",
+      "Unified Communication: Manage OTPs, alerts, corporate messages, and campaigns on one platform",
     ],
     useCases: [
       {
@@ -637,7 +635,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Promotional SMS can only be sent between 10:00 AM and 09:00 PM to non-DND numbers",
       "Messages failing DLT template variable character matching will be blocked by operator firewalls",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/marketing-solutions/smart-sms/",
+    officialProviderLink: "https://www.tatatelebusiness.com/marketing-solutions/sms-solutions/",
     faqs: [
       {
         question: "What is DLT registration and why is it mandatory?",
@@ -658,26 +656,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "collaboration-productivity",
     categoryName: "Collaboration & Productivity",
     shortSummary:
-      "Comprehensive cloud productivity, email, Microsoft Teams, and enterprise endpoint security suite.",
+      "Enable teams to communicate, collaborate, access files, and stay productive anywhere with Microsoft 365.",
     overview:
-      "Tata Tele Business Services is an authorized Microsoft Cloud Solutions Partner. Vsanco Technologies helps Indian businesses assess, procure, deploy, and support Microsoft 365 plans tailored to their workforce needs. From Exchange Online email and Microsoft Teams to Word, Excel, PowerPoint, OneDrive, and advanced Intune device security, M365 provides a unified productivity ecosystem backed by local INR billing.",
+      "Microsoft 365 gives businesses access to trusted productivity tools, cloud services, and security capabilities including Exchange, Outlook, Microsoft Teams, OneDrive, and SharePoint through TTBS — a Microsoft Gold Partner with certified deployment support.",
     targetAudience: [
       "Small and mid-sized businesses modernizing corporate email from legacy POP/IMAP systems",
       "Distributed organizations requiring secure remote collaboration and video meetings via Teams",
       "Enterprises needing centralized identity, single sign-on (SSO), and device compliance",
     ],
     keyCapabilities: [
-      "50 GB / 100 GB enterprise mailbox per user with custom domain and anti-spam protection",
-      "Desktop, web, and mobile versions of Office apps with automatic updates",
-      "1 TB secure cloud storage per user on OneDrive for Business with ransomware detection",
-      "Microsoft Teams for HD video meetings, team channels, and document co-authoring",
-      "Advanced security: multi-factor authentication (MFA), Conditional Access, and BitLocker control",
+      "Exchange and Outlook for business email, calendars, and communication",
+      "Microsoft Teams for chat, calls, meetings, and teamwork across locations",
+      "Word, Excel, PowerPoint, Outlook, Publisher, and Access as per plan",
+      "OneDrive and SharePoint cloud storage with enterprise security controls",
     ],
     businessBenefits: [
-      "Consolidates disparate software tools into one cost-effective subscription",
-      "Simplifies IT administration with centralized user onboarding and offboarding",
-      "Ensures business data remains protected even if an employee's laptop or phone is lost",
-      "Local partner invoicing in Indian Rupees (INR) with GST compliance",
+      "Remote Working: Access apps, files, email, and meetings from office, home, or remote locations",
+      "Simpler IT: Bring productivity, communication, storage, and security into one platform",
+      "Secure Work: Support secure email, access control, information protection, and cyber defence",
+      "Lower Data Risk: Cloud storage and controlled access help reduce data loss",
     ],
     useCases: [
       {
@@ -699,7 +696,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "Vsanco Technologies and TTBS provide subscription provisioning and tier-1 partner support; software features are governed by Microsoft terms",
       "Storage limits and app installations depend on the specific license tier chosen (Basic, Standard, Premium)",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/collaboration/microsoft-365/",
+    officialProviderLink: "https://www.tatatelebusiness.com/cloud-and-saas/microsoft-365/",
     faqs: [
       {
         question: "Can we mix and match different Microsoft 365 plans for different employees?",
@@ -720,25 +717,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "collaboration-productivity",
     categoryName: "Collaboration & Productivity",
     shortSummary:
-      "Cloud-native collaboration suite featuring professional Gmail, Google Meet, Drive, and real-time Docs.",
+      "Industry-best, flexible, innovative, and collaborative suite of digital workspace solutions powered by AI.",
     overview:
-      "Google Workspace delivers cloud-native productivity for businesses that value speed, seamless real-time collaboration, and frictionless communication. Through TTBS and Vsanco Technologies, organizations gain access to business-tier Gmail with custom domains, Google Drive shared storage, high-fidelity Google Meet video conferences, and centralized admin console management.",
+      "Google Workspace business solutions seamlessly integrate Gmail, Drive, Calendar, Meet, Docs, Sheets, Slides, and Chat in one secure place — helping teams connect, collaborate, and work from anywhere with enterprise-grade security.",
     targetAudience: [
       "Startups, technology firms, and digital enterprises seeking browser-first collaboration",
       "Organizations with agile, fast-moving teams that co-edit documents and spreadsheets in real time",
       "Enterprises wanting enterprise-grade spam filtering and zero-maintenance email infrastructure",
     ],
     keyCapabilities: [
-      "Professional business email on custom domain powered by Google's 99.9% uptime infrastructure",
-      "Real-time collaborative editing in Google Docs, Sheets, and Slides with version history",
-      "Secure Google Meet video meetings with background noise cancellation and screen sharing",
-      "Centralized administrative console with two-step verification enforcement and mobile device management",
+      "Gmail: Secure, ad-free business email platform",
+      "Drive, Docs, Sheets & Slides: Collaborative cloud storage and productivity apps",
+      "Meet & Chat: Enterprise-grade video conferencing and 1:1/group messaging",
+      "Calendar: Integrated online calendars designed for teams",
     ],
     businessBenefits: [
-      "Zero client software installation required; runs securely in any web browser",
-      "Industry-leading spam and phishing protection blocks 99.9% of email-borne threats",
-      "Seamless integration with Android mobile devices and third-party SaaS platforms",
-      "Flexible monthly or annual commitments billed in INR with tax invoices",
+      "Boosts collaboration with tools designed for work from anywhere",
+      "Helps connect and collaborate with teams, customers, and partners",
+      "Helps manage tools easily and reduces operational costs",
+      "Protects your business with enterprise-grade security",
     ],
     useCases: [
       {
@@ -758,7 +755,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     limitationsAndNotes: [
       "Google Workspace requires active internet connectivity for full real-time collaboration, although offline mode is available for Docs/Sheets",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/collaboration/google-workspace/",
+    officialProviderLink: "https://www.tatatelebusiness.com/cloud-and-saas/google-workspace-solutions/",
     faqs: [
       {
         question: "How difficult is it to migrate our existing emails to Google Workspace?",
@@ -774,24 +771,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "cloud-infrastructure",
     categoryName: "Cloud & Infrastructure",
     shortSummary:
-      "Automated, encrypted enterprise data backup and rapid disaster recovery to sovereign Indian cloud storage.",
+      "Protect your business from data loss, compliance risks, and productivity drains with Vaultastic — the managed backup and archival solution from TTBS.",
     overview:
-      "Protect critical enterprise databases, virtual machines, files, and ERP systems against ransomware, hardware failures, and site outages. TTBS Cloud Backup & Disaster Recovery solutions provide scheduled, deduplicated, and end-to-end encrypted backup pipelines to secure Tier-III Indian data centers, guaranteeing rapid Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO).",
+      "Vaultastic helps you take control of your data lifecycle with zero-touch automation, long-term retention, and real-time search capabilities across emails, chats, files, cloud drives, SaaS, and CRM data — meeting RBI, SEBI, and IRDAI mandates.",
     targetAudience: [
       "Enterprises hosting on-premises servers, accounting databases, or private cloud workloads",
       "Organizations complying with regulatory audit mandates for off-site data retention",
       "Businesses seeking insurance against ransomware encryption and catastrophic hardware loss",
     ],
     keyCapabilities: [
-      "Continuous and scheduled automated backups for Windows, Linux, VMware, Hyper-V, and databases (SQL, Oracle)",
-      "Military-grade AES-256 encryption in transit and at rest with customer-held encryption keys",
-      "Global source-side deduplication and compression reducing bandwidth and storage consumption",
-      "Disaster Recovery as a Service (DRaaS) option for rapid spin-up of virtualized servers in the cloud",
+      "Automatically captures and archives live and legacy data",
+      "Covers emails, chats, files, cloud drives, SaaS, and CRM data",
+      "Scales seamlessly with built-in disaster recovery capabilities",
+      "Role-based access controls and real-time search via digital data management portal",
     ],
     businessBenefits: [
-      "Safeguards company continuity against crippling ransomware extortion attacks",
-      "Eliminates manual tape backups, external hard drives, and human error risks",
-      "Fulfills ISO 27001, RBI, and industry data residency compliance obligations within India",
+      "Business Continuity: Protect data from system failures and cyber threats",
+      "Regulatory Compliance: Meet RBI, SEBI, IRDAI & other regulatory mandates",
+      "Operational Efficiency: Save time with auto archiving and quick data access",
+      "Lower Storage Costs: Consolidate infrastructure and reduce overprovisioning",
     ],
     useCases: [
       {
@@ -813,7 +811,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
       "First-time full backup duration depends on total data size and available upload bandwidth",
       "Specific RPO/RTO metrics are customized based on the recovery tier chosen",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/cloud-and-saas/cloud-backup/",
+    officialProviderLink: "https://www.tatatelebusiness.com/managed-services/vaultastic-data-backup-archival/",
     faqs: [
       {
         question: "Where is our backup data physically hosted?",
@@ -829,24 +827,24 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "cybersecurity",
     categoryName: "Cybersecurity",
     shortSummary:
-      "Multi-gigabit upstream volumetric attack protection preserving web application uptime and customer trust.",
+      "A comprehensive cyber security solution that protects your business from sophisticated botnet and DDoS attacks.",
     overview:
-      "Distributed Denial of Service (DDoS) attacks can overwhelm enterprise internet pipes and knock web portals offline in minutes. TTBS DDoS Mitigation operates directly at the carrier upstream level, intercepting malicious volumetric traffic at dedicated scrubbing centers before it ever reaches your company's perimeter firewall or internet leased line.",
+      "TTBS Smart DDoS provides cost-effective, robust, and scalable DDoS defense to detect, protect, and connect — ensuring uninterrupted business continuity, operational stability, and quick recovery.",
     targetAudience: [
       "Online banking, payment gateways, and fintech platforms",
       "High-traffic e-commerce and retail portals during promotional events",
       "Public-facing enterprise customer portals and SaaS providers",
     ],
     keyCapabilities: [
-      "Multi-Tbps scrubbing capacity absorbing volumetric SYN floods, UDP amplification, and DNS reflection attacks",
-      "Layer 3, Layer 4, and Layer 7 behavioral anomaly detection and mitigation",
-      "Always-on or on-demand scrubbing rerouting traffic via BGP within seconds",
-      "Granular real-time attack traffic analytics and post-incident forensic reports",
+      "Comprehensive protection against sophisticated botnet and DDoS attacks",
+      "Detect, protect, and connect architecture for uninterrupted operations",
+      "Scalable and performance-focused DDoS defense",
+      "Proactive monitoring and rapid threat mitigation",
     ],
     businessBenefits: [
-      "Protects enterprise brand reputation and prevents costly revenue losses from downtime",
-      "Safeguards internet leased line bandwidth from being saturated by malicious flood traffic",
-      "Requires no heavy on-premises scrubbing appliances or manual rule tuning during an attack",
+      "Uninterrupted Business Continuity and operational stability",
+      "Minimize impact of volumetric and botnet DDoS attacks",
+      "Cost-effective, reliable, and enables quick recovery",
     ],
     useCases: [
       {
@@ -861,7 +859,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     limitationsAndNotes: [
       "DDoS mitigation protects against network and application flood attacks; it does not replace web application code vulnerability patching",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/cybersecurity/ddos-mitigation/",
+    officialProviderLink: "https://www.tatatelebusiness.com/cyber-security/ddos-prevention/",
     faqs: [
       {
         question: "Does DDoS mitigation add noticeable latency to legitimate visitors?",
@@ -877,24 +875,24 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "managed-services",
     categoryName: "Managed Services",
     shortSummary:
-      "Software-defined WAN with dynamic application routing, zero-touch provisioning, and centralized policy control.",
+      "Bringing intelligence and flexibility to network management with TTBS SD-WAN iFLX.",
     overview:
-      "Managed SD-WAN (Software-Defined Wide Area Network) separates the network control plane from physical hardware, allowing enterprises to intelligently bond multiple network circuits—such as private MPLS, dedicated Internet Leased Lines, and broadband—into a unified, agile corporate network. Traffic is routed dynamically based on application importance, latency, and packet loss.",
+      "Optimise your network performance with SD-WAN iFLX. Ensure the best use of ILL, MPLS, and Broadband last-mile resources with criticality-based routing, granular visibility and analytics, and unified threat protection across multi-location branches.",
     targetAudience: [
       "Multi-branch retail chains, logistics providers, and hospital networks",
       "Enterprises migrating heavily to cloud applications (AWS, Azure, SaaS)",
       "Organizations looking to reduce high recurring costs of secondary MPLS lines by augmenting with broadband",
     ],
     keyCapabilities: [
-      "Dynamic path selection: automatically redirects voice and ERP traffic to the healthiest link in real time",
-      "Centralized cloud orchestrator providing single-pane-of-glass network visibility across India",
-      "Zero-touch provisioning: branch routers download policies automatically upon plugging into power and internet",
-      "Integrated next-generation firewall and content filtering at branch edge devices",
+      "Supports ILL, MPLS, and Broadband-based last-mile connectivity",
+      "Criticality-based routing to the most reliable WAN link",
+      "Best-in-class security with advanced and unified threat protection",
+      "Granular visibility, analytics, and simplified multi-location branch setup",
     ],
     businessBenefits: [
-      "Reduces branch telecom spend while multiplying available aggregate bandwidth",
-      "Accelerates new branch site commissioning from weeks to days",
-      "Enhances SaaS application performance by enabling direct internet breakout for trusted traffic",
+      "Cost-effective and optimal use of available connectivity",
+      "Optimized network performance and uptime across branches",
+      "Unified threat protection and centralized visibility",
     ],
     useCases: [
       {
@@ -915,7 +913,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     limitationsAndNotes: [
       "End-to-end SD-WAN performance still relies on the quality and latency of the underlying physical access networks",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/managed-services/sd-wan/",
+    officialProviderLink: "https://www.tatatelebusiness.com/data-services/sd-wan/",
     faqs: [
       {
         question: "Can SD-WAN work with our existing internet lines from different providers?",
@@ -931,24 +929,25 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     categorySlug: "managed-services",
     categoryName: "Managed Services",
     shortSummary:
-      "Turnkey enterprise campus wireless network with captive guest portals, security policies, and 24x7 monitoring.",
+      "Experience reliable and secure Managed Wi-Fi solutions tailored to your business needs.",
     overview:
-      "Managed Wi-Fi from TTBS delivers comprehensive wireless network infrastructure as a service. From professional RF radio survey and access point hardware installation to cloud controller management, bandwidth throttling, and captive guest portals, your enterprise enjoys enterprise Wi-Fi without capital expenditure or internal maintenance overhead.",
+      "TTBS Managed Wi-Fi delivers uninterrupted access and effortless management with a centralized insights dashboard, zero-touch deployment, advanced AAA authentication, scalable firewalls, and reliable OEM infrastructure.",
     targetAudience: [
       "Corporate campuses, coworking spaces, and modern multi-floor offices",
       "Hospitals, educational universities, and training institutes",
       "Hotels, convention centres, and premium retail venues",
     ],
     keyCapabilities: [
-      "Wi-Fi 6 enterprise access points supporting dense concurrent device connections",
-      "Cloud-based centralized wireless LAN controller for seamless multi-floor roaming",
-      "Customizable branded captive portal with SMS OTP authentication for guests",
-      "Role-based bandwidth allocation prioritizing corporate staff over guest internet",
+      "Dashboard for infrastructure and user-level insights",
+      "Zero-touch deployment with centralized control",
+      "Advanced AAA for user access and authentication",
+      "Scalable firewalls on reliable OEM infrastructure",
     ],
     businessBenefits: [
-      "Delivers high-speed, dead-zone-free coverage across complex architectural layouts",
-      "Ensures regulatory compliance with guest phone number authentication and session logging",
-      "Managed 24x7 by dedicated NOC teams, resolving interference and AP issues proactively",
+      "Enhanced Productivity: Reliable connectivity boosts employee efficiency",
+      "Improved CX: Seamless internet access for customers and guests",
+      "Cost-Effective: Reduce IT costs with managed services",
+      "Operational Efficiency: Minimize downtime with proactive management",
     ],
     useCases: [
       {
@@ -969,7 +968,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionItem> = {
     limitationsAndNotes: [
       "Hardware remains managed under an operating lease model for the duration of the contract term",
     ],
-    officialProviderLink: "https://www.tatatelebusiness.com/managed-services/managed-wifi/",
+    officialProviderLink: "https://www.tatatelebusiness.com/network-and-connectivity/businesswifi/managedwifi/",
     faqs: [
       {
         question: "Who maintains the hardware if an access point fails?",

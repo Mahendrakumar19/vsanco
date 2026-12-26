@@ -54,13 +54,13 @@ export const RESOURCES_DATA: Record<string, ResourceItem> = {
       {
         heading: "When Does Your Business Need a Leased Line?",
         paragraphs: [
-          "You should transition from broadband to an Internet Leased Line if your organization has: 25+ concurrent employees utilizing cloud SaaS platforms; an in-house or hosted VoIP/cloud telephony solution; multi-site VPN connections; or direct financial loss exceeding ₹50,000 for every hour of internet downtime.",
+          "You should transition from broadband to an Internet Leased Line if your organization has: 25+ concurrent employees utilizing cloud SaaS platforms; an in-house or hosted VoIP/cloud telephony solution; multi-site VPN connections; or mission-critical operations where internet downtime impacts productivity and customer service.",
         ],
       },
       {
         heading: "Cost Analysis: Direct Cost vs. Business Downtime",
         paragraphs: [
-          "While an ILL carries a higher monthly recurring cost than broadband, factoring in the cost of unproductivity during outages reveals a very different picture. For a 50-person enterprise where the average hourly billing rate is ₹800 per employee, a single 4-hour broadband outage costs ₹1,60,000 in unrecoverable employee downtime alone.",
+          "While an ILL carries a higher monthly recurring cost than broadband, factoring in the cost of unproductivity during outages reveals a very different picture. Dedicated, symmetrical bandwidth backed by SLAs helps organizations avoid productivity loss, disrupted meetings, and stalled cloud workflows caused by unmanaged broadband outages.",
         ],
       },
     ],
@@ -86,7 +86,7 @@ export const RESOURCES_DATA: Record<string, ResourceItem> = {
         heading: "The Hidden Costs of Legacy EPABX Hardware",
         paragraphs: [
           "Traditional on-premises EPABX systems require significant capital investment in hardware cards, copper line distribution frames, physical desk phones, and annual maintenance contracts (AMCs). Worse, they tie agents to physical desks and make distributed work or disaster recovery virtually impossible.",
-          "Migrating to Smartflo cloud telephony eliminates physical PBX appliances, allowing your organization to scale agent seats dynamically with zero copper cabling.",
+          "Migrating to Smartflo eliminates physical PBX appliances, allowing your organization to scale agent seats dynamically with zero copper cabling.",
         ],
       },
       {

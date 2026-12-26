@@ -32,22 +32,22 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
     recommendedSolutions: [
       {
         slug: "smart-internet-leased-line",
-        name: "Smart Internet Leased Line",
+        name: "Smart Internet",
         reason: "1:1 dedicated symmetrical bandwidth ensures low latency to global cloud regions and CI/CD pipelines.",
       },
       {
         slug: "smartflo-cloud-telephony",
-        name: "Smartflo Cloud Telephony",
+        name: "Smartflo",
         reason: "Enables developers, support desks, and inside sales reps to work remotely with native CRM integration.",
       },
       {
         slug: "sip-trunk",
-        name: "Enterprise SIP Trunk",
+        name: "SIP Trunk",
         reason: "High concurrency voice channels for 24x7 customer support operations without line congestion.",
       },
       {
         slug: "ddos-mitigation",
-        name: "DDoS Mitigation",
+        name: "Smart DDoS",
         reason: "Guards client-facing SaaS platforms and APIs against malicious volumetric attack downtime.",
       },
     ],
@@ -84,12 +84,12 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
     recommendedSolutions: [
       {
         slug: "mpls-vpn",
-        name: "MPLS VPN Private Networking",
+        name: "Smart VPN-MPLS",
         reason: "Completely isolated Pan-India private IP network linking regional branches, ATMs, and core banking systems.",
       },
       {
         slug: "smart-sms",
-        name: "Smart SMS (Transactional Gateway)",
+        name: "SMS Solutions",
         reason: "Direct operator routing ensures sub-5-second OTP delivery for payment authentications with DLT compliance.",
       },
       {
@@ -99,7 +99,7 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
       },
       {
         slug: "cloud-backup-dr",
-        name: "Cloud Backup & Disaster Recovery",
+        name: "Backup & Archival Solution (Vaultastic)",
         reason: "Automates immutable data replication to sovereign Tier-III Indian data centers for statutory retention.",
       },
     ],
@@ -131,7 +131,7 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
     recommendedSolutions: [
       {
         slug: "smartflo-cloud-telephony",
-        name: "Smartflo Cloud Telephony",
+        name: "Smartflo",
         reason: "Intelligent multi-lingual IVR routes patient emergencies directly to on-call duty doctors 24x7.",
       },
       {
@@ -141,7 +141,7 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
       },
       {
         slug: "smart-internet-leased-line",
-        name: "Smart Internet Leased Line",
+        name: "Smart Internet",
         reason: "Symmetric gigabit bandwidth transfers massive PACS/DICOM imaging files in seconds between facilities.",
       },
       {
@@ -178,22 +178,22 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
     recommendedSolutions: [
       {
         slug: "managed-sd-wan",
-        name: "Managed SD-WAN",
+        name: "SD-WAN iFLX",
         reason: "Bonds multiple network circuits with automatic failover, keeping factory dispatch systems permanently online.",
       },
       {
         slug: "mpls-vpn",
-        name: "MPLS VPN Private Networking",
+        name: "Smart VPN-MPLS",
         reason: "Connects industrial manufacturing hubs directly into central ERP servers with guaranteed QoS.",
       },
       {
         slug: "smart-internet-leased-line",
-        name: "Smart Internet Leased Line",
+        name: "Smart Internet",
         reason: "High-capacity fiber connectivity for corporate offices, engineering design CAD sync, and video surveillance.",
       },
       {
         slug: "managed-wi-fi",
-        name: "Managed Enterprise Wi-Fi",
+        name: "Managed Wi-Fi",
         reason: "Ruggedized wireless network coverage across sprawling warehouse floors for handheld barcode scanners.",
       },
     ],
@@ -230,12 +230,12 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
       },
       {
         slug: "smart-internet-leased-line",
-        name: "Smart Internet Leased Line",
+        name: "Smart Internet",
         reason: "Symmetric high-bandwidth pipes with built-in DNS filtering to block adult content and cyber threats.",
       },
       {
         slug: "smartflo-cloud-telephony",
-        name: "Smartflo Cloud Telephony",
+        name: "Smartflo",
         reason: "Handles massive admission call volume surges with multi-agent queues, call recording, and skill routing.",
       },
       {
@@ -272,7 +272,7 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
     recommendedSolutions: [
       {
         slug: "managed-sd-wan",
-        name: "Managed SD-WAN",
+        name: "SD-WAN iFLX",
         reason: "Ensures retail billing registers switch over instantaneously to backup links without interrupting card payments.",
       },
       {
@@ -282,7 +282,7 @@ export const INDUSTRIES_DATA: Record<string, IndustryItem> = {
       },
       {
         slug: "smartflo-cloud-telephony",
-        name: "Smartflo Cloud Telephony",
+        name: "Smartflo",
         reason: "Unified customer service helpline that automatically distributes calls to local store managers or central support.",
       },
       {
