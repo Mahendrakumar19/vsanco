@@ -74,20 +74,20 @@ export const BrixbyteMainSection: React.FC = () => {
 
             {/* Block 1: Smart Internet Leased Line (Official TTBS Content) */}
             <article className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start pb-8 border-b border-slate-100">
-              <div className="md:col-span-4">
+              <div className="md:col-span-5">
                 <Link
                   href="/solutions/smart-internet-leased-line"
-                  className="block overflow-hidden rounded-lg border border-slate-200 shadow-subtle"
+                  className="block overflow-hidden rounded-xl border border-slate-200 shadow-subtle aspect-[16/10] bg-slate-900"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="/images/banners/slide-smart-internet.jpg"
+                    src="/images/ttbs/banner-smart-internet.png"
                     alt="Smart Internet Leased Line: Smarter, Safer Connectivity"
-                    className="w-full h-44 object-cover hover:scale-[1.02] transition-transform duration-300"
+                    className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-300"
                   />
                 </Link>
               </div>
-              <div className="md:col-span-8 space-y-3">
+              <div className="md:col-span-7 space-y-3">
                 <h2 className="text-xl sm:text-[22px] font-medium text-[#e77331] leading-snug">
                   <Link href="/solutions/smart-internet-leased-line" className="hover:underline">
                     Smart Internet Leased Line: Smarter, Safer Connectivity
@@ -117,20 +117,20 @@ export const BrixbyteMainSection: React.FC = () => {
 
             {/* Block 2: Smartflo & Smartflo AI (Official TTBS Content) */}
             <article className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start pb-8 border-b border-slate-100">
-              <div className="md:col-span-4 md:order-2">
+              <div className="md:col-span-5 md:order-2">
                 <Link
                   href="/solutions/smartflo-cloud-telephony"
-                  className="block overflow-hidden rounded-lg border border-slate-200 shadow-subtle"
+                  className="block overflow-hidden rounded-xl border border-slate-200 shadow-subtle aspect-[16/10] bg-slate-900"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src="/images/banners/slide-smartflo.jpg"
+                    src="/images/ttbs/thumb-smartflo.webp"
                     alt="Smartflo: Anytime, Anywhere Cloud Communication Suite"
-                    className="w-full h-44 object-cover hover:scale-[1.02] transition-transform duration-300"
+                    className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-300"
                   />
                 </Link>
               </div>
-              <div className="md:col-span-8 md:order-1 space-y-3">
+              <div className="md:col-span-7 md:order-1 space-y-3">
                 <h2 className="text-xl sm:text-[22px] font-medium text-[#e77331] leading-snug">
                   <Link href="/solutions/smartflo-cloud-telephony" className="hover:underline">
                     Smartflo: Anytime, Anywhere Cloud Communication Suite
@@ -158,18 +158,20 @@ export const BrixbyteMainSection: React.FC = () => {
 
             {/* Block 3: SIP Trunk (Official TTBS Content) */}
             <article className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
-              <div className="md:col-span-4">
-                <div className="overflow-hidden rounded-lg border border-slate-200 shadow-subtle bg-black aspect-video md:aspect-auto md:h-[200px]">
-                  <iframe
-                    src="https://www.youtube.com/embed/GJYk6CAkAk8"
-                    title="Tata Tele Business Services — Cloud Communication"
-                    className="w-full h-full"
-                    allowFullScreen
-                    loading="lazy"
+              <div className="md:col-span-5">
+                <Link
+                  href="/solutions/sip-trunk"
+                  className="block overflow-hidden rounded-xl border border-slate-200 shadow-subtle aspect-[16/10] bg-slate-900"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/images/ttbs/thumb-sip-trunk.webp"
+                    alt="SIP Trunk: Never Miss a Call Again"
+                    className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-300"
                   />
-                </div>
+                </Link>
               </div>
-              <div className="md:col-span-8 space-y-3">
+              <div className="md:col-span-7 space-y-3">
                 <h2 className="text-xl sm:text-[22px] font-medium text-[#e77331] leading-snug">
                   <Link href="/solutions/sip-trunk" className="hover:underline">
                     SIP Trunk: Never Miss a Call Again

@@ -94,7 +94,7 @@ export const SiteHeader: React.FC = () => {
                 <span className="hidden sm:block text-[9px] font-medium uppercase tracking-wider text-slate-400 leading-tight mb-0.5">
                   Authorised Partner of
                 </span>
-                <TataTeleLogo variant="color" size="sm" />
+                <TataTeleLogo variant="color" size="md" />
               </div>
             </div>
 
