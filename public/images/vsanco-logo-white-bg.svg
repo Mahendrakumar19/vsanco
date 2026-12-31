@@ -1,0 +1,15 @@
+<svg width="248" height="84" viewBox="0 0 248 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vsancoRuleLight" x1="24" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2D5C" />
+      <stop offset="100%" stop-color="#117A37" />
+    </linearGradient>
+  </defs>
+  <rect width="248" height="84" rx="10" fill="#FFFFFF" />
+  <rect x="2" y="2" width="244" height="80" rx="9" fill="none" stroke="#0B2D5C" stroke-opacity="0.3" stroke-width="1.5" />
+  <text x="124" y="42" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="34" font-weight="700" letter-spacing="0.07em">
+    <tspan fill="#0B2D5C">VSAN</tspan><tspan fill="#117A37">CO</tspan>
+  </text>
+  <rect x="26" y="50" width="196" height="2.5" rx="1.25" fill="url(#vsancoRuleLight)" />
+  <text x="124" y="68" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="0.28em" fill="#0B2D5C">TECHNOLOGIES</text>
+</svg>
